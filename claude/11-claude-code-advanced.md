@@ -248,6 +248,7 @@ cat error.log | claude -p "Explain the root cause of these errors"
 
 Claude Code-এর ভেতর থেকে GitHub app install করুন: `/install-github-app` চালান। তারপর issue আর PR-এ লিখতে পারবেন `@claude fix this` বা `@claude review`। একটা workflow file দেখতে এরকম:
 
+<!-- {% raw %} -->
 ```yaml
 # .github/workflows/claude.yml
 name: Claude
@@ -270,6 +271,7 @@ jobs:
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
 ```
+<!-- {% endraw %} -->
 
 আপনার API key repository secret হিসেবে রাখুন (Settings → Secrets and variables → Actions)। বর্তমান option দেখতে https://github.com/anthropics/claude-code-action দেখুন।
 
