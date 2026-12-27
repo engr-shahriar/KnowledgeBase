@@ -1,0 +1,451 @@
+{
+  "id": "lab08main0000001",
+  "name": "08 Research → Draft → Compliance",
+  "active": false,
+  "nodes": [
+    {
+      "id": "9d36e83b-247b-56cd-bbba-f6cfcb7f76ca",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.3,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "article",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "labWebhook000001",
+          "name": "Webhook token"
+        }
+      },
+      "webhookId": "9d36e83b-247b-56cd-bbba-f6cfcb7f76ca"
+    },
+    {
+      "id": "22499333-f0db-510a-b7f1-dab3e0cc08cb",
+      "name": "Plan (supervisor)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// State একটাই object, শুরুতে তৈরি। Research-এর ৩টি দিক = ৩টি item (fan-out)\nconst topic = String($input.first().json.body.topic ?? '').trim();\nif (!topic) throw new Error('topic দিন');\nconst angles = ['মূল তথ্য ও সংখ্যা', 'সুবিধা ও অসুবিধা', 'ঝুঁকি ও আইন'];\nreturn angles.map(a => ({ json: {\n  provider: 'deepseek',\n  system: 'TASK: RESEARCH\\nতুমি গবেষক। শুধু JSON দাও: {\"facts\":[{\"claim\":\"...\",\"source\":\"...\"}]}। উৎস ছাড়া কোনো দাবি নয়।',\n  user: `${topic}: ${a}`,\n} }));\n"
+      }
+    },
+    {
+      "id": "af7ace99-bf37-5c2b-9fc8-8e64fb7357a0",
+      "name": "Research x3",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.4,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "lab08spec0000001"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "provider": "={{ $json.provider }}",
+            "system": "={{ $json.system }}",
+            "user": "={{ $json.user }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "provider",
+              "displayName": "provider",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string"
+            },
+            {
+              "id": "system",
+              "displayName": "system",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string"
+            },
+            {
+              "id": "user",
+              "displayName": "user",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string"
+            }
+          ]
+        },
+        "mode": "once",
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      }
+    },
+    {
+      "id": "3baccf62-058d-5b0e-b15e-2a9cfccde713",
+      "name": "Merge research",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// fan-in: ৩ গবেষকের ফল এক state-এ\nconst facts = [];\nfor (const { json } of $input.all()) {\n  try { facts.push(...JSON.parse(json.text.replace(/^```json|```$/g, '')).facts); } catch (e) { /* একজন ব্যর্থ হলে বাকিরা চলুক */ }\n}\nif (!facts.length) throw new Error('কোনো তথ্য পাওয়া যায়নি');\nreturn [{ json: { state: {\n  topic: $('Webhook').first().json.body.topic, facts, draft: '', issues: [], revision: 0,\n} } }];\n"
+      }
+    },
+    {
+      "id": "0ed60d99-3b38-57d8-a335-69c9424542ad",
+      "name": "Ask writer",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const { state } = $input.first().json;\nconst feedback = state.issues.length ? `\\n\\nCOMPLIANCE_FEEDBACK:\\n- ${state.issues.join('\\n- ')}\\nআগের খসড়া:\\n${state.draft}` : '';\nreturn [{ json: { state, provider: 'openai',\n  system: 'TASK: WRITE\\nতুমি লেখক। শুধু দেওয়া facts ব্যবহার করে ছোট বাংলা লেখা দাও, উৎস উল্লেখ করো।',\n  user: `বিষয়: ${state.topic}\\nfacts: ${JSON.stringify(state.facts)}${feedback}` } }];\n"
+      }
+    },
+    {
+      "id": "6f475b14-863d-54a1-908a-ec6455337e3e",
+      "name": "Writer",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.4,
+      "position": [
+        1100,
+        0
+      ],
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "lab08spec0000001"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "provider": "={{ $json.provider }}",
+            "system": "={{ $json.system }}",
+            "user": "={{ $json.user }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "provider",
+              "displayName": "provider",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string"
+            },
+            {
+              "id": "system",
+              "displayName": "system",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string"
+            },
+            {
+              "id": "user",
+              "displayName": "user",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string"
+            }
+          ]
+        },
+        "mode": "once",
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      }
+    },
+    {
+      "id": "a71d64e8-596b-5434-9fde-2e5e91a15011",
+      "name": "Ask compliance",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// সাবধান: sub-workflow শুধু {text, tokens} ফেরত দেয়, state আগের node থেকে আনতে হয়\nconst state = { ...$('Ask writer').first().json.state, draft: $input.first().json.text };\nreturn [{ json: { state, provider: 'anthropic',\n  system: 'TASK: COMPLIANCE\\nতুমি compliance reviewer। নিশ্চিত ফলের দাবি, উৎসহীন সংখ্যা বা মানহানিকর কথা থাকলে fail। শুধু JSON দাও: {\"verdict\":\"pass|fail\",\"issues\":[\"...\"]}',\n  user: state.draft } }];\n"
+      }
+    },
+    {
+      "id": "9c48f2fa-588b-5a65-9bfa-b20bf75f73cb",
+      "name": "Compliance",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.4,
+      "position": [
+        1540,
+        0
+      ],
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "lab08spec0000001"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "provider": "={{ $json.provider }}",
+            "system": "={{ $json.system }}",
+            "user": "={{ $json.user }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "provider",
+              "displayName": "provider",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string"
+            },
+            {
+              "id": "system",
+              "displayName": "system",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string"
+            },
+            {
+              "id": "user",
+              "displayName": "user",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string"
+            }
+          ]
+        },
+        "mode": "once",
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      }
+    },
+    {
+      "id": "50c70966-3373-5104-8afe-c95e3af1fa88",
+      "name": "Decide",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1760,
+        0
+      ],
+      "parameters": {
+        "jsCode": "const old = $('Ask compliance').first().json.state;\nlet v;\ntry { v = JSON.parse($input.first().json.text.replace(/^```json|```$/g, '')); } catch (e) { v = { verdict: 'fail', issues: ['reviewer-এর উত্তর পড়া যায়নি'] }; }\nconst state = { ...old, issues: v.issues ?? [], revision: old.revision + 1 };\nconst passed = v.verdict === 'pass';\nconst again = !passed && state.revision < 3;          // ⭐ loop-এর তালা: সর্বোচ্চ ৩ খসড়া\nreturn [{ json: { state, again, status: passed ? 'approved' : 'needs_human' } }];\n"
+      }
+    },
+    {
+      "id": "7eaaec42-2798-551d-bf75-bd7ed9c45023",
+      "name": "Try again?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        1980,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.again }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "c58cbef1-43c4-5b0e-8632-88d4ecb93883",
+      "name": "Reply",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        2200,
+        180
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ status: $json.status, drafts: $json.state.revision, facts: $json.state.facts.length, article: $json.state.draft, issues: $json.state.issues }) }}",
+        "options": {
+          "responseCode": 200
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Plan (supervisor)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Plan (supervisor)": {
+      "main": [
+        [
+          {
+            "node": "Research x3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Research x3": {
+      "main": [
+        [
+          {
+            "node": "Merge research",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge research": {
+      "main": [
+        [
+          {
+            "node": "Ask writer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ask writer": {
+      "main": [
+        [
+          {
+            "node": "Writer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Writer": {
+      "main": [
+        [
+          {
+            "node": "Ask compliance",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ask compliance": {
+      "main": [
+        [
+          {
+            "node": "Compliance",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Compliance": {
+      "main": [
+        [
+          {
+            "node": "Decide",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Decide": {
+      "main": [
+        [
+          {
+            "node": "Try again?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Try again?": {
+      "main": [
+        [
+          {
+            "node": "Ask writer",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Reply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "errorWorkflow": "lab03error000001"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "lab03error000001",
+  "name": "03b Error handler",
+  "active": false,
+  "nodes": [
+    {
+      "id": "7c4be6de-671d-51a8-ac26-f534c2440ef5",
+      "name": "Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "c784a0a5-f3f5-5b3a-9988-c312339e8720",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "slack_url",
+              "name": "slack_url",
+              "type": "string",
+              "value": "http://practice-ai:8900/slack"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      }
+    },
+    {
+      "id": "802927b4-110f-5e70-8c71-b63f64d6cd46",
+      "name": "Slack alert",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.slack_url }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: '🔥 ' + $json.workflow.name + ' ব্যর্থ। Node: ' + ($json.execution?.lastNodeExecuted ?? '?') + ' | ' + ($json.execution?.error?.message ?? $json.trigger?.error?.message ?? '') + ' | ' + ($json.execution?.url ?? '') }) }}",
+        "options": {
+          "timeout": 120000
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Slack alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true
+  }
+}

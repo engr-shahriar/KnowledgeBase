@@ -1,0 +1,205 @@
+{
+  "id": "lab04support0001",
+  "name": "04 Support agent (memory + tool)",
+  "active": false,
+  "nodes": [
+    {
+      "id": "dd44e85f-2790-5a00-8e38-c3e3f49be640",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.3,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "support",
+        "authentication": "headerAuth",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "labWebhook000001",
+          "name": "Webhook token"
+        }
+      },
+      "webhookId": "dd44e85f-2790-5a00-8e38-c3e3f49be640"
+    },
+    {
+      "id": "315e24cd-abe9-5694-9421-f989995e9a6c",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "shop_url",
+              "name": "shop_url",
+              "type": "string",
+              "value": "http://practice-ai:8900/shop"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      }
+    },
+    {
+      "id": "7cd48747-0e1b-541b-bb14-1f8ec9e92a88",
+      "name": "Support agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.body.message }}",
+        "options": {
+          "systemMessage": "তুমি একটি online দোকানের support সহকারী।\n- order-এর তথ্য লাগলে get_order tool ব্যবহার করো, কখনো আন্দাজ কোরো না।\n- tool-এ তথ্য না পেলে বলো যে একজন মানুষ যোগাযোগ করবেন।\n- refund বা টাকার কোনো প্রতিশ্রুতি দেবে না।\n- উত্তর ৩ বাক্যের মধ্যে, বাংলায়।",
+          "maxIterations": 6,
+          "enableStreaming": false
+        }
+      }
+    },
+    {
+      "id": "23f24e2d-b034-5ea9-9177-10e581865abc",
+      "name": "Claude",
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.6,
+      "position": [
+        352.0,
+        251.99999999999997
+      ],
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "id",
+          "value": "claude-opus-5-6"
+        },
+        "options": {
+          "maxTokensToSample": 4000,
+          "thinkingMode": "adaptive",
+          "effort": "low"
+        }
+      },
+      "credentials": {
+        "anthropicApi": {
+          "id": "labAnthropic0001",
+          "name": "Anthropic"
+        }
+      }
+    },
+    {
+      "id": "c8c5595d-27f2-5b5e-89de-0225b23f24ba",
+      "name": "Memory (last 6)",
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        528.0,
+        251.99999999999997
+      ],
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $('Webhook').first().json.body.customer_id }}:{{ $('Webhook').first().json.body.ticket_id }}",
+        "contextWindowLength": 6
+      }
+    },
+    {
+      "id": "3d17a45a-6c4d-5e31-8a95-cea449e09fc9",
+      "name": "get_order",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.5,
+      "position": [
+        704.0,
+        251.99999999999997
+      ],
+      "parameters": {
+        "toolDescription": "একটি order-এর অবস্থা জানায়। order_id ৪ অঙ্কের সংখ্যা, যেমন 1001।",
+        "method": "GET",
+        "url": "={{ $('Settings').first().json.shop_url }}/orders/{{ encodeURIComponent($fromAI('order_id', '৪ অঙ্কের order নম্বর', 'string')) }}",
+        "options": {
+          "timeout": 10000,
+          "response": {
+            "response": {
+              "neverError": true
+            }
+          }
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Support agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Support agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Memory (last 6)": {
+      "ai_memory": [
+        [
+          {
+            "node": "Support agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "get_order": {
+      "ai_tool": [
+        [
+          {
+            "node": "Support agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "errorWorkflow": "lab03error000001"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true
+  }
+}

@@ -1,0 +1,24 @@
+name: agent-eval
+on:
+  pull_request:
+    paths: ["agentic-ai/labs/**"]      # prompt/code বদলালেই
+permissions:
+  contents: read                        # least privilege
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10                 # আটকে গেলে bill নয়
+    defaults:
+      run:
+        working-directory: agentic-ai/labs
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Eval (practice server)
+        run: |
+          set -a; source practice.env; set +a
+          python3 mock_llm.py &
+          sleep 2
+          python3 m10_eval.py --provider anthropic --min-pass 0.9

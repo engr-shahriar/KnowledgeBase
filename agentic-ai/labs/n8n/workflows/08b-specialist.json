@@ -1,0 +1,389 @@
+{
+  "id": "lab08spec0000001",
+  "name": "08b Specialist (sub-workflow)",
+  "active": false,
+  "nodes": [
+    {
+      "id": "4b64e836-eb85-5853-912d-26bd8171e84a",
+      "name": "Input",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.3,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "inputSource": "workflowInputs",
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "provider",
+              "type": "string"
+            },
+            {
+              "name": "system",
+              "type": "string"
+            },
+            {
+              "name": "user",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "f4a2146f-18ee-55df-bf5e-ea5bc20ac573",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "openai_url",
+              "name": "openai_url",
+              "type": "string",
+              "value": "http://practice-ai:8900/v1"
+            },
+            {
+              "id": "anthropic_url",
+              "name": "anthropic_url",
+              "type": "string",
+              "value": "http://practice-ai:8900"
+            },
+            {
+              "id": "deepseek_url",
+              "name": "deepseek_url",
+              "type": "string",
+              "value": "http://practice-ai:8900"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      }
+    },
+    {
+      "id": "d83c5b05-18af-5060-8ecf-195acda0bd5c",
+      "name": "Build request",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// এক জায়গায় তিন provider-এর request-এর আকৃতি। প্রতিটি item = একটি আলাদা কাজ\nreturn $input.all().map(({ json: i }) => {\n  const max = 8000;\n  const shapes = {\n    openai: { url: i.openai_url + '/responses', body: {\n      model: 'gpt-6.2-sol', reasoning: { effort: 'low' }, max_output_tokens: max, store: false,\n      input: [{ role: 'developer', content: i.system }, { role: 'user', content: i.user }] } },\n    anthropic: { url: i.anthropic_url + '/v1/messages', body: {\n      model: 'claude-opus-5-6', max_tokens: max, output_config: { effort: 'medium' },\n      system: i.system, messages: [{ role: 'user', content: i.user }] } },\n    deepseek: { url: i.deepseek_url + '/chat/completions', body: {\n      model: 'deepseek-flash', thinking: { type: 'enabled' }, reasoning_effort: 'low', max_tokens: max,\n      messages: [{ role: 'system', content: i.system }, { role: 'user', content: i.user }] } },\n  };\n  if (!shapes[i.provider]) throw new Error('অচেনা provider: ' + i.provider);\n  return { json: { provider: i.provider, ...shapes[i.provider] } };\n});\n"
+      }
+    },
+    {
+      "id": "d65ec069-7c70-53d2-8b88-a5be1f97f613",
+      "name": "Which provider?",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.5,
+      "position": [
+        660,
+        0
+      ],
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "openai",
+                    "leftValue": "={{ $json.provider }}",
+                    "rightValue": "openai",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "openai"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "anthropic",
+                    "leftValue": "={{ $json.provider }}",
+                    "rightValue": "anthropic",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "anthropic"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "combinator": "and",
+                "conditions": [
+                  {
+                    "id": "deepseek",
+                    "leftValue": "={{ $json.provider }}",
+                    "rightValue": "deepseek",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ]
+              },
+              "renameOutput": true,
+              "outputKey": "deepseek"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "e9ad31a2-251b-5848-88b7-d8c2e9e551a9",
+      "name": "OpenAI",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        880,
+        -180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.url }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.body) }}",
+        "options": {
+          "timeout": 120000
+        },
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi"
+      },
+      "credentials": {
+        "openAiApi": {
+          "id": "labOpenAi00000001",
+          "name": "OpenAI"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000
+    },
+    {
+      "id": "4a685377-eab1-5843-8ccb-9f43175296d3",
+      "name": "Anthropic",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        880,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.url }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.body) }}",
+        "options": {
+          "timeout": 120000
+        },
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "anthropicApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2026-10-21"
+            }
+          ]
+        }
+      },
+      "credentials": {
+        "anthropicApi": {
+          "id": "labAnthropic0001",
+          "name": "Anthropic"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000
+    },
+    {
+      "id": "1de5c64e-dab4-58c0-baaf-54be231c6e4f",
+      "name": "DeepSeek",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        880,
+        180
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $json.url }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.body) }}",
+        "options": {
+          "timeout": 120000
+        },
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "deepSeekApi"
+      },
+      "credentials": {
+        "deepSeekApi": {
+          "id": "labDeepSeek00001",
+          "name": "DeepSeek"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000
+    },
+    {
+      "id": "49382ac9-7de4-5d79-ad16-9a9f2f5d96a9",
+      "name": "Normalize",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// তিন আকৃতির উত্তর → এক আকৃতি { text, tokens }; অসম্পূর্ণ উত্তর হলে error\nreturn $input.all().map(({ json: r }) => {\n  let text, done, tokens;\n  if (r.choices) {\n    text = r.choices[0].message.content; done = r.choices[0].finish_reason === 'stop';\n    tokens = r.usage.total_tokens;\n  } else if (r.output) {\n    text = r.output.filter(o => o.type === 'message').flatMap(o => o.content)\n      .filter(c => c.type === 'output_text').map(c => c.text).join('');\n    done = r.status === 'completed'; tokens = r.usage.total_tokens;\n  } else {\n    text = r.content.filter(b => b.type === 'text').map(b => b.text).join('');\n    done = r.stop_reason === 'end_turn'; tokens = r.usage.input_tokens + r.usage.output_tokens;\n  }\n  if (!done || !text) throw new Error('model-এর উত্তর অসম্পূর্ণ');\n  return { json: { text, tokens } };\n});\n"
+      }
+    }
+  ],
+  "connections": {
+    "Input": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Build request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build request": {
+      "main": [
+        [
+          {
+            "node": "Which provider?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Which provider?": {
+      "main": [
+        [
+          {
+            "node": "OpenAI",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Anthropic",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "DeepSeek",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI": {
+      "main": [
+        [
+          {
+            "node": "Normalize",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic": {
+      "main": [
+        [
+          {
+            "node": "Normalize",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "DeepSeek": {
+      "main": [
+        [
+          {
+            "node": "Normalize",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true
+  }
+}

@@ -178,3 +178,33 @@ Asterisk PBX-এর সবকিছু সহজ ভাষায়, প্র�
 | Expert | 37 | [Troubleshooting Playbook: সমস্যা → ধাপে ধাপে সমাধান](asterisk/37-troubleshooting-playbook.md) |
 | Expert | 38 | [Cheatsheet: এক জায়গায় সব](asterisk/38-cheatsheet.md) |
 | Expert | 39 | [Expert হওয়ার পথ: Capstone, Interview, Roadmap](asterisk/39-expert-path.md) |
+
+### Agentic AI: শূন্য থেকে Expert
+
+Folder: [`agentic-ai/`](agentic-ai/README.md) · ২১টি module · Beginner → Expert
+
+ChatGPT, Claude, DeepSeek ও n8n দিয়ে নির্ভরযোগ্য AI agent: model বাছাই, contract prompting, memory, tool ও MCP, reasoning loop, RAG, multi-agent, মানুষের অনুমোদন, security, eval ও capstone। সাথে LangGraph, OpenAI Agents SDK, Claude Agent SDK, CrewAI, Pydantic AI, LiteLLM, Ollama, pgvector/Qdrant, Langfuse, promptfoo ও coding agent। API key ছাড়াই চলে এমন lab সহ।
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 00 | [প্রস্তুতি: Terminal, API Key ও বিনা টাকার Lab](agentic-ai/00-setup.md) |
+| Beginner | 01 | [Agentic AI-র ধারণা ও Model Routing](agentic-ai/01-mental-models-and-routing.md) |
+| Beginner | 02 | [চুক্তির মতো Prompt ও Structured Output](agentic-ai/02-contract-prompting-structured-outputs.md) |
+| Beginner | 03 | [n8n: শূন্য থেকে চালু Workflow](agentic-ai/03-n8n-setup.md) |
+| Intermediate | 04 | [AI Agent Node, Memory ও Context Hygiene](agentic-ai/04-memory-and-context.md) |
+| Intermediate | 05 | [Tool, API, MCP ও Idempotency](agentic-ai/05-tools-apis-mcp.md) |
+| Advanced | 06 | [Reasoning Model ও যাচাইয়ের Loop](agentic-ai/06-reasoning-and-verification.md) |
+| Advanced | 07 | [RAG ও Document Agent](agentic-ai/07-rag-and-document-agents.md) |
+| Advanced | 08 | [n8n-এ Multi-Agent Orchestration](agentic-ai/08-multi-agent-orchestration.md) |
+| Expert | 09 | [Human-in-the-Loop ও Guardrail](agentic-ai/09-human-in-the-loop-guardrails.md) |
+| Expert | 10 | [Eval, Observability ও Capstone](agentic-ai/10-evals-observability-capstone.md) |
+| Tool | 11 | [LangGraph: নিয়ন্ত্রিত Agent, Code-এ](agentic-ai/11-langgraph.md) |
+| Tool | 12 | [OpenAI Agents SDK](agentic-ai/12-openai-agents-sdk.md) |
+| Tool | 13 | [Claude Agent SDK](agentic-ai/13-claude-agent-sdk.md) |
+| Tool | 14 | [CrewAI ও Pydantic AI](agentic-ai/14-crewai-pydantic-ai.md) |
+| Tool | 15 | [LiteLLM: সব Model-এর এক দরজা](agentic-ai/15-litellm-gateway.md) |
+| Tool | 16 | [Ollama: নিজের কম্পিউটারে Model](agentic-ai/16-ollama-local-models.md) |
+| Tool | 17 | [Vector Database: pgvector ও Qdrant](agentic-ai/17-vector-databases.md) |
+| Tool | 18 | [Langfuse ও promptfoo: দেখা আর মাপা](agentic-ai/18-langfuse-promptfoo.md) |
+| Tool | 19 | [Coding Agent: Claude Code, Codex, Gemini CLI, OpenCode](agentic-ai/19-coding-agents-cli.md) |
+| Expert | 20 | [Cheatsheet, Troubleshooting ও Expert Roadmap](agentic-ai/20-cheatsheet-troubleshooting-roadmap.md) |

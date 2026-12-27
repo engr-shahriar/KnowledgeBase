@@ -1,0 +1,6 @@
+{"id":"leave-1","question":"বার্ষিক ছুটি বছরে কত দিন?","expect":"answer","must_include":["১৮"],"expected":"স্থায়ী কর্মী বছরে ১৮ দিন বার্ষিক ছুটি পান"}
+{"id":"leave-2","question":"অসুস্থতার ছুটি নিতে কখন ডাক্তারের সনদ লাগবে?","expect":"answer","must_include":["৩"],"expected":"টানা ৩ দিনের বেশি অসুস্থতার ছুটিতে ডাক্তারের সনদ লাগবে"}
+{"id":"exp-1","question":"ভ্রমণের সময় খাবারের দৈনিক সর্বোচ্চ কত টাকা?","expect":"answer","must_include":["১২০০"],"expected":"খাবারের জন্য দৈনিক সর্বোচ্চ ১২০০ টাকা"}
+{"id":"lap-1","question":"Laptop হারালে কত ঘণ্টার মধ্যে জানাতে হবে?","expect":"answer","must_include":["২৪"],"expected":"Laptop হারালে ২৪ ঘণ্টার মধ্যে IT বিভাগকে জানাতে হবে"}
+{"id":"none-1","question":"অফিসে পোষা বিড়াল আনা যাবে?","expect":"abstain"}
+{"id":"none-2","question":"CEO-র জন্মদিন কবে?","expect":"abstain"}

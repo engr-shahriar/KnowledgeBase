@@ -1,0 +1,15 @@
+model_list:
+  - model_name: cheap
+    litellm_params: {model: deepseek/deepseek-flash, api_key: os.environ/DEEPSEEK_API_KEY, api_base: os.environ/DEEPSEEK_BASE_URL}
+  - model_name: cheap-backup
+    litellm_params: {model: openai/gpt-6-luna, api_key: os.environ/OPENAI_API_KEY, api_base: os.environ/OPENAI_BASE_URL}
+  - model_name: smart
+    litellm_params: {model: anthropic/claude-opus-5-6, api_key: os.environ/ANTHROPIC_API_KEY, api_base: os.environ/ANTHROPIC_BASE_URL}
+litellm_settings:
+  num_retries: 2
+  request_timeout: 120
+  drop_params: true
+  fallbacks:
+    - cheap: [cheap-backup]
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY

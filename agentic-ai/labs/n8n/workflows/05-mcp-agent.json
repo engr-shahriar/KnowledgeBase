@@ -1,0 +1,149 @@
+{
+  "id": "lab05mcp00000001",
+  "name": "05 Agent + MCP tools",
+  "active": false,
+  "nodes": [
+    {
+      "id": "77e0d4b2-cc1f-510a-9cb0-9816fea11b9d",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.3,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "goal",
+        "authentication": "headerAuth",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "labWebhook000001",
+          "name": "Webhook token"
+        }
+      },
+      "webhookId": "77e0d4b2-cc1f-510a-9cb0-9816fea11b9d"
+    },
+    {
+      "id": "9d91bfc1-ea5d-527f-aa8f-1a91104f85f1",
+      "name": "Task agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.body.goal }}",
+        "options": {
+          "systemMessage": "তুমি কাজের সহকারী। আবহাওয়া জানতে get_weather, আর কাজ লিখে রাখতে create_task ব্যবহার করো। একই কাজ দুবার বানাবে না।",
+          "maxIterations": 6,
+          "enableStreaming": false
+        }
+      }
+    },
+    {
+      "id": "2a417cf9-7944-521c-bde1-4c1b240bc6ed",
+      "name": "GPT",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3,
+      "position": [
+        176.0,
+        251.99999999999997
+      ],
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "id",
+          "value": "gpt-6.2-sol"
+        },
+        "responsesApiEnabled": true,
+        "options": {
+          "reasoningEffort": "low"
+        }
+      },
+      "credentials": {
+        "openAiApi": {
+          "id": "labOpenAi00000001",
+          "name": "OpenAI"
+        }
+      }
+    },
+    {
+      "id": "05fe9550-9e75-59d0-90e2-828eabe63b85",
+      "name": "MCP tools",
+      "type": "@n8n/n8n-nodes-langchain.mcpClientTool",
+      "typeVersion": 1.4,
+      "position": [
+        396.0,
+        251.99999999999997
+      ],
+      "parameters": {
+        "endpointUrl": "http://mcp:8901/mcp",
+        "serverTransport": "httpStreamable",
+        "authentication": "bearerAuth",
+        "include": "selected",
+        "includeTools": [
+          "get_weather",
+          "create_task"
+        ],
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "credentials": {
+        "httpBearerAuth": {
+          "id": "labMcp0000000001",
+          "name": "MCP token"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Task agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GPT": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Task agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "MCP tools": {
+      "ai_tool": [
+        [
+          {
+            "node": "Task agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "errorWorkflow": "lab03error000001"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true
+  }
+}

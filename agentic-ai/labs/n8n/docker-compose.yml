@@ -1,0 +1,117 @@
+# চালু:   docker compose up -d
+# সব সহ: docker compose --profile prod up -d   (Caddy + HTTPS)
+services:
+  postgres:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: n8n
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?.env-এ POSTGRES_PASSWORD দিন}
+      POSTGRES_DB: n8n
+    volumes:
+      - pg_data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U n8n -d n8n"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  n8n:
+    image: n8nio/n8n:${N8N_VERSION:-3.7.6}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5678:5678"
+    environment:
+      N8N_ENCRYPTION_KEY: ${N8N_ENCRYPTION_KEY:?.env-এ N8N_ENCRYPTION_KEY দিন}
+      DB_TYPE: postgresdb
+      DB_POSTGRESDB_HOST: postgres
+      DB_POSTGRESDB_DATABASE: n8n
+      DB_POSTGRESDB_USER: n8n
+      DB_POSTGRESDB_PASSWORD: ${POSTGRES_PASSWORD}
+      N8N_LISTEN_ADDRESS: 0.0.0.0
+      N8N_HOST: ${N8N_HOST:-localhost}
+      N8N_PROTOCOL: ${N8N_PROTOCOL:-http}
+      WEBHOOK_URL: ${WEBHOOK_URL:-http://localhost:5678/}
+      N8N_PROXY_HOPS: ${N8N_PROXY_HOPS:-0}
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      GENERIC_TIMEZONE: Asia/Dhaka
+      TZ: Asia/Dhaka
+      EXECUTIONS_DATA_PRUNE: "true"
+      EXECUTIONS_DATA_MAX_AGE: "168"
+      EXECUTIONS_TIMEOUT: "600"
+    volumes:
+      - n8n_data:/home/node/.n8n
+      - ./workflows:/workflows:ro
+      - ./backup:/backup
+      - ./practice-credentials.json:/practice-credentials.json:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # অনুশীলনের জন্য: নকল AI, আর নকল email inbox (http://localhost:8025)
+  practice-ai:
+    image: python:3.13-alpine
+    restart: unless-stopped
+    command: python /labs/mock_llm.py
+    environment:
+      MOCK_DELAY: ${MOCK_DELAY:-0}
+    ports:
+      - "127.0.0.1:8900:8900"
+    volumes:
+      - ..:/labs:ro
+  mailpit:
+    image: axllent/mailpit
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8025:8025"
+
+  # Module 05: MCP server
+  mcp:
+    profiles: ["mcp"]
+    image: python:3.13-slim
+    restart: unless-stopped
+    command: sh -c "pip install -q 'mcp>=2,<3' && python /labs/m05_mcp_server.py"
+    environment:
+      MCP_TOKEN: ${MCP_TOKEN:-practice-mcp-token}
+      MCP_HOST: 0.0.0.0
+      MCP_ALLOWED_HOSTS: mcp:8901
+      OPENAI_API_KEY: practice
+      TASK_DB: /data/tasks.db
+    volumes:
+      - ..:/labs:ro
+      - mcp_data:/data
+
+  # Module 07: retrieval server
+  rag:
+    profiles: ["rag"]
+    image: python:3.13-alpine
+    restart: unless-stopped
+    working_dir: /labs
+    command: python m07_rag.py serve
+    environment:
+      OPENAI_API_KEY: ${RAG_OPENAI_API_KEY:-practice}
+      OPENAI_BASE_URL: ${RAG_OPENAI_BASE_URL:-http://practice-ai:8900/v1}
+    volumes:
+      - ..:/labs:ro
+    depends_on:
+      - practice-ai
+
+  caddy:
+    profiles: ["prod"]
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      N8N_LISTEN_ADDRESS: 0.0.0.0
+      N8N_HOST: ${N8N_HOST:-localhost}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+
+volumes:
+  pg_data:
+  n8n_data:
+  mcp_data:
+  caddy_data:

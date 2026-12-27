@@ -1,0 +1,16 @@
+description: একই প্রশ্নে তিন model-এর তুলনা
+prompts:
+  - "এক শব্দে উত্তর দাও: {{question}}"
+providers:
+  - id: openai:responses:gpt-6-luna
+    config: {reasoning: {effort: low}, max_output_tokens: 2000}
+  - id: anthropic:messages:claude-opus-5-5     # promptfoo 0.128 এখনো 5.6 চেনে না: temperature পাঠিয়ে 400 খায়
+    config: {max_tokens: 2000}
+  - id: deepseek:deepseek-flash
+    config: {apiBaseUrl: "{{env.DEEPSEEK_BASE_URL}}"}
+defaultTest:
+  assert:
+    - {type: latency, threshold: 15000}
+tests:
+  - vars: {question: "বাংলাদেশের রাজধানী কোথায়?"}
+    assert: [{type: icontains-any, value: ["ঢাকা", "dhaka"]}]
