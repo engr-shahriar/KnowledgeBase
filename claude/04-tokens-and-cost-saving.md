@@ -34,7 +34,7 @@ Claude লেখা অক্ষরে অক্ষরে বা শব্দে
 |---|---|---|
 | **Input token** | Claude যা কিছু পড়ে: আপনার message, file, project knowledge, instruction, আর **আগের পুরো chat**। | প্রতি token-এ সস্তা |
 | **Output token** | Claude যা লেখে, তার ভেতরের চিন্তাসহ। | প্রতি token-এ input-এর প্রায় **৫ গুণ দামি** |
-| **Cached input** | যে input Claude খুব সম্প্রতি দেখেছে আর আবার ব্যবহার করতে পারে (API prompt caching)। | স্বাভাবিক input দামের প্রায় **১০%** |
+| **Cached input** | যে input Claude খুব সম্প্রতি দেখেছে আর আবার ব্যবহার করতে পারে (API prompt caching)। | স্বাভাবিক input দামের মাত্র **৫–১০%** (Opus/Sonnet 5.5-এ ৫%) |
 
 ## ৩. আসলে কীভাবে token খরচ হয় (লুকানো গুণক)
 
@@ -99,7 +99,7 @@ Turn 20:                                             → প্রতি turn-�
 
 ### API developer-দের জন্য
 
-22. **Prompt caching:** prompt-এর স্থির শুরুর অংশ (system prompt, tool, বড় document) cacheable চিহ্নিত করুন; বারবার পড়তে খরচ ~১০% (Module 14)।
+22. **Prompt caching:** prompt-এর স্থির শুরুর অংশ (system prompt, tool, বড় document) cacheable চিহ্নিত করুন; বারবার পড়তে খরচ ৫–১০% (Module 14, বিস্তারিত Module 20)।
 23. **Batch API:** জরুরি নয় এমন কাজে Message Batches API **৫০% সস্তা**।
 24. **`max_tokens` যুক্তিসঙ্গত রাখুন আর সংক্ষিপ্ত output চান**: output token-ই দামি।
 25. **`effort` ব্যবহার করুন** (`low`/`medium`/`high`/`xhigh`/`max`), চিন্তার গভীরতার বিনিময়ে খরচ কমাতে, আর পাঠানোর আগে `count_tokens` endpoint দিয়ে **token গুনুন**।
@@ -113,7 +113,7 @@ Turn 20:                                             → প্রতি turn-�
 | Claude Opus 5.5 | $4.00 | $20.00 | উচ্চ দক্ষতা |
 | Claude Fable 5.2 | $8.00 | $40.00 | সবচেয়ে দক্ষ |
 
-Batch API = ৫০% ছাড়। Cache read ≈ input দামের ১০%। বর্তমান সংখ্যার জন্য সবসময় https://claude.com/pricing (API অংশ) দেখুন।
+Batch API = ৫০% ছাড়। Cache read ≈ input দামের ৫–১০% (Opus 5.5: $0.20, Sonnet 5.5: $0.10 প্রতি ১০ লাখ token)। বর্তমান সংখ্যার জন্য সবসময় https://claude.com/pricing (API অংশ) দেখুন।
 
 ### উদাহরণ হিসাব: API-তে একটা কাজের খরচ কত?
 

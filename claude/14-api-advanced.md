@@ -213,7 +213,7 @@ response = client.messages.create(
 
 **Files API:** একটা file একবার upload করুন (`client.files.upload(...)`), একটা `file_id` পান, আর byte বারবার না পাঠিয়ে অনেক request-এ সেটা উল্লেখ করুন।
 
-## ৬. Prompt caching: বারবারের input-এ ~১০% খরচ
+## ৬. Prompt caching: বারবারের input-এ ৫–১০% খরচ
 
 অনেক request যদি একই বড় content দিয়ে শুরু হয় (লম্বা system prompt, একটা manual, একটা codebase, tool definition), সেটা cache করুন।
 
@@ -236,10 +236,11 @@ r2 = ask("What does error E42 mean?")
 print(r1.usage.cache_creation_input_tokens, r2.usage.cache_read_input_tokens)
 ```
 
-- প্রথম call cache **লেখে** (স্বাভাবিক দামের চেয়ে সামান্য বেশি); cache-এর মেয়াদের ভেতরে (default ৫ মিনিট, প্রতি ব্যবহারে নবায়ন হয়; ১ ঘণ্টার option-ও আছে) পরের call গুলো এটা input দামের ~১০%-এ **পড়ে** আর দ্রুত উত্তর দেয়।
+- প্রথম call cache **লেখে** (স্বাভাবিক দামের চেয়ে সামান্য বেশি); cache-এর মেয়াদের ভেতরে (default ৫ মিনিট, প্রতি ব্যবহারে নবায়ন হয়; ১ ঘণ্টার option-ও আছে) পরের call গুলো এটা input দামের ৫–১০%-এ (Opus/Sonnet 5.5-এ ৫%) **পড়ে** আর দ্রুত উত্তর দেয়।
 - Cache একটা **হুবহু prefix** মেলায়: ক্রম হলো `tools` → `system` → `messages`। স্থির content আগে রাখুন; বদলায় এমন জিনিস (তারিখ, ব্যবহারকারীর প্রশ্ন) cache করা অংশের পরে রাখুন।
 - সবচেয়ে সহজ option: request-এর top level-এ `cache_control={"type": "ephemeral"}` দিলে স্বয়ংক্রিয়ভাবে cache হয়।
 - যাচাই: বারবারের call-এ `usage.cache_read_input_tokens` > 0 হওয়া উচিত।
+- পূর্ণ হিসাব, chatbot-এ caching আর cache কেন ভাঙে: **Module 20**।
 
 ## ৭. Message Batches: জরুরি নয় এমন কাজে ৫০% ছাড়
 

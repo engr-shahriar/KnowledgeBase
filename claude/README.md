@@ -74,6 +74,14 @@
 |---|---|---|
 | 17 | [Claude-কে দৈনন্দিন কাজের assistant বানানো](17-daily-work-assistant.md) | Profile, connector, project, skill আর Cowork মিলিয়ে নিজের work assistant; প্রতিদিনের রুটিন, তৈরি আর analysis |
 | 18 | [YouTube ও social media-র জন্য content তৈরি](18-content-creation-youtube.md) | আইডিয়া, research, script, title/thumbnail, SEO, Shorts/Reels-এ রূপান্তর, calendar, AI disclosure আর copyright |
+| 19 | [AI দিয়ে video: animated storyline, explainer, technical tutorial](19-ai-video-animation.md) | Character Bible, shot list, Veo/Kling/Runway, ElevenLabs voice, Remotion ও Manim (Claude Code), OBS দিয়ে tutorial |
+
+### Level 6: গভীরে (Expert deep-dive)
+
+| # | Module | যা শিখবেন |
+|---|---|---|
+| 20 | [Context management, token optimization আর prompt caching](20-context-and-caching.md) | Context window কীভাবে ভরে, claude.ai ও Claude Code-এ context সামলানো, token মাপা, caching-এর হিসাব ও code, cache কেন ভাঙে |
+| 21 | [Claude Code-এর সব option আর আধুনিক tool](21-ecosystem-and-modern-tools.md) | Claude Code-এর ৬টা জায়গা, project file ও scope, skill/subagent/hook/MCP/plugin, নিজের plugin marketplace, SDK, n8n/Cursor/Copilot সহ আধুনিক tool |
 
 ---
 

@@ -4,7 +4,7 @@
 
 **সময়:** ২ ঘণ্টা (setup + একটা পূর্ণ video-র workflow) · **Level:** Beginner → Power user · **লাগবে:** claude.ai account (Pro হলে ভালো), ঐচ্ছিক: Google Drive connector, Cowork
 
-> **Claude কী করে আর কী করে না:** Claude লেখা, পরিকল্পনা, research, analysis, আর artifact (thumbnail-এর খসড়া layout, chart, ছোট tool) বানাতে পারে। এটা video record, edit বা আসল ছবি/কণ্ঠস্বর তৈরি করে না; সেজন্য আপনার camera, editing software (যেমন DaVinci Resolve, CapCut, Premiere) আর design tool (Canva, Photoshop) লাগবে। Claude সেগুলোর জন্য ঠিক কী করতে হবে তার পরিকল্পনা আর লেখা দেয়।
+> **Claude কী করে আর কী করে না:** Claude লেখা, পরিকল্পনা, research, analysis, আর artifact (thumbnail-এর খসড়া layout, chart, ছোট tool) বানাতে পারে। এটা video record, edit বা আসল ছবি/কণ্ঠস্বর তৈরি করে না; সেজন্য আপনার camera, editing software (যেমন DaVinci Resolve, CapCut, Premiere) আর design tool (Canva, Photoshop) লাগবে। Claude সেগুলোর জন্য ঠিক কী করতে হবে তার পরিকল্পনা আর লেখা দেয়। AI দিয়ে animated গল্প, explainer আর technical tutorial video বানানোর পুরো ধাপ (Veo, Kling, Runway, ElevenLabs, Remotion, Manim, OBS) আছে **[Module 19](19-ai-video-animation.md)**-এ।
 
 ---
 
@@ -201,4 +201,4 @@ duration সবচেয়ে ভালো/খারাপ, কোন বিষ
 - [ ] এক video থেকে একাধিক platform-এর content বানাতে পারি।
 - [ ] AI disclosure, মৌলিকতা আর copyright-এর নিয়ম জানি ও মানি।
 
-**পরবর্তী:** [Course index-এ ফিরে যান](README.md)
+**পরবর্তী:** [Module 19: AI দিয়ে video: animated storyline, explainer আর technical tutorial](19-ai-video-animation.md)
