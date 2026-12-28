@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="Global, database, table, column" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Permission-এর চার তলা</text>
+<rect x="50" y="62" width="820" height="58" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="87.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Global: *.*</text>
+<text x="460.0" y="109.5" font-size="14" fill="#212529" text-anchor="middle">সব database। শুধু DBA</text>
+<rect x="50" y="130" width="670" height="58" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="385.0" y="155.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Database: shop.*</text>
+<text x="385.0" y="177.5" font-size="14" fill="#212529" text-anchor="middle">app, backup</text>
+<rect x="50" y="198" width="520" height="58" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="310.0" y="223.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Table: shop.orders</text>
+<text x="310.0" y="245.5" font-size="14" fill="#212529" text-anchor="middle">report</text>
+<rect x="50" y="266" width="370" height="58" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="235.0" y="291.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Column: (name, city)</text>
+<text x="235.0" y="313.5" font-size="14" fill="#212529" text-anchor="middle">phone লুকানো</text>
+<text x="690" y="300" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>↑ যত ওপরে, তত বিপজ্জনক</text>
+<text x="460" y="350" font-size="15" fill="#495057" text-anchor="middle">যে তলায় কাজ চলে, তার মধ্যে সবচেয়ে নিচেরটা দিন</text>
+</svg>

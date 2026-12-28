@@ -1,0 +1,10 @@
+[Unit]
+Description=Run MySQL backup every night
+
+[Timer]
+OnCalendar=*-*-* 02:30:00
+RandomizedDelaySec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

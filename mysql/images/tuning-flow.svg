@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 280" width="920" height="280" role="img" aria-label="পাঁচ ধাপ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="278" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>&quot;Site ধীর&quot;: মাপা দিয়ে শুরু</text>
+<rect x="20" y="70" width="160" height="80" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="100.0" y="106.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>১. কী চলছে</text>
+<text x="100.0" y="128.5" font-size="14" fill="#212529" text-anchor="middle">PROCESSLIST</text>
+<line x1="181" y1="110" x2="199" y2="110" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="70" width="160" height="80" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="280.0" y="106.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>২. কোনটা ভারী</text>
+<text x="280.0" y="128.5" font-size="14" fill="#212529" text-anchor="middle">slow log, sys</text>
+<line x1="361" y1="110" x2="379" y2="110" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="380" y="70" width="160" height="80" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460.0" y="106.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৩. কেন</text>
+<text x="460.0" y="128.5" font-size="14" fill="#212529" text-anchor="middle">EXPLAIN</text>
+<line x1="541" y1="110" x2="559" y2="110" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="560" y="70" width="160" height="80" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="640.0" y="106.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৪. ঠিক করা</text>
+<text x="640.0" y="128.5" font-size="14" fill="#212529" text-anchor="middle">index, query</text>
+<line x1="721" y1="110" x2="739" y2="110" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="740" y="70" width="160" height="80" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="820.0" y="106.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>৫. আবার মাপা</text>
+<text x="820.0" y="128.5" font-size="14" fill="#212529" text-anchor="middle">আগে ও পরে</text>
+<rect x="160" y="185" width="600" height="70" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="216.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>এগুলোর পরে তবেই: buffer pool, setting, নতুন hardware</text>
+<text x="460.0" y="238.5" font-size="14" fill="#212529" text-anchor="middle">একবারে একটা বদল</text>
+</svg>

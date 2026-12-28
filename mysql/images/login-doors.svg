@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="user, host, password, তারপর permission" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="298" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Login-এর দুই দরজা</text>
+<rect x="20" y="110" width="160" height="85" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="100.0" y="138.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>রহিম আসছে</text>
+<text x="100.0" y="160.5" font-size="13" fill="#212529" text-anchor="middle">user: app</text>
+<text x="100.0" y="181.5" font-size="13" fill="#212529" text-anchor="middle">192.168.56.12 থেকে</text>
+<rect x="235" y="95" width="250" height="115" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="360.0" y="138.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>দরজা ১: পরিচয়</text>
+<text x="360.0" y="160.5" font-size="14" fill="#212529" text-anchor="middle">app@192.168.56.12 আছে?</text>
+<text x="360.0" y="181.5" font-size="14" fill="#212529" text-anchor="middle">password ঠিক? lock নেই?</text>
+<rect x="540" y="95" width="220" height="115" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="650.0" y="138.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>দরজা ২: Permission</text>
+<text x="650.0" y="160.5" font-size="14" fill="#212529" text-anchor="middle">এই table-এ</text>
+<text x="650.0" y="181.5" font-size="14" fill="#212529" text-anchor="middle">এই কাজ পারবে?</text>
+<rect x="805" y="120" width="95" height="65" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="852.5" y="149.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>কাজ</text>
+<text x="852.5" y="171.0" font-size="14" fill="#212529" text-anchor="middle">হলো</text>
+<line x1="182" y1="152" x2="233" y2="152" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="487" y1="152" x2="538" y2="152" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="762" y1="152" x2="803" y2="152" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="360" y1="212" x2="360" y2="248" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="360" y="270" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>না: Error 1045 বা 1130</text>
+<line x1="650" y1="212" x2="650" y2="248" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="650" y="270" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>না: Error 1142</text>
+</svg>

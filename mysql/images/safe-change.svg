@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-label="পাঁচ ধাপ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="258" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>নিরাপদ UPDATE ও DELETE</text>
+<rect x="20" y="75" width="158" height="80" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="99.0" y="111.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>১. SELECT</text>
+<text x="99.0" y="133.5" font-size="14" fill="#212529" text-anchor="middle">একই WHERE দিয়ে</text>
+<line x1="180" y1="115" x2="198" y2="115" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="75" width="158" height="80" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="279.0" y="111.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>২. START</text>
+<text x="279.0" y="133.5" font-size="14" fill="#212529" text-anchor="middle">TRANSACTION</text>
+<line x1="360" y1="115" x2="378" y2="115" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="380" y="75" width="158" height="80" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="459.0" y="111.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৩. UPDATE</text>
+<text x="459.0" y="133.5" font-size="14" fill="#212529" text-anchor="middle">একই WHERE</text>
+<line x1="540" y1="115" x2="558" y2="115" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="560" y="75" width="158" height="80" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="639.0" y="111.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>৪. দেখুন</text>
+<text x="639.0" y="133.5" font-size="14" fill="#212529" text-anchor="middle">কয়টা বদলাল?</text>
+<line x1="720" y1="115" x2="738" y2="115" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="740" y="75" width="158" height="80" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="819.0" y="111.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৫. COMMIT</text>
+<text x="819.0" y="133.5" font-size="14" fill="#212529" text-anchor="middle">ঠিক থাকলে</text>
+<path d="M640 157 C640 215 280 215 280 160" fill="none" stroke="#b3291e" stroke-width="2" marker-end="url(#a)" stroke-dasharray='6 5'/>
+<text x="460" y="232" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>গোলমাল? ROLLBACK: কিছুই হয়নি</text>
+</svg>

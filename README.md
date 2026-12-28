@@ -155,6 +155,45 @@ Folder: [`webserver/`](webserver/README.md) · ৮টি module + ছবি + la
 | Intermediate → Expert | 07 | [Java-তে HTTPS: Tomcat, Spring Boot](webserver/07-java-https.md) |
 | সব স্তর | 08 | [নবায়ন, Troubleshooting ও Cheat sheet](webserver/08-renew-troubleshoot.md) |
 
+### MySQL Database Administration (Linux): শূন্য থেকে Expert
+
+Folder: [`mysql/`](mysql/README.md) · ৩০টি module + ২৮টা ছবি + পরীক্ষা করা labs · Beginner → Expert
+
+Database, table, schema design, user ও permission, index, backup ও restore, PITR, migration, version upgrade, replication, cluster। রোজকার সব command এক পাতায়: [Cheat Sheet](mysql/29-cheat-sheet.md)।
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 01 | [Database ও MySQL কী: একদম শুরু](mysql/01-what-is-mysql.md) |
+| Beginner | 02 | [Linux-এ Install ও প্রথম নিরাপত্তা](mysql/02-install-on-linux.md) |
+| Beginner | 03 | [mysql Client: রোজকার হাতিয়ার](mysql/03-mysql-client.md) |
+| Beginner → Intermediate | 04 | [Server-এর ভেতর: File, Config, Log ও Service](mysql/04-config-files-logs.md) |
+| Beginner | 05 | [Database ও Schema: তৈরি, দেখা, মোছা](mysql/05-databases-and-charset.md) |
+| Beginner | 06 | [Table ও Data Type](mysql/06-tables-and-data-types.md) |
+| Beginner | 07 | [Data নিয়ে কাজ: INSERT, SELECT, UPDATE, DELETE](mysql/07-insert-select-update-delete.md) |
+| Beginner → Intermediate | 08 | [JOIN, GROUP BY ও Report](mysql/08-joins-and-reports.md) |
+| Intermediate | 09 | [Table বদলানো: ALTER TABLE ও বড় Table-এ Online DDL](mysql/09-alter-table-online-ddl.md) |
+| Intermediate | 10 | [Schema Design: ভালো নকশা কীভাবে করবেন](mysql/10-schema-design.md) |
+| Intermediate | 11 | [View, Procedure, Trigger ও Event](mysql/11-views-procedures-triggers-events.md) |
+| Intermediate | 12 | [User তৈরি, Password ও Lock](mysql/12-users-and-passwords.md) |
+| Intermediate | 13 | [Permission: GRANT, REVOKE ও Role](mysql/13-privileges-and-roles.md) |
+| Intermediate → Advanced | 14 | [Security: দূর থেকে ঢোকা, TLS, Firewall ও Root উদ্ধার](mysql/14-security-remote-tls.md) |
+| Intermediate → Advanced | 15 | [InnoDB: Transaction, Lock ও Deadlock](mysql/15-transactions-locks-deadlocks.md) |
+| Intermediate → Advanced | 16 | [Index ও EXPLAIN: ধীর query কে দ্রুত করা](mysql/16-indexes-and-explain.md) |
+| Advanced | 17 | [Performance: Slow Query ধরা ও Server Tuning](mysql/17-slow-queries-and-tuning.md) |
+| Intermediate | 18 | [Backup ১: mysqldump ও MySQL Shell (Logical Backup)](mysql/18-backup-mysqldump-shell.md) |
+| Advanced | 19 | [Backup ২: XtraBackup ও CLONE (Physical Backup)](mysql/19-backup-xtrabackup-clone.md) |
+| Advanced | 20 | [Binary Log ও Point-in-Time Recovery (PITR)](mysql/20-binlog-and-pitr.md) |
+| Advanced | 21 | [Backup ৩: Automation, দূরে রাখা ও Restore Test](mysql/21-backup-automation.md) |
+| Advanced | 22 | [Migration ১: এক Server থেকে আরেক Server-এ](mysql/22-migration-between-servers.md) |
+| Advanced | 23 | [Migration ২: Schema Migration (version ধরে গঠন বদলানো)](mysql/23-schema-migrations.md) |
+| Advanced | 24 | [Migration ৩: Version Upgrade (8.0 → 8.4 → 9.7)](mysql/24-version-upgrade.md) |
+| Advanced | 25 | [Replication: একই Data দুই Server-এ](mysql/25-replication.md) |
+| Expert | 26 | [High Availability: InnoDB Cluster, Router ও ProxySQL](mysql/26-high-availability-cluster.md) |
+| Advanced | 27 | [রোজকার পরিচর্যা: Monitoring, Disk ও Partition](mysql/27-monitoring-and-maintenance.md) |
+| Advanced | 28 | [Troubleshooting: সমস্যা ধরে সমাধান](mysql/28-troubleshooting.md) |
+| সব স্তর | 29 | [Cheat Sheet: রোজকার সব Command এক পাতায়](mysql/29-cheat-sheet.md) |
+| Expert | 30 | [Capstone, Interview ও পথের মানচিত্র](mysql/30-capstone-interview-roadmap.md) |
+
 ### Asterisk Administrator: শূন্য থেকে Expert
 
 Folder: [`asterisk/`](asterisk/README.md) · ৪০টি module · Beginner → Expert

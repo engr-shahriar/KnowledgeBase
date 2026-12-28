@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="App, MySQL server, database, table" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>App থেকে একটা row পর্যন্ত</text>
+<rect x="25" y="120" width="150" height="100" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="100.0" y="166.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>App, website</text>
+<text x="100.0" y="188.5" font-size="14" fill="#212529" text-anchor="middle">client</text>
+<line x1="177" y1="155" x2="243" y2="155" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="210.0" y="147.0" font-size="13" fill="#495057" text-anchor="middle">SQL</text>
+<line x1="243" y1="195" x2="177" y2="195" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="210.0" y="215.0" font-size="13" fill="#495057" text-anchor="middle">ফল</text>
+<rect x="248" y="65" width="650" height="235" rx="14" fill="#fafbfc" stroke="#adb5bd" stroke-dasharray="7 5"/>
+<text x="264" y="89" font-size="15" fill="#495057" text-anchor="start" font-weight='700'>MySQL server (mysqld)</text>
+<rect x="265" y="105" width="395" height="180" rx="14" fill="#fafbfc" stroke="#adb5bd" stroke-dasharray="7 5"/>
+<text x="281" y="129" font-size="15" fill="#495057" text-anchor="start" font-weight='700'>Database: shop</text>
+<rect x="280" y="150" width="45" height="30" fill="#e5effb" stroke="#1f5fae"/>
+<text x="302.5" y="170.4" font-size="14" fill="#1f5fae" text-anchor="middle" font-weight='700'>id</text>
+<rect x="325" y="150" width="130" height="30" fill="#e5effb" stroke="#1f5fae"/>
+<text x="390.0" y="170.4" font-size="14" fill="#1f5fae" text-anchor="middle" font-weight='700'>name</text>
+<rect x="455" y="150" width="170" height="30" fill="#e5effb" stroke="#1f5fae"/>
+<text x="540.0" y="170.4" font-size="14" fill="#1f5fae" text-anchor="middle" font-weight='700'>phone</text>
+<rect x="280" y="180" width="45" height="30" fill="#fff4d6" stroke="#1f5fae"/>
+<text x="302.5" y="200.4" font-size="14" fill="#212529" text-anchor="middle">1</text>
+<rect x="325" y="180" width="130" height="30" fill="#fff4d6" stroke="#1f5fae"/>
+<text x="390.0" y="200.4" font-size="14" fill="#212529" text-anchor="middle">রহিম উদ্দিন</text>
+<rect x="455" y="180" width="170" height="30" fill="#fff4d6" stroke="#1f5fae"/>
+<text x="540.0" y="200.4" font-size="14" fill="#212529" text-anchor="middle">01711000001</text>
+<rect x="280" y="210" width="45" height="30" fill="#fff" stroke="#1f5fae"/>
+<text x="302.5" y="230.4" font-size="14" fill="#212529" text-anchor="middle">2</text>
+<rect x="325" y="210" width="130" height="30" fill="#fff" stroke="#1f5fae"/>
+<text x="390.0" y="230.4" font-size="14" fill="#212529" text-anchor="middle">করিম শেখ</text>
+<rect x="455" y="210" width="170" height="30" fill="#fff" stroke="#1f5fae"/>
+<text x="540.0" y="230.4" font-size="14" fill="#212529" text-anchor="middle">01711000002</text>
+<text x="452" y="268" font-size="14" fill="#495057" text-anchor="middle">Table: customers। হলুদটা এক row</text>
+<rect x="680" y="115" width="200" height="75" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="780.0" y="149.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Permission</text>
+<text x="780.0" y="171.0" font-size="14" fill="#212529" text-anchor="middle">কে কী পারবে</text>
+<rect x="680" y="205" width="200" height="75" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="780.0" y="239.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Backup, binlog</text>
+<text x="780.0" y="261.0" font-size="14" fill="#212529" text-anchor="middle">ভুল হলে ফেরা</text>
+</svg>

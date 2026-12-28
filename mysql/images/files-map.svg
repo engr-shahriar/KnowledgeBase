@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="চারটা folder" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="348" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>কোন file কোথায় (Ubuntu)</text>
+<rect x="40" y="65" width="410" height="115" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="245.0" y="98.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>/etc/mysql/</text>
+<text x="245.0" y="120.0" font-size="14" fill="#212529" text-anchor="middle">Config</text>
+<text x="245.0" y="141.0" font-size="14" fill="#212529" text-anchor="middle">mysql.conf.d/z-server.cnf</text>
+<text x="245.0" y="162.0" font-size="14" fill="#212529" text-anchor="middle">নিজের file z দিয়ে শুরু</text>
+<rect x="470" y="65" width="410" height="115" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="675.0" y="108.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>/var/lib/mysql/</text>
+<text x="675.0" y="130.5" font-size="14" fill="#212529" text-anchor="middle">আসল data, binlog, redo</text>
+<text x="675.0" y="151.5" font-size="14" fill="#212529" text-anchor="middle">হাতে মুছবেন না!</text>
+<rect x="40" y="200" width="410" height="115" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="245.0" y="243.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>/var/log/mysql/</text>
+<text x="245.0" y="265.5" font-size="14" fill="#212529" text-anchor="middle">error.log: আগে এটা</text>
+<text x="245.0" y="286.5" font-size="14" fill="#212529" text-anchor="middle">slow.log</text>
+<rect x="470" y="200" width="410" height="115" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="675.0" y="243.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>/var/run/mysqld/</text>
+<text x="675.0" y="265.5" font-size="14" fill="#212529" text-anchor="middle">mysqld.sock</text>
+<text x="675.0" y="286.5" font-size="14" fill="#212529" text-anchor="middle">localhost-এর দরজা</text>
+<text x="460" y="335" font-size="15" fill="#495057" text-anchor="middle">RHEL-এ config: /etc/my.cnf.d/, service-এর নাম mysqld</text>
+</svg>

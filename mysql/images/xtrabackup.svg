@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-label="backup, prepare, copy-back" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="258" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>XtraBackup: তিন ধাপ</text>
+<rect x="40" y="75" width="240" height="110" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="160.0" y="116.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>১. --backup</text>
+<text x="160.0" y="138.0" font-size="14" fill="#212529" text-anchor="middle">চালু server থেকে</text>
+<text x="160.0" y="159.0" font-size="14" fill="#212529" text-anchor="middle">file-এর copy</text>
+<line x1="282" y1="130" x2="338" y2="130" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="340" y="75" width="240" height="110" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460.0" y="116.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>২. --prepare</text>
+<text x="460.0" y="138.0" font-size="14" fill="#212529" text-anchor="middle">আধা লেখা গুছানো</text>
+<text x="460.0" y="159.0" font-size="14" fill="#212529" text-anchor="middle">ছাড়া চলবে না</text>
+<line x1="582" y1="130" x2="638" y2="130" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="640" y="75" width="240" height="110" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="760.0" y="116.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৩. --copy-back</text>
+<text x="760.0" y="138.0" font-size="14" fill="#212529" text-anchor="middle">খালি datadir-এ</text>
+<text x="760.0" y="159.0" font-size="14" fill="#212529" text-anchor="middle">তারপর chown</text>
+<text x="460" y="228" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>প্রতি ধাপের শেষ লাইনে &quot;completed OK!&quot; চাই</text>
+</svg>

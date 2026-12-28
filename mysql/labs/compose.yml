@@ -1,0 +1,45 @@
+# VM ছাড়া practice: তিনটা MySQL। চালান: docker compose up -d
+# ⚠️ password শুধু lab-এর জন্য। port শুধু নিজের PC থেকে খোলে।
+x-mysql: &mysql
+  environment:
+    MYSQL_ROOT_PASSWORD: LabRoot#2026
+  restart: unless-stopped
+  healthcheck:
+    test: ["CMD-SHELL", "MYSQL_PWD=$$MYSQL_ROOT_PASSWORD mysqladmin -h127.0.0.1 -uroot ping"]
+    interval: 5s
+    timeout: 3s
+    retries: 30
+
+services:
+  db1:
+    <<: *mysql
+    image: mysql:8.4
+    hostname: db1
+    command: --server-id=1 --gtid-mode=ON --enforce-gtid-consistency=ON
+    ports: ["127.0.0.1:3311:3306"]
+    volumes:
+      - db1:/var/lib/mysql
+      - .:/labs:ro
+  db2:
+    <<: *mysql
+    image: mysql:8.4
+    hostname: db2
+    command: --server-id=2 --gtid-mode=ON --enforce-gtid-consistency=ON
+    ports: ["127.0.0.1:3312:3306"]
+    volumes:
+      - db2:/var/lib/mysql
+      - .:/labs:ro
+  db97:
+    <<: *mysql
+    image: mysql:9.7
+    hostname: db97
+    command: --server-id=97
+    ports: ["127.0.0.1:3397:3306"]
+    volumes:
+      - db97:/var/lib/mysql
+      - .:/labs:ro
+
+volumes:
+  db1:
+  db2:
+  db97:

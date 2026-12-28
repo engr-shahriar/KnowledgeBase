@@ -1,0 +1,24 @@
+# /etc/mysql/mysql.conf.d/z-server.cnf : ৮ GB RAM-এর শুধু-database server-এর শুরুর মান
+# নাম z দিয়ে শুরু, তাই mysqld.cnf-এর পরে পড়া হয় ও এটাই জেতে
+[mysqld]
+# Memory: RAM-এর ৬০-৭০%
+innodb_buffer_pool_size  = 5G
+innodb_redo_log_capacity = 2G
+
+# নিরাপদ লেখা (বদলাবেন না, যদি না কারণ জানেন)
+innodb_flush_log_at_trx_commit = 1
+sync_binlog                    = 1
+
+# Connection
+max_connections = 200
+
+# Binary log: PITR ও replication-এর ভিত্তি
+server_id                  = 1
+gtid_mode                  = ON
+enforce_gtid_consistency   = ON
+binlog_expire_logs_seconds = 604800
+
+# ধীর query ধরা
+slow_query_log      = ON
+slow_query_log_file = /var/log/mysql/slow.log
+long_query_time     = 1

@@ -1,0 +1,8 @@
+CREATE TABLE payments (
+  id       INT UNSIGNED  NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  order_id INT UNSIGNED  NOT NULL,
+  method   VARCHAR(20)   NOT NULL,
+  amount   DECIMAL(10,2) NOT NULL,
+  paid_at  DATETIME      NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_payments_order FOREIGN KEY (order_id) REFERENCES orders(id)
+);

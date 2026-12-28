@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="Expand, migrate, contract" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="318" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Site না থামিয়ে column বদলানো</text>
+<rect x="20" y="75" width="160" height="105" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="100.0" y="113.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>১. Expand</text>
+<text x="100.0" y="135.5" font-size="13" fill="#212529" text-anchor="middle">নতুন column</text>
+<text x="100.0" y="156.5" font-size="13" fill="#212529" text-anchor="middle">যোগ</text>
+<line x1="181" y1="127" x2="199" y2="127" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="75" width="160" height="105" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="280.0" y="113.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>২. দুটোতেই লেখা</text>
+<text x="280.0" y="135.5" font-size="13" fill="#212529" text-anchor="middle">নতুন app</text>
+<text x="280.0" y="156.5" font-size="13" fill="#212529" text-anchor="middle">version</text>
+<line x1="361" y1="127" x2="379" y2="127" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="380" y="75" width="160" height="105" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="460.0" y="113.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>৩. Migrate</text>
+<text x="460.0" y="135.5" font-size="13" fill="#212529" text-anchor="middle">পুরনো row</text>
+<text x="460.0" y="156.5" font-size="13" fill="#212529" text-anchor="middle">ভাগে ভাগে</text>
+<line x1="541" y1="127" x2="559" y2="127" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="560" y="75" width="160" height="105" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="640.0" y="113.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>৪. নতুনটা পড়া</text>
+<text x="640.0" y="135.5" font-size="13" fill="#212529" text-anchor="middle">কয়েক দিন</text>
+<text x="640.0" y="156.5" font-size="13" fill="#212529" text-anchor="middle">দেখা</text>
+<line x1="721" y1="127" x2="739" y2="127" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="740" y="75" width="160" height="105" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="820.0" y="113.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>৫. Contract</text>
+<text x="820.0" y="135.5" font-size="13" fill="#212529" text-anchor="middle">পুরনো column</text>
+<text x="820.0" y="156.5" font-size="13" fill="#212529" text-anchor="middle">মোছা</text>
+<path d="M20 215H715" stroke="#1e7d3c" stroke-width="4"/><path d="M740 215H900" stroke="#b3291e" stroke-width="4"/>
+<text x="370" y="245" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>যেকোনো সময় ফেরা যায়</text>
+<text x="820" y="245" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>আর ফেরা নেই</text>
+<text x="460" y="290" font-size="15" fill="#495057" text-anchor="middle">তাই শেষ ধাপ দেরিতে, আর backup-এর পরে</text>
+</svg>

@@ -1,0 +1,10 @@
+[Unit]
+Description=MySQL nightly backup
+After=mysql.service
+Requires=mysql.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/mysql-backup.sh
+Nice=10
+IOSchedulingClass=idle

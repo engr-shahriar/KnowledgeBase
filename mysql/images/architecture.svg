@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" role="img" aria-label="Connection থেকে disk পর্যন্ত স্তর" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="408" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>একটা query-র ভেতরের পথ</text>
+<rect x="25" y="65" width="195" height="80" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="122.5" y="101.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>১. Connection</text>
+<text x="122.5" y="123.5" font-size="14" fill="#212529" text-anchor="middle">কে এলো, password ঠিক?</text>
+<line x1="222" y1="105" x2="248" y2="105" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="250" y="65" width="195" height="80" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="347.5" y="101.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>২. Parser</text>
+<text x="347.5" y="123.5" font-size="14" fill="#212529" text-anchor="middle">লেখাটা ঠিক SQL?</text>
+<line x1="447" y1="105" x2="473" y2="105" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="475" y="65" width="195" height="80" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="572.5" y="101.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>৩. Optimizer</text>
+<text x="572.5" y="123.5" font-size="14" fill="#212529" text-anchor="middle">কোন পথে দ্রুত?</text>
+<line x1="672" y1="105" x2="698" y2="105" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="700" y="65" width="195" height="80" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="797.5" y="101.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>৪. InnoDB</text>
+<text x="797.5" y="123.5" font-size="14" fill="#212529" text-anchor="middle">আসল পড়া ও লেখা</text>
+<rect x="25" y="175" width="870" height="90" rx="14" fill="#fafbfc" stroke="#adb5bd" stroke-dasharray="7 5"/>
+<text x="41" y="199" font-size="15" fill="#495057" text-anchor="start" font-weight='700'>RAM</text>
+<rect x="230" y="190" width="300" height="62" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="380.0" y="217.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Buffer pool</text>
+<text x="380.0" y="239.5" font-size="14" fill="#212529" text-anchor="middle">গরম data। এখানে পেলে দ্রুত</text>
+<rect x="560" y="190" width="300" height="62" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="710.0" y="217.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>Log buffer</text>
+<text x="710.0" y="239.5" font-size="14" fill="#212529" text-anchor="middle">লেখার অপেক্ষায়</text>
+<rect x="25" y="290" width="870" height="100" rx="14" fill="#fafbfc" stroke="#adb5bd" stroke-dasharray="7 5"/>
+<text x="41" y="314" font-size="15" fill="#495057" text-anchor="start" font-weight='700'>Disk</text>
+<rect x="125" y="305" width="175" height="70" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="212.5" y="336.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>*.ibd</text>
+<text x="212.5" y="358.5" font-size="14" fill="#212529" text-anchor="middle">table ও index</text>
+<rect x="315" y="305" width="175" height="70" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="402.5" y="336.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Redo log</text>
+<text x="402.5" y="358.5" font-size="14" fill="#212529" text-anchor="middle">crash থেকে ফেরা</text>
+<rect x="505" y="305" width="175" height="70" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="592.5" y="336.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Undo</text>
+<text x="592.5" y="358.5" font-size="14" fill="#212529" text-anchor="middle">rollback</text>
+<rect x="695" y="305" width="175" height="70" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="782.5" y="336.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Binlog</text>
+<text x="782.5" y="358.5" font-size="14" fill="#212529" text-anchor="middle">PITR, replica</text>
+<line x1="797" y1="147" x2="700" y2="188" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="380" y1="254" x2="250" y2="303" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="710" y1="254" x2="420" y2="303" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+</svg>

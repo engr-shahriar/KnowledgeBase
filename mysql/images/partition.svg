@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="মাস ধরে ভাগ করা table" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="268" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Partition: পুরনো মাস এক টানে বাদ</text>
+<rect x="130" y="70" width="665" height="110" rx="14" fill="#fafbfc" stroke="#adb5bd" stroke-dasharray="7 5"/>
+<text x="146" y="94" font-size="15" fill="#495057" text-anchor="start" font-weight='700'>access_log</text>
+<rect x="145" y="102" width="150" height="65" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="220.0" y="131.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>নভেম্বর</text>
+<text x="220.0" y="153.0" font-size="13" fill="#212529" text-anchor="middle">DROP: মুহূর্তে</text>
+<rect x="307" y="102" width="150" height="65" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="382.0" y="131.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>ডিসেম্বর</text>
+<text x="382.0" y="153.0" font-size="13" fill="#212529" text-anchor="middle">p2026_12</text>
+<rect x="469" y="102" width="150" height="65" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="544.0" y="131.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>জানুয়ারি</text>
+<text x="544.0" y="153.0" font-size="13" fill="#212529" text-anchor="middle">p2027_01</text>
+<rect x="631" y="102" width="150" height="65" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="706.0" y="131.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>ফেব্রুয়ারি</text>
+<text x="706.0" y="153.0" font-size="13" fill="#212529" text-anchor="middle">আগে থেকে তৈরি</text>
+<line x1="143" y1="135" x2="60" y2="135" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="65" y="165" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>বাদ</text>
+<text x="460" y="215" font-size="15" fill="#b3291e" text-anchor="middle">DELETE: লাখ লাখ row একে একে, disk ফেরত আসে না</text>
+<text x="460" y="243" font-size="15" fill="#1e7d3c" text-anchor="middle" font-weight='700'>DROP PARTITION: এক মুহূর্ত, disk-ও ফেরত</text>
+</svg>

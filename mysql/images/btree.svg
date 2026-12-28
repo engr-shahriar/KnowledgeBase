@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-label="Index-এর গাছ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="368" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>B-tree index: তিন লাফে ২ লাখ থেকে ১টা</text>
+<rect x="360" y="60" width="200" height="50" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="460.0" y="92.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>১ ... ৫০০০ ... ১০০০০</text>
+<rect x="110" y="150" width="190" height="50" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="205.0" y="182.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>১ থেকে ৩৩০০</text>
+<line x1="460" y1="112" x2="205" y2="148" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="370" y="150" width="190" height="50" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="465.0" y="182.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>৩৩০১ থেকে ৬৬০০</text>
+<line x1="460" y1="112" x2="465" y2="148" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="630" y="150" width="190" height="50" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="725.0" y="182.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>৬৬০১ থেকে ১০০০০</text>
+<line x1="460" y1="112" x2="725" y2="148" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="240" width="115" height="50" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="97.5" y="272.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>১ ... ৪১</text>
+<line x1="205" y1="202" x2="97" y2="238" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="175" y="240" width="115" height="50" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="232.5" y="272.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৪২</text>
+<line x1="205" y1="202" x2="232" y2="238" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="310" y="240" width="115" height="50" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="367.5" y="272.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>৪৩ ... ৯০</text>
+<line x1="205" y1="202" x2="367" y2="238" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="640" y="262" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>customer_id = 42 খুঁজছি</text>
+<text x="640" y="288" font-size="15" fill="#495057" text-anchor="middle">সবুজ পথে শুধু ৩টা পাতা পড়া লাগল</text>
+<text x="460" y="335" font-size="17" fill="#212529" text-anchor="middle" font-weight='700'>Index ছাড়া: ২,০০,০০০ row পড়া। Index দিয়ে: ২০ row।</text>
+</svg>
