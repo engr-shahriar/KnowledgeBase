@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="৩০টি proposal থেকে ১টি কাজ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Proposal-এর চালুনি (ধরে নেওয়া উদাহরণ, গড় পরিসংখ্যান নয়)</text>
+<rect x="50.0" y="65" width="620" height="50" rx="8" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="360" y="96" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>৩০টা ভালো proposal পাঠালেন</text>
+<rect x="130.0" y="127" width="460" height="50" rx="8" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="360" y="158" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>১২টা client খুলে দেখল</text>
+<rect x="210.0" y="189" width="300" height="50" rx="8" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="360" y="220" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৩ জন message দিল</text>
+<rect x="275.0" y="251" width="170" height="50" rx="8" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="360" y="282" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>১টা কাজ</text>
+<text x="700" y="95" font-size="15" fill="#b3291e" text-anchor="start" font-weight='700'>খোলেনি?</text>
+<text x="700" y="116" font-size="14" fill="#212529" text-anchor="start">প্রথম ২ লাইন ঠিক করুন</text>
+<text x="700" y="160" font-size="15" fill="#b3291e" text-anchor="start" font-weight='700'>খুলেও চুপ?</text>
+<text x="700" y="181" font-size="14" fill="#212529" text-anchor="start">প্রমাণ ও plan ঠিক করুন</text>
+<text x="700" y="225" font-size="15" fill="#b3291e" text-anchor="start" font-weight='700'>কথা হলো, কাজ নয়?</text>
+<text x="700" y="246" font-size="14" fill="#212529" text-anchor="start">Interview ও দাম ঠিক করুন</text>
+<text x="460" y="335" font-size="14" fill="#495057" text-anchor="middle">কোন ধাপে আটকাচ্ছেন সেটা দেখে সেই জিনিসটা সারান। শুধু সংখ্যা বাড়ালে Connects পোড়ে।</text>
+</svg>

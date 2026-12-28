@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="Rising Talent থেকে Expert-Vetted" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>বিশ্বাসের সিঁড়ি: badge</text>
+<rect x="22" y="215" width="166" height="82" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="105.0" y="242.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>নতুন</text>
+<text x="105.0" y="264.0" font-size="13" fill="#212529" text-anchor="middle">প্রথম কাজ,</text>
+<text x="105.0" y="285.0" font-size="13" fill="#212529" text-anchor="middle">৫ তারা</text>
+<rect x="200" y="179" width="166" height="82" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="283.0" y="206.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Rising Talent</text>
+<text x="283.0" y="228.0" font-size="13" fill="#212529" text-anchor="middle">$250+, rating ৪.৮+</text>
+<text x="283.0" y="249.0" font-size="13" fill="#212529" text-anchor="middle">ID badge, ১০০% profile</text>
+<rect x="378" y="143" width="166" height="82" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="461.0" y="170.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Top Rated</text>
+<text x="461.0" y="192.0" font-size="13" fill="#212529" text-anchor="middle">JSS ৯০%+, $1,000+</text>
+<text x="461.0" y="213.0" font-size="13" fill="#212529" text-anchor="middle">৯০ দিনের বেশি পুরনো</text>
+<rect x="556" y="107" width="166" height="82" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="639.0" y="134.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Top Rated Plus</text>
+<text x="639.0" y="156.0" font-size="13" fill="#212529" text-anchor="middle">$10,000+ (১২ মাসে)</text>
+<text x="639.0" y="177.0" font-size="13" fill="#212529" text-anchor="middle">আর একটা বড় contract</text>
+<rect x="734" y="71" width="166" height="82" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="817.0" y="98.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Expert-Vetted</text>
+<text x="817.0" y="120.0" font-size="13" fill="#212529" text-anchor="middle">আমন্ত্রণ,</text>
+<text x="817.0" y="141.0" font-size="13" fill="#212529" text-anchor="middle">interview</text>
+<text x="560" y="316" font-size="14" fill="#495057" text-anchor="middle">JSS = Job Success Score। বিস্তারিত শর্ত Module 20-এ।</text>
+</svg>

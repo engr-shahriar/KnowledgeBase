@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="Hourly payment timeline" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="288" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Hourly: সোমবারের কাজের টাকা কবে তুলতে পারবেন</text>
+<line x1="60" y1="130" x2="860" y2="130" stroke="#adb5bd" stroke-width="4"/>
+<circle cx="120" cy="130" r="13" fill="#1f5fae"/>
+<text x="120" y="100" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>সোম থেকে রবি</text>
+<text x="120" y="168" font-size="14" fill="#212529" text-anchor="middle">কাজ + time tracker</text>
+<circle cx="345" cy="130" r="13" fill="#a06a00"/>
+<text x="345" y="100" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>পরের সোম</text>
+<text x="345" y="168" font-size="14" fill="#212529" text-anchor="middle">Bill হয়, memo</text>
+<text x="345" y="189" font-size="14" fill="#212529" text-anchor="middle">ঠিক করার শেষ সুযোগ</text>
+<circle cx="570" cy="130" r="13" fill="#b3291e"/>
+<text x="570" y="100" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>শুক্র পর্যন্ত</text>
+<text x="570" y="168" font-size="14" fill="#212529" text-anchor="middle">Client ঘণ্টা</text>
+<text x="570" y="189" font-size="14" fill="#212529" text-anchor="middle">দেখে, আপত্তি দেয়</text>
+<circle cx="795" cy="130" r="13" fill="#1e7d3c"/>
+<text x="795" y="100" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>পরের বুধ</text>
+<text x="795" y="168" font-size="14" fill="#212529" text-anchor="middle">Balance-এ টাকা</text>
+<text x="795" y="189" font-size="14" fill="#212529" text-anchor="middle">(প্রায় ১০ দিন)</text>
+<text x="460" y="240" font-size="14" fill="#495057" text-anchor="middle">সপ্তাহ গোনা হয় UTC-তে: বাংলাদেশে সোমবার সকাল ৬টায় সপ্তাহ শেষ,</text>
+<text x="460" y="262" font-size="14" fill="#495057" text-anchor="middle">memo ঠিক করার শেষ সময় সোমবার সন্ধ্যা ৬টা।</text>
+</svg>

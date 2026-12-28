@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 300" width="920" height="300" role="img" aria-label="তিন মাসের plan" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="298" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>প্রথম ৯০ দিন</text>
+<rect x="30" y="65" width="265" height="170" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="162.5" y="104.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>দিন ১-৩০: ভিত</text>
+<text x="162.5" y="126.5" font-size="14" fill="#212529" text-anchor="middle">একটা niche</text>
+<text x="162.5" y="147.5" font-size="14" fill="#212529" text-anchor="middle">৩টা portfolio নমুনা</text>
+<text x="162.5" y="168.5" font-size="14" fill="#212529" text-anchor="middle">Account ও ID যাচাই</text>
+<text x="162.5" y="189.5" font-size="14" fill="#212529" text-anchor="middle">e-TIN ও bank</text>
+<text x="162.5" y="210.5" font-size="14" fill="#212529" text-anchor="middle">৫টা proposal</text>
+<line x1="297" y1="150" x2="325" y2="150" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="327" y="65" width="265" height="170" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="459.5" y="104.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>দিন ৩১-৬০: প্রথম কাজ</text>
+<text x="459.5" y="126.5" font-size="14" fill="#212529" text-anchor="middle">সপ্তাহে ৫-১০টা বাছাই bid</text>
+<text x="459.5" y="147.5" font-size="14" fill="#212529" text-anchor="middle">প্রতি শুক্রবার চালুনি মাপা</text>
+<text x="459.5" y="168.5" font-size="14" fill="#212529" text-anchor="middle">১-২টা ছোট কাজ</text>
+<text x="459.5" y="189.5" font-size="14" fill="#212529" text-anchor="middle">৫ তারা</text>
+<text x="459.5" y="210.5" font-size="14" fill="#212529" text-anchor="middle">প্রথম withdraw পরীক্ষা</text>
+<line x1="594" y1="150" x2="622" y2="150" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="624" y="65" width="265" height="170" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="756.5" y="104.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>দিন ৬১-৯০: ছন্দ</text>
+<text x="756.5" y="126.5" font-size="14" fill="#212529" text-anchor="middle">পুরনো client-কে নতুন প্রস্তাব</text>
+<text x="756.5" y="147.5" font-size="14" fill="#212529" text-anchor="middle">Rate ১৫-২০% বাড়ানো</text>
+<text x="756.5" y="168.5" font-size="14" fill="#212529" text-anchor="middle">Rising Talent-এর দিকে</text>
+<text x="756.5" y="189.5" font-size="14" fill="#212529" text-anchor="middle">হিসাবের খাতা নিয়মিত</text>
+<text x="756.5" y="210.5" font-size="14" fill="#212529" text-anchor="middle">একটা লম্বা contract</text>
+<text x="460" y="272" font-size="14" fill="#495057" text-anchor="middle">কেউ ২ সপ্তাহে কাজ পায়, কেউ ৪ মাসে। দুটোই স্বাভাবিক। চাকরি ছাড়ার আগে অন্তত ৬ মাসের খরচ জমান।</text>
+</svg>

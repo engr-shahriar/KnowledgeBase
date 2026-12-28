@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="দক্ষতা, চাহিদা ও ধৈর্য এই তিনের মিল" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>কোন কাজ বেছে নেবেন: তিন বৃত্তের মাঝখানটা</text>
+<circle cx="370" cy="175" r="115" fill="#e5effb" stroke="#1f5fae" stroke-width="2" style="mix-blend-mode:multiply"/>
+<circle cx="550" cy="175" r="115" fill="#fff4d6" stroke="#a06a00" stroke-width="2" style="mix-blend-mode:multiply"/>
+<circle cx="460" cy="300" r="115" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="2" style="mix-blend-mode:multiply"/>
+<text x="325" y="150" font-size="17" fill="#1f5fae" text-anchor="middle" font-weight='700'>আমি পারি</text>
+<text x="320" y="174" font-size="14" fill="#212529" text-anchor="middle">আজই করে</text>
+<text x="320" y="194" font-size="14" fill="#212529" text-anchor="middle">দেখাতে পারব</text>
+<text x="597" y="150" font-size="17" fill="#a06a00" text-anchor="middle" font-weight='700'>মানুষ কেনে</text>
+<text x="600" y="174" font-size="14" fill="#212529" text-anchor="middle">Search দিলে</text>
+<text x="600" y="194" font-size="14" fill="#212529" text-anchor="middle">অনেক job</text>
+<text x="460" y="350" font-size="17" fill="#1e7d3c" text-anchor="middle" font-weight='700'>আমি টিকে থাকব</text>
+<text x="460" y="374" font-size="14" fill="#212529" text-anchor="middle">৬ মাস করলেও বিরক্ত না</text>
+<text x="460" y="222" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>আপনার</text>
+<text x="460" y="243" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>niche</text>
+<text x="130" y="90" font-size="14" fill="#212529" text-anchor="middle" font-weight='700'>শুধু পারি, কেউ কেনে না:</text>
+<text x="130" y="111" font-size="14" fill="#212529" text-anchor="middle">শখ</text>
+<text x="790" y="90" font-size="14" fill="#212529" text-anchor="middle" font-weight='700'>মানুষ কেনে, আমি পারি না:</text>
+<text x="790" y="111" font-size="14" fill="#212529" text-anchor="middle">আগে শিখুন</text>
+<text x="790" y="330" font-size="14" fill="#212529" text-anchor="middle" font-weight='700'>পারি + চাহিদা, কিন্তু বিরক্ত:</text>
+<text x="790" y="351" font-size="14" fill="#212529" text-anchor="middle">৩ মাসে ছেড়ে দেবেন</text>
+</svg>

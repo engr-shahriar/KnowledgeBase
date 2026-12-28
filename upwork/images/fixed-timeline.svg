@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290" role="img" aria-label="Fixed price payment timeline" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="288" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Fixed-price: জমা থেকে টাকা</text>
+<line x1="60" y1="130" x2="860" y2="130" stroke="#adb5bd" stroke-width="4"/>
+<circle cx="100" cy="130" r="13" fill="#1f5fae"/>
+<text x="100" y="100" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Funded</text>
+<text x="100" y="168" font-size="14" fill="#212529" text-anchor="middle">Client টাকা জমা</text>
+<text x="100" y="189" font-size="14" fill="#212529" text-anchor="middle">রাখল। এবার শুরু।</text>
+<circle cx="280" cy="130" r="13" fill="#a06a00"/>
+<text x="280" y="100" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Submit</text>
+<text x="280" y="168" font-size="14" fill="#212529" text-anchor="middle">&quot;Submit Work for</text>
+<text x="280" y="189" font-size="14" fill="#212529" text-anchor="middle">Payment&quot; চাপুন</text>
+<circle cx="460" cy="130" r="13" fill="#6236a8"/>
+<text x="460" y="100" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Approve</text>
+<text x="460" y="168" font-size="14" fill="#212529" text-anchor="middle">Client approve করল,</text>
+<text x="460" y="189" font-size="14" fill="#212529" text-anchor="middle">বা ১৪ দিন চুপ</text>
+<circle cx="640" cy="130" r="13" fill="#1e7d3c"/>
+<text x="640" y="100" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>+ ৫ দিন</text>
+<text x="640" y="168" font-size="14" fill="#212529" text-anchor="middle">Security period,</text>
+<text x="640" y="189" font-size="14" fill="#212529" text-anchor="middle">তারপর balance</text>
+<circle cx="820" cy="130" r="13" fill="#0b7269"/>
+<text x="820" y="100" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>Withdraw</text>
+<text x="820" y="168" font-size="14" fill="#212529" text-anchor="middle">Bank-এ আরও</text>
+<text x="820" y="189" font-size="14" fill="#212529" text-anchor="middle">কয়েক কর্মদিবস</text>
+<text x="460" y="245" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>Message-এ file পাঠিয়ে &quot;done&quot; লিখলে ১৪ দিনের ঘড়ি চালু হয় না। বোতামটাই ঘড়ি চালু করে।</text>
+</svg>

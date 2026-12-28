@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="কোন দেশের অফিস বাংলাদেশে কখন" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>বাংলাদেশের ঘড়িতে client-এর অফিস সময়</text>
+<line x1="210" y1="70" x2="210" y2="270" stroke="#dee2e6"/>
+<text x="210" y="64" font-size="13" fill="#495057" text-anchor="middle">00:00</text>
+<line x1="294" y1="70" x2="294" y2="270" stroke="#dee2e6"/>
+<text x="294" y="64" font-size="13" fill="#495057" text-anchor="middle">03:00</text>
+<line x1="378" y1="70" x2="378" y2="270" stroke="#dee2e6"/>
+<text x="378" y="64" font-size="13" fill="#495057" text-anchor="middle">06:00</text>
+<line x1="462" y1="70" x2="462" y2="270" stroke="#dee2e6"/>
+<text x="462" y="64" font-size="13" fill="#495057" text-anchor="middle">09:00</text>
+<line x1="546" y1="70" x2="546" y2="270" stroke="#dee2e6"/>
+<text x="546" y="64" font-size="13" fill="#495057" text-anchor="middle">12:00</text>
+<line x1="630" y1="70" x2="630" y2="270" stroke="#dee2e6"/>
+<text x="630" y="64" font-size="13" fill="#495057" text-anchor="middle">15:00</text>
+<line x1="714" y1="70" x2="714" y2="270" stroke="#dee2e6"/>
+<text x="714" y="64" font-size="13" fill="#495057" text-anchor="middle">18:00</text>
+<line x1="798" y1="70" x2="798" y2="270" stroke="#dee2e6"/>
+<text x="798" y="64" font-size="13" fill="#495057" text-anchor="middle">21:00</text>
+<line x1="882" y1="70" x2="882" y2="270" stroke="#dee2e6"/>
+<text x="882" y="64" font-size="13" fill="#495057" text-anchor="middle">00:00</text>
+<text x="195" y="100" font-size="14" fill="#212529" text-anchor="end">আপনার জাগা সময়</text>
+<rect x="434" y="80" width="448" height="28" rx="6" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="195" y="138" font-size="14" fill="#212529" text-anchor="end">Australia (Sydney)</text>
+<rect x="322" y="118" width="224" height="28" rx="6" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="195" y="176" font-size="14" fill="#212529" text-anchor="end">UK (London)</text>
+<rect x="630" y="156" width="224" height="28" rx="6" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="195" y="214" font-size="14" fill="#212529" text-anchor="end">USA পূর্ব (New York)</text>
+<rect x="770" y="194" width="112" height="28" rx="6" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<rect x="210" y="194" width="112" height="28" rx="6" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="195" y="252" font-size="14" fill="#212529" text-anchor="end">USA পশ্চিম (LA)</text>
+<rect x="854" y="232" width="28" height="28" rx="6" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<rect x="210" y="232" width="196" height="28" rx="6" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="460" y="300" font-size="14" fill="#495057" text-anchor="middle">শীতকালের হিসাব (client-এর সকাল ৯টা থেকে বিকাল ৫টা)। গ্রীষ্মে UK ও USA ১ ঘণ্টা আগে শুরু হয়, Sydney ১ ঘণ্টা পরে।</text>
+</svg>

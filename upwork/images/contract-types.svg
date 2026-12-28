@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-label="দুই ধরনের contract তুলনা" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="368" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Hourly না Fixed-price?</text>
+<rect x="40" y="65" width="400" height="215" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="240.0" y="116.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Hourly: রিকশার মিটার</text>
+<text x="240.0" y="138.5" font-size="14" fill="#212529" text-anchor="middle">যত ঘণ্টা, তত টাকা</text>
+<text x="240.0" y="159.5" font-size="14" fill="#212529" text-anchor="middle">Desktop App-এ সময় ধরা হয়</text>
+<text x="240.0" y="180.5" font-size="14" fill="#212529" text-anchor="middle">প্রতি ১০ মিনিটে একবার screenshot</text>
+<text x="240.0" y="201.5" font-size="14" fill="#212529" text-anchor="middle">প্রতি সপ্তাহে bill</text>
+<text x="240.0" y="222.5" font-size="14" fill="#212529" text-anchor="middle">ভালো: লম্বা কাজ, যার শেষ জানা নেই</text>
+<text x="240.0" y="243.5" font-size="14" fill="#212529" text-anchor="middle">ভুল: app না চালিয়ে কাজ</text>
+<rect x="480" y="65" width="400" height="215" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="680.0" y="116.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Fixed-price: আগে ঠিক করা ভাড়া</text>
+<text x="680.0" y="138.5" font-size="14" fill="#212529" text-anchor="middle">একটা ফল, একটা দাম</text>
+<text x="680.0" y="159.5" font-size="14" fill="#212529" text-anchor="middle">কাজের আগে client টাকা জমা রাখে</text>
+<text x="680.0" y="180.5" font-size="14" fill="#212529" text-anchor="middle">Submit-এর ১৪ দিনে নিজে থেকে approve</text>
+<text x="680.0" y="201.5" font-size="14" fill="#212529" text-anchor="middle">Milestone-এ ভাগ করা যায়</text>
+<text x="680.0" y="222.5" font-size="14" fill="#212529" text-anchor="middle">ভালো: শেষ পরিষ্কার এমন কাজ</text>
+<text x="680.0" y="243.5" font-size="14" fill="#212529" text-anchor="middle">ভুল: &quot;Funded&quot; না দেখে শুরু</text>
+<text x="460" y="320" font-size="17" fill="#212529" text-anchor="middle" font-weight='700'>শেষ কোথায় জানেন? → Fixed।   শেষ কোথায় জানেন না? → Hourly।</text>
+<text x="460" y="346" font-size="14" fill="#495057" text-anchor="middle">নতুনদের প্রথম কাজ বেশিরভাগ ছোট fixed-price।</text>
+</svg>

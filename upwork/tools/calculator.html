@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Upwork আয়ের calculator</title>
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2420;--mute:#5b665f;--line:#d9dfda;--ac:#1e7d3c;--soft:#e6f4ea}
+@media(prefers-color-scheme:dark){:root{--bg:#141815;--card:#1d231f;--ink:#e9efea;--mute:#a3afa7;--line:#36403a;--ac:#6fcf8d;--soft:#20362a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hind Siliguri","Noto Sans Bengali","Nirmala UI",Vrinda,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px 48px}
+h1{font-size:1.7rem;line-height:1.3;margin:0 0 4px}
+h2{font-size:1.2rem;margin:0 0 12px}
+p{margin:0 0 12px;color:var(--mute)}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:20px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 16px}
+label{display:block;font-size:.95rem}
+input{width:100%;margin-top:4px;padding:10px;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px}
+input:focus-visible{outline:3px solid var(--ac);outline-offset:1px}
+output{display:block;margin-top:16px;padding:14px 16px;background:var(--soft);border-radius:8px}
+output b{color:var(--ac);font-size:1.25rem}
+a{color:var(--ac)}
+</style>
+</head>
+<body>
+<main>
+<h1>Upwork আয়ের calculator</h1>
+<p>সংখ্যা বদলান, ফল সাথে সাথে বদলাবে। কোনো তথ্য কোথাও পাঠানো বা রাখা হয় না। <a href="../README.md">Course home</a></p>
+
+<section>
+<h2>১. একটা কাজ থেকে হাতে কত?</h2>
+<div class="g">
+<label>Client-এর দাম ($)<input id="p" type="number" min="0" step="any" value="150"></label>
+<label>Service fee (%), offer-এ লেখা<input id="f" type="number" min="0" max="15" step="any" value="10"></label>
+<label>খরচ হওয়া Connects<input id="c" type="number" min="0" step="1" value="20"></label>
+<label>Withdraw fee ($)<input id="w" type="number" min="0" step="any" value="0.99"></label>
+<label>১ ডলার = কত টাকা<input id="r" type="number" min="0" step="any" value="120"></label>
+</div>
+<output id="o1" aria-live="polite"></output>
+</section>
+
+<section>
+<h2>২. আমার সর্বনিম্ন ঘণ্টার rate</h2>
+<div class="g">
+<label>মাসে হাতে চাই (৳)<input id="m" type="number" min="0" step="any" value="40000"></label>
+<label>মাসের খরচ (৳)<input id="e" type="number" min="0" step="any" value="5000"></label>
+<label>মাসে মোট কাজের ঘণ্টা<input id="h" type="number" min="0" step="any" value="88"></label>
+<label>এর কত % সময়ে টাকা আসে<input id="b" type="number" min="1" max="100" step="any" value="50"></label>
+</div>
+<output id="o2" aria-live="polite"></output>
+</section>
+
+<section>
+<h2>৩. Connects-এর মাসিক বাজেট</h2>
+<div class="g">
+<label>সপ্তাহে কয়টা proposal<input id="n" type="number" min="0" step="1" value="7"></label>
+<label>গড়ে কয়টা Connects<input id="a" type="number" min="0" step="1" value="10"></label>
+<label>মাসে ফ্রি Connects (থাকলে)<input id="z" type="number" min="0" step="1" value="0"></label>
+<label>কয়টা proposal-এ ১টা কাজ<input id="k" type="number" min="1" step="1" value="30"></label>
+</div>
+<output id="o3" aria-live="polite"></output>
+</section>
+<p style="margin-top:20px">১ Connect = $0.15 ধরা (ডিসেম্বর ২০২৬)। Bank বা Payoneer-এর নিজের charge আলাদা।</p>
+</main>
+<script>
+const $=i=>document.getElementById(i), v=i=>Math.max(0,parseFloat($(i).value)||0);
+const usd=x=>(x<0?'-$':'$')+Math.abs(x).toFixed(2), bdt=x=>(x<0?'-':'')+'৳'+Math.abs(Math.round(x)).toLocaleString('en-IN');
+function show(id,big,small){const o=$(id);o.textContent='';const b=document.createElement('b');b.textContent=big;o.append(b,document.createElement('br'),small)}
+function go(){
+  const fee=Math.min(v('f'),99)/100, cut=v('p')*fee, con=v('c')*0.15, net=v('p')-cut-con-v('w');
+  show('o1',usd(net)+' = '+bdt(net*v('r')),'কাটল: Upwork '+usd(cut)+', Connects '+usd(con)+', withdraw '+usd(v('w')));
+  const hrs=v('h')*Math.min(v('b'),100)/100;
+  if(!hrs||!v('r')) show('o2','ঘণ্টা ও ডলারের দর বসান','');
+  else{const need=(v('m')+v('e'))/v('r'), rate=need/hrs/(1-fee);
+    show('o2',usd(rate)+' / ঘণ্টা','মাসে '+usd(need)+' লাগবে, টাকা আসে এমন '+hrs.toFixed(0)+' ঘণ্টায়। Fee ধরা হয়েছে '+(fee*100)+'%।')}
+  const month=v('n')*52/12, buy=Math.max(0,month*v('a')-v('z'));
+  show('o3',usd(buy*0.15)+' / মাস','মাসে প্রায় '+month.toFixed(0)+'টা proposal। একটা কাজ পেতে Connects খরচ প্রায় '+usd(Math.max(1,v('k'))*v('a')*0.15)+'।');
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',go)); go();
+</script>
+</body>
+</html>

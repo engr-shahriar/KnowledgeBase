@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" role="img" aria-label="Proposal এর পাঁচ অংশ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="458" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>জেতা proposal-এর পাঁচ টুকরো</text>
+<rect x="30" y="60" width="860" height="66" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="48" y="89" font-size="16" fill="#b3291e" text-anchor="start" font-weight='700'>১. Hook (প্রথম ২ লাইন)</text>
+<text x="48" y="112" font-size="13" fill="#495057" text-anchor="start">তার সমস্যা, তার শব্দে। নিজের নাম দিয়ে শুরু নয়।</text>
+<text x="350" y="99" font-size="14" fill="#212529" text-anchor="start">&quot;Tiger. Your 4 GB site can move with about 5 minutes of downtime.&quot;</text>
+<rect x="30" y="136" width="860" height="66" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="48" y="165" font-size="16" fill="#1f5fae" text-anchor="start" font-weight='700'>২. ছোট plan</text>
+<text x="48" y="188" font-size="13" fill="#495057" text-anchor="start">কীভাবে করবেন, ৩ ধাপে।</text>
+<text x="350" y="175" font-size="14" fill="#212529" text-anchor="start">&quot;1) Copy to new VPS  2) Test on temporary URL  3) Switch DNS&quot;</text>
+<rect x="30" y="212" width="860" height="66" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="48" y="241" font-size="16" fill="#1e7d3c" text-anchor="start" font-weight='700'>৩. প্রমাণ</text>
+<text x="48" y="264" font-size="13" fill="#495057" text-anchor="start">একটা মিল থাকা নমুনা। দশটা নয়।</text>
+<text x="350" y="251" font-size="14" fill="#212529" text-anchor="start">&quot;I moved my own demo site this way. 1-page report attached.&quot;</text>
+<rect x="30" y="288" width="860" height="66" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="48" y="317" font-size="16" fill="#a06a00" text-anchor="start" font-weight='700'>৪. দাম ও সময়</text>
+<text x="48" y="340" font-size="13" fill="#495057" text-anchor="start">পরিষ্কার সংখ্যা।</text>
+<text x="350" y="327" font-size="14" fill="#212529" text-anchor="start">&quot;$120, ready in 2 days, 7 days of free fixes.&quot;</text>
+<rect x="30" y="364" width="860" height="66" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="48" y="393" font-size="16" fill="#6236a8" text-anchor="start" font-weight='700'>৫. সহজ প্রশ্ন</text>
+<text x="48" y="416" font-size="13" fill="#495057" text-anchor="start">উত্তর দেওয়া সহজ, তাই কথা শুরু হয়।</text>
+<text x="350" y="403" font-size="14" fill="#212529" text-anchor="start">&quot;Do you already have the new VPS, or should I suggest one?&quot;</text>
+</svg>

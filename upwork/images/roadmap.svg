@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="ছয় ধাপের পথ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>পুরো পথ এক নজরে</text>
+<rect x="30" y="70" width="250" height="90" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="155.0" y="101.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>১. ভিত</text>
+<text x="155.0" y="123.0" font-size="14" fill="#212529" text-anchor="middle">Skill, portfolio, কাগজ</text>
+<text x="155.0" y="144.0" font-size="14" fill="#212529" text-anchor="middle">Module 01-05</text>
+<line x1="282" y1="115" x2="327" y2="115" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="330" y="70" width="250" height="90" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="455.0" y="101.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>২. Account</text>
+<text x="455.0" y="123.0" font-size="14" fill="#212529" text-anchor="middle">Profile, নিয়মকানুন</text>
+<text x="455.0" y="144.0" font-size="14" fill="#212529" text-anchor="middle">Module 06-09</text>
+<line x1="582" y1="115" x2="627" y2="115" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="630" y="70" width="250" height="90" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="755.0" y="101.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৩. কাজ পাওয়া</text>
+<text x="755.0" y="123.0" font-size="14" fill="#212529" text-anchor="middle">Job খোঁজা, bid, interview</text>
+<text x="755.0" y="144.0" font-size="14" fill="#212529" text-anchor="middle">Module 10-15</text>
+<line x1="755" y1="162" x2="755" y2="197" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="630" y="200" width="250" height="90" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="755.0" y="231.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৪. Delivery</text>
+<text x="755.0" y="253.0" font-size="14" fill="#212529" text-anchor="middle">Contract, কাজ, feedback</text>
+<text x="755.0" y="274.0" font-size="14" fill="#212529" text-anchor="middle">Module 16-20</text>
+<line x1="628" y1="245" x2="583" y2="245" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="330" y="200" width="250" height="90" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="455.0" y="231.0" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>৫. টাকা আনা</text>
+<text x="455.0" y="253.0" font-size="14" fill="#212529" text-anchor="middle">Fee, bank, tax</text>
+<text x="455.0" y="274.0" font-size="14" fill="#212529" text-anchor="middle">Module 21-24</text>
+<line x1="328" y1="245" x2="283" y2="245" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="200" width="250" height="90" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="155.0" y="231.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>৬. বড় হওয়া</text>
+<text x="155.0" y="253.0" font-size="14" fill="#212529" text-anchor="middle">৯০ দিন, client ধরে রাখা</text>
+<text x="155.0" y="274.0" font-size="14" fill="#212529" text-anchor="middle">Module 25-28</text>
+</svg>

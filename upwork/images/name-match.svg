@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="NID, Upwork, bank, tax form ও e-TIN এ একই নাম" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="338" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>একই নাম, পাঁচ জায়গায়</text>
+<rect x="350" y="130" width="220" height="80" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="460.0" y="166.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Md Rahim Uddin</text>
+<text x="460.0" y="188.5" font-size="14" fill="#212529" text-anchor="middle">একই বানান, একই ক্রম</text>
+<rect x="30" y="70" width="200" height="70" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="130.0" y="101.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>NID / Passport</text>
+<text x="130.0" y="123.5" font-size="14" fill="#212529" text-anchor="middle">আসল উৎস</text>
+<line x1="232" y1="110" x2="348" y2="150" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="690" y="70" width="200" height="70" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="790.0" y="101.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Upwork profile</text>
+<text x="790.0" y="123.5" font-size="14" fill="#212529" text-anchor="middle">ID দেখে মেলাবে</text>
+<line x1="688" y1="110" x2="572" y2="150" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="210" width="200" height="70" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="130.0" y="241.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>Bank account</text>
+<text x="130.0" y="263.5" font-size="14" fill="#212529" text-anchor="middle">টাকা ঢুকবে এখানে</text>
+<line x1="232" y1="240" x2="348" y2="192" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="690" y="210" width="200" height="70" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="790.0" y="241.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>e-TIN ও W-8BEN</text>
+<text x="790.0" y="263.5" font-size="14" fill="#212529" text-anchor="middle">Tax-এর কাগজ</text>
+<line x1="688" y1="240" x2="572" y2="192" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="310" font-size="15" fill="#b3291e" text-anchor="middle">একটাতে &quot;Rahim Uddin&quot;, আরেকটাতে &quot;MD. Rohim&quot; হলে verification বা withdraw আটকে যেতে পারে।</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-label="Tax সিদ্ধান্ত" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Freelancing আয় ও tax: সিদ্ধান্তের গাছ</text>
+<rect x="300" y="60" width="320" height="62" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="460.0" y="87.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>কাজটা কি ITES তালিকায়?</text>
+<text x="460.0" y="109.5" font-size="13" fill="#212529" text-anchor="middle">Software, web, IT freelancing, design...</text>
+<rect x="300" y="170" width="320" height="62" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="460.0" y="197.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>সব লেনদেন কি bank-এ?</text>
+<text x="460.0" y="219.5" font-size="13" fill="#212529" text-anchor="middle">আয়, খরচ, বিনিয়োগ</text>
+<rect x="300" y="280" width="320" height="62" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="460.0" y="307.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>সময়মতো return দিলেন?</text>
+<text x="460.0" y="329.5" font-size="13" fill="#212529" text-anchor="middle">e-TIN আছে, আয় দেখানো</text>
+<rect x="300" y="372" width="320" height="44" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="460.0" y="401.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>আয়কর ছাড় (৩০ জুন ২০২৭ পর্যন্ত)</text>
+<line x1="460" y1="124" x2="460" y2="168" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="490" y="152" font-size="14" fill="#212529" text-anchor="middle" font-weight='700'>হ্যাঁ</text>
+<line x1="460" y1="234" x2="460" y2="278" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="490" y="262" font-size="14" fill="#212529" text-anchor="middle" font-weight='700'>হ্যাঁ</text>
+<line x1="460" y1="344" x2="460" y2="370" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="490" y="363" font-size="14" fill="#212529" text-anchor="middle" font-weight='700'>হ্যাঁ</text>
+<rect x="690" y="60" width="205" height="62" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="792.5" y="87.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>সাধারণ নিয়মে tax</text>
+<text x="792.5" y="109.5" font-size="13" fill="#212529" text-anchor="middle">উকিলকে জিজ্ঞেস করুন</text>
+<rect x="690" y="170" width="205" height="62" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="792.5" y="197.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>ছাড় হারানোর ঝুঁকি</text>
+<text x="792.5" y="219.5" font-size="13" fill="#212529" text-anchor="middle">নগদ/wallet এড়ান</text>
+<rect x="690" y="280" width="205" height="62" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="792.5" y="307.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>ছাড় যায় + জরিমানা</text>
+<text x="792.5" y="329.5" font-size="13" fill="#212529" text-anchor="middle">শেষ দিনের আগে দিন</text>
+<line x1="622" y1="91" x2="688" y2="91" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="655" y="83" font-size="14" fill="#212529" text-anchor="middle" font-weight='700'>না</text>
+<line x1="622" y1="201" x2="688" y2="201" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="655" y="193" font-size="14" fill="#212529" text-anchor="middle" font-weight='700'>না</text>
+<line x1="622" y1="311" x2="688" y2="311" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="655" y="303" font-size="14" fill="#212529" text-anchor="middle" font-weight='700'>না</text>
+<text x="150" y="95" font-size="15" fill="#212529" text-anchor="middle" font-weight='700'>Return দেওয়া</text>
+<text x="150" y="117" font-size="15" fill="#212529" text-anchor="middle" font-weight='700'>আর tax দেওয়া</text>
+<text x="150" y="139" font-size="15" fill="#212529" text-anchor="middle" font-weight='700'>এক জিনিস নয়।</text>
+<text x="150" y="175" font-size="14" fill="#212529" text-anchor="middle">Tax শূন্য হলেও</text>
+<text x="150" y="196" font-size="14" fill="#212529" text-anchor="middle">return দিতে হয়।</text>
+</svg>

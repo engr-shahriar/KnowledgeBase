@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" role="img" aria-label="Job post এর কোথায় কী দেখবেন" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="468" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Job post পড়ার নিয়ম (সরল নকশা, আসল screenshot নয়)</text>
+<rect x="30" y="60" width="490" height="380" rx="10" fill="#fafbfc" stroke="#adb5bd"/>
+<text x="50" y="95" font-size="17" fill="#212529" text-anchor="start" font-weight='700'>Move WordPress site to new Ubuntu VPS</text>
+<text x="50" y="122" font-size="13" fill="#495057" text-anchor="start">Posted 25 minutes ago · Worldwide</text>
+<text x="50" y="160" font-size="14" fill="#212529" text-anchor="start">We have one WordPress site (4 GB). Old host is slow.</text>
+<text x="50" y="181" font-size="14" fill="#212529" text-anchor="start">Need: Nginx, SSL, daily backup. Start your reply</text>
+<text x="50" y="202" font-size="14" fill="#212529" text-anchor="start">with the word &quot;Tiger&quot; so I know you read this.</text>
+<text x="50" y="245" font-size="14" fill="#212529" text-anchor="start" font-weight='700'>Fixed-price $120 · Entry level · Less than 1 week</text>
+<text x="50" y="285" font-size="14" fill="#212529" text-anchor="start">Proposals: 5 to 10    Interviewing: 1</text>
+<text x="50" y="325" font-size="15" fill="#212529" text-anchor="start" font-weight='700'>About the client</text>
+<text x="50" y="350" font-size="14" fill="#212529" text-anchor="start">Payment method verified · 4.9 from 14 reviews</text>
+<text x="50" y="372" font-size="14" fill="#212529" text-anchor="start">22 jobs posted · 80% hire rate · $6K spent · UK</text>
+<text x="50" y="415" font-size="14" fill="#212529" text-anchor="start" font-weight='700'>Required Connects: 9</text>
+<circle cx="500" cy="118" r="12" fill="#b3291e"/>
+<text x="500" y="123" font-size="13" fill="#fff" text-anchor="middle" font-weight='700'>১</text>
+<circle cx="500" cy="180" r="12" fill="#b3291e"/>
+<text x="500" y="185" font-size="13" fill="#fff" text-anchor="middle" font-weight='700'>২</text>
+<circle cx="500" cy="240" r="12" fill="#b3291e"/>
+<text x="500" y="245" font-size="13" fill="#fff" text-anchor="middle" font-weight='700'>৩</text>
+<circle cx="500" cy="280" r="12" fill="#b3291e"/>
+<text x="500" y="285" font-size="13" fill="#fff" text-anchor="middle" font-weight='700'>৪</text>
+<circle cx="500" cy="355" r="12" fill="#b3291e"/>
+<text x="500" y="360" font-size="13" fill="#fff" text-anchor="middle" font-weight='700'>৫</text>
+<circle cx="500" cy="410" r="12" fill="#b3291e"/>
+<text x="500" y="415" font-size="13" fill="#fff" text-anchor="middle" font-weight='700'>৬</text>
+<circle cx="560" cy="95" r="13" fill="#b3291e"/>
+<text x="560" y="100" font-size="14" fill="#fff" text-anchor="middle" font-weight='700'>১</text>
+<text x="584" y="100" font-size="14" fill="#212529" text-anchor="start">নতুন post? ১ ঘণ্টার মধ্যে ভালো</text>
+<circle cx="560" cy="153" r="13" fill="#b3291e"/>
+<text x="560" y="158" font-size="14" fill="#fff" text-anchor="middle" font-weight='700'>২</text>
+<text x="584" y="158" font-size="14" fill="#212529" text-anchor="start">গোপন শব্দ! পুরোটা না পড়লে বাদ</text>
+<circle cx="560" cy="211" r="13" fill="#b3291e"/>
+<text x="560" y="216" font-size="14" fill="#fff" text-anchor="middle" font-weight='700'>৩</text>
+<text x="584" y="216" font-size="14" fill="#212529" text-anchor="start">Budget আপনার সময়ের দামে মেলে?</text>
+<circle cx="560" cy="269" r="13" fill="#b3291e"/>
+<text x="560" y="274" font-size="14" fill="#fff" text-anchor="middle" font-weight='700'>৪</text>
+<text x="584" y="274" font-size="14" fill="#212529" text-anchor="start">Proposal ২০+ হলে ভেবে দেখুন</text>
+<circle cx="560" cy="327" r="13" fill="#b3291e"/>
+<text x="560" y="332" font-size="14" fill="#fff" text-anchor="middle" font-weight='700'>৫</text>
+<text x="584" y="332" font-size="14" fill="#212529" text-anchor="start">Payment verified ও hire rate দেখুন</text>
+<circle cx="560" cy="385" r="13" fill="#b3291e"/>
+<text x="560" y="390" font-size="14" fill="#fff" text-anchor="middle" font-weight='700'>৬</text>
+<text x="584" y="390" font-size="14" fill="#212529" text-anchor="start">কত Connects? মানে কত ডলার?</text>
+</svg>

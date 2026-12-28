@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="Client থেকে Upwork, তারপর আপনার balance, bank, আর টাকা" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="248" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>টাকা কোন পথে আপনার হাতে আসে</text>
+<rect x="22" y="80" width="150" height="110" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="97.0" y="121.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Client</text>
+<text x="97.0" y="143.0" font-size="14" fill="#212529" text-anchor="middle">কাজ দেয়</text>
+<text x="97.0" y="164.0" font-size="14" fill="#212529" text-anchor="middle">আগে টাকা জমা রাখে</text>
+<line x1="174" y1="135" x2="200" y2="135" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="202" y="80" width="150" height="110" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="277.0" y="121.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Upwork</text>
+<text x="277.0" y="143.0" font-size="14" fill="#212529" text-anchor="middle">মাঝখানে টাকা</text>
+<text x="277.0" y="164.0" font-size="14" fill="#212529" text-anchor="middle">ধরে রাখে, fee কাটে</text>
+<line x1="354" y1="135" x2="380" y2="135" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="382" y="80" width="150" height="110" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="457.0" y="121.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>আপনার balance</text>
+<text x="457.0" y="143.0" font-size="14" fill="#212529" text-anchor="middle">USD-তে জমা</text>
+<text x="457.0" y="164.0" font-size="14" fill="#212529" text-anchor="middle">কয়েক দিন অপেক্ষা</text>
+<line x1="534" y1="135" x2="560" y2="135" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="562" y="80" width="150" height="110" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="637.0" y="121.0" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>আপনার bank</text>
+<text x="637.0" y="143.0" font-size="14" fill="#212529" text-anchor="middle">নিজের নামে</text>
+<text x="637.0" y="164.0" font-size="14" fill="#212529" text-anchor="middle">বৈধ banking পথ</text>
+<line x1="714" y1="135" x2="740" y2="135" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="742" y="80" width="150" height="110" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="817.0" y="121.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>হাতে টাকা</text>
+<text x="817.0" y="143.0" font-size="14" fill="#212529" text-anchor="middle">খরচ, সঞ্চয়</text>
+<text x="817.0" y="164.0" font-size="14" fill="#212529" text-anchor="middle">হিসাব ও return</text>
+<text x="460" y="225" font-size="15" fill="#495057" text-anchor="middle">Client-এর সাথে সরাসরি লেনদেন নয়। Upwork মাঝখানে থাকে বলেই দুজনই নিরাপদ।</text>
+</svg>

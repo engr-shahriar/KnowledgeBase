@@ -262,3 +262,40 @@ Folder: [`hardening/`](hardening/README.md) · ৩৭টি module + lab · Begi
 | Mastery | 35 | [Master Checklist: নতুন Server, শূন্য থেকে শক্ত](hardening/35-step-by-step-checklist.md) |
 | Mastery | 36 | [Troubleshooting Playbook ও Cheatsheet](hardening/36-troubleshooting-cheatsheet.md) |
 | Mastery | 37 | [Capstone, Interview ও Expert Roadmap](hardening/37-capstone-interview-roadmap.md) |
+
+### Upwork Freelancing: শূন্য থেকে নিয়মিত আয়
+
+Folder: [`upwork/`](upwork/README.md) · ২৮টি module + template ও calculator · Beginner → Expert
+
+বাংলাদেশ থেকে Upwork-এ কাজ করার পুরো পথ, ছবি ও উদাহরণসহ: skill ও portfolio, account ও ID যাচাই, profile, job বাছাই, Connects, **proposal (bid)**, দাম, interview, প্রতারণা চেনা, hourly ও fixed-price delivery, dispute, JSS, আর **বৈধ পথে দেশে টাকা আনা** (local bank, Payoneer, ERQ, ২.৫% প্রণোদনা, আয়কর return)।
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 01 | [Outsourcing, Freelancing ও Upwork: পুরো ছবিটা](upwork/01-what-is-upwork.md) |
+| Beginner | 02 | [কোন কাজ বেচবেন: Skill ও Niche বাছাই](upwork/02-skill-and-niche.md) |
+| Beginner | 03 | [অভিজ্ঞতা শূন্য? Portfolio বানান নিজেই](upwork/03-portfolio-from-zero.md) |
+| Beginner | 04 | [ইংরেজি, সময় ও কাজের জায়গা](upwork/04-english-time-workspace.md) |
+| Beginner | 05 | [আগে কাগজ: NID, Bank, e-TIN ও নামের মিল](upwork/05-papers-first.md) |
+| Account | 06 | [Upwork Account খোলা, ধাপে ধাপে](upwork/06-open-account.md) |
+| Account | 07 | [যে Profile Client থামিয়ে দেয়](upwork/07-profile.md) |
+| Account | 08 | [Portfolio তোলা, Project Catalog ও পরিচিতি Video](upwork/08-portfolio-catalog-video.md) |
+| Account | 09 | [নিয়মকানুন: Account যেন না হারায়](upwork/09-rules-and-bans.md) |
+| Winning work | 10 | [ঠিক Job খুঁজে বের করা](upwork/10-finding-jobs.md) |
+| Winning work | 11 | [Connects: Bid করার টিকিট](upwork/11-connects.md) |
+| Winning work | 12 | [Proposal লেখা: Bid যেটা পড়া হয়](upwork/12-proposal-writing.md) |
+| Winning work | 13 | [দাম ঠিক করা: কত চাইব?](upwork/13-pricing.md) |
+| Winning work | 14 | [Message থেকে Offer: Interview ও কথা বলা](upwork/14-interview.md) |
+| Winning work | 15 | [প্রতারণা চেনা](upwork/15-scams.md) |
+| Delivery | 16 | [Offer এলো! Contract পড়া ও সুন্দর শুরু](upwork/16-contract-kickoff.md) |
+| Delivery | 17 | [Hourly কাজ: Time Tracker ও Work Diary](upwork/17-hourly-work.md) |
+| Delivery | 18 | [Fixed-price কাজ: Escrow, Submit ও বাড়তি আবদার](upwork/18-fixed-price.md) |
+| Delivery | 19 | [একটা কাজের শুরু থেকে শেষ: ৪ দিনের পূর্ণ গল্প](upwork/19-delivery-full-example.md) |
+| Delivery | 20 | [ঝামেলা, Feedback ও Job Success Score](upwork/20-problems-feedback-jss.md) |
+| Money | 21 | [আয়ের অঙ্ক: কে কত কাটে, টাকা কবে আসে](upwork/21-fees-and-timeline.md) |
+| Money | 22 | [বাংলাদেশে টাকা আনা: বৈধ পথ, ধাপে ধাপে](upwork/22-withdraw-bangladesh.md) |
+| Money | 23 | [Bank, ডলার রাখা (ERQ), ২.৫% প্রণোদনা ও Freelancer ID](upwork/23-bank-erq-incentive.md) |
+| Money | 24 | [আয়কর: e-TIN, ছাড় ও Return, ভয় ছাড়া](upwork/24-tax-bangladesh.md) |
+| Growth | 25 | [প্রথম ৯০ দিনের পরিকল্পনা](upwork/25-first-90-days.md) |
+| Growth | 26 | [বড় হওয়া: পুরনো Client, Rate, Retainer ও Agency](upwork/26-grow-retain-agency.md) |
+| Growth | 27 | [আটকে গেছেন? সমস্যা ও সমাধান](upwork/27-troubleshooting-faq.md) |
+| Growth | 28 | [Cheatsheet, শব্দকোষ ও শেষ পরীক্ষা](upwork/28-cheatsheet-capstone.md) |

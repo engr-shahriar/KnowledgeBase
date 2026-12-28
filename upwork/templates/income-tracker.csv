@@ -1,0 +1,2 @@
+﻿date_received,client,contract,type,gross_usd,upwork_fee_usd,net_usd,withdraw_date,withdraw_fee_usd,rate_bdt,received_bdt,method,bank_reference,statement_saved
+2027-02-10,EXAMPLE: Emma,Move WordPress,fixed,110.00,11.00,99.00,2027-02-12,0.99,120.00,11761.20,Direct to Local Bank,REF-0001,yes
