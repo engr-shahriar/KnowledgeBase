@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="Request এলে Nginx কোন location বাছে?" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight="700">Request এলে Nginx কোন location বাছে?</text>
+<rect x="330" y="55" width="260" height="50" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="460.0" y="86.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight="700">GET /images/logo.png</text>
+<rect x="120" y="130" width="680" height="44" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="145" y="158" font-size="16" fill="#b3291e" text-anchor="start" font-weight="700">১.</text>
+<text x="185" y="158" font-size="15" fill="#212529" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">=  /path</text>
+<text x="370" y="158" font-size="15" fill="#212529" text-anchor="start">হুবহু মেলে? → সাথে সাথে এটাই</text>
+<rect x="120" y="185" width="680" height="44" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="145" y="213" font-size="16" fill="#a06a00" text-anchor="start" font-weight="700">২.</text>
+<text x="185" y="213" font-size="15" fill="#212529" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">^~ /images/</text>
+<text x="370" y="213" font-size="15" fill="#212529" text-anchor="start">সবচেয়ে লম্বা prefix-এ ^~ আছে? → এটাই</text>
+<rect x="120" y="240" width="680" height="44" rx="10" fill="#f0e9fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="145" y="268" font-size="16" fill="#6236a8" text-anchor="start" font-weight="700">৩.</text>
+<text x="185" y="268" font-size="15" fill="#212529" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">~  \.png$</text>
+<text x="370" y="268" font-size="15" fill="#212529" text-anchor="start">regex, উপর থেকে নিচে, প্রথম যেটা মেলে</text>
+<rect x="120" y="295" width="680" height="44" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="145" y="323" font-size="16" fill="#1e7d3c" text-anchor="start" font-weight="700">৪.</text>
+<text x="185" y="323" font-size="15" fill="#212529" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">/images/</text>
+<text x="370" y="323" font-size="15" fill="#212529" text-anchor="start">কোনো regex না মিললে সবচেয়ে লম্বা prefix</text>
+<rect x="120" y="350" width="680" height="44" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="145" y="378" font-size="16" fill="#868e96" text-anchor="start" font-weight="700">৫.</text>
+<text x="185" y="378" font-size="15" fill="#212529" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">/</text>
+<text x="370" y="378" font-size="15" fill="#212529" text-anchor="start">কিছুই না মিললে: সবার জন্য</text>
+<line x1="460" y1="107" x2="460" y2="128" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+</svg>

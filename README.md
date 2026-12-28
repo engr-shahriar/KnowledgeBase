@@ -140,6 +140,21 @@ Linux administration-এর সবকিছু, প্রতিটি command-�
 | Expert | 26 | [Expert Path ও RHEL বনাম Debian Master Cheat Sheet](linux/26-expert-path-and-cheatsheet.md) |
 | Expert | 27 | [Network Tool হাতে-কলমে: traceroute, tcpdump, Wireshark (UDP, SIP, RTP)](linux/27-network-tools-practical.md) |
 
+### Web Server ও HTTPS: Nginx, Apache, Java
+
+Folder: [`webserver/`](webserver/README.md) · ৮টি module + ছবি + lab · Beginner থেকে Expert
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 01 | [Web server ও HTTPS: ছবিতে ধারণা](webserver/01-web-https-concepts.md) |
+| Beginner → Advanced | 02 | [Nginx: install থেকে config](webserver/02-nginx.md) |
+| Beginner → Advanced | 03 | [Apache: install থেকে config](webserver/03-apache.md) |
+| Beginner → Intermediate | 04 | [Certificate জোগাড় করা](webserver/04-certificates.md) |
+| Intermediate | 05 | [Nginx-এ HTTPS](webserver/05-nginx-https.md) |
+| Intermediate | 06 | [Apache-তে HTTPS](webserver/06-apache-https.md) |
+| Intermediate → Expert | 07 | [Java-তে HTTPS: Tomcat, Spring Boot](webserver/07-java-https.md) |
+| সব স্তর | 08 | [নবায়ন, Troubleshooting ও Cheat sheet](webserver/08-renew-troubleshoot.md) |
+
 ### Asterisk Administrator: শূন্য থেকে Expert
 
 Folder: [`asterisk/`](asterisk/README.md) · ৪০টি module · Beginner → Expert

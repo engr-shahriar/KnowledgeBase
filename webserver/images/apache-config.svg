@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-label="Apache config: Ubuntu-র সুইচ বোর্ড" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight="700">Apache config: Ubuntu-র সুইচ বোর্ড</text>
+<rect x="300" y="58" width="320" height="58" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="460.0" y="82.5" font-size="16" fill="#868e96" text-anchor="middle" font-weight="700">apache2.conf</text>
+<text x="460.0" y="104.5" font-size="14" fill="#212529" text-anchor="middle">মূল file, বাকিদের ডেকে আনে</text>
+<line x1="460" y1="118" x2="165" y2="148" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="150" width="270" height="225" rx="10" fill="#f0e9fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="165" y="177" font-size="16" fill="#6236a8" text-anchor="middle" font-weight="700">ক্ষমতা (ssl, proxy...)</text>
+<rect x="45" y="190" width="240" height="46" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="165" y="219" font-size="14" fill="#212529" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,monospace">mods-available/</text>
+<text x="165" y="258" font-size="14" fill="#6236a8" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,monospace">↓ a2enmod ssl</text>
+<text x="165" y="280" font-size="13" fill="#495057" text-anchor="middle">(symlink = সুইচ ON)</text>
+<rect x="45" y="292" width="240" height="46" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="165" y="321" font-size="14" fill="#212529" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,monospace">mods-enabled/</text>
+<text x="165" y="362" font-size="13" fill="#495057" text-anchor="middle">শুধু এগুলোই চলে</text>
+<line x1="460" y1="118" x2="460" y2="148" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="325" y="150" width="270" height="225" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460" y="177" font-size="16" fill="#a06a00" text-anchor="middle" font-weight="700">সাধারণ নিয়ম</text>
+<rect x="340" y="190" width="240" height="46" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="460" y="219" font-size="14" fill="#212529" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,monospace">conf-available/</text>
+<text x="460" y="258" font-size="14" fill="#a06a00" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,monospace">↓ a2enconf security</text>
+<text x="460" y="280" font-size="13" fill="#495057" text-anchor="middle">(symlink = সুইচ ON)</text>
+<rect x="340" y="292" width="240" height="46" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="460" y="321" font-size="14" fill="#212529" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,monospace">conf-enabled/</text>
+<text x="460" y="362" font-size="13" fill="#495057" text-anchor="middle">শুধু এগুলোই চলে</text>
+<line x1="460" y1="118" x2="755" y2="148" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="620" y="150" width="270" height="225" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="755" y="177" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight="700">website-গুলো</text>
+<rect x="635" y="190" width="240" height="46" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="755" y="219" font-size="14" fill="#212529" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,monospace">sites-available/</text>
+<text x="755" y="258" font-size="14" fill="#1e7d3c" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,monospace">↓ a2ensite shop</text>
+<text x="755" y="280" font-size="13" fill="#495057" text-anchor="middle">(symlink = সুইচ ON)</text>
+<rect x="635" y="292" width="240" height="46" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="755" y="321" font-size="14" fill="#212529" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,monospace">sites-enabled/</text>
+<text x="755" y="362" font-size="13" fill="#495057" text-anchor="middle">শুধু এগুলোই চলে</text>
+<text x="460" y="408" font-size="15" fill="#b3291e" text-anchor="middle">RHEL-এ সুইচ নেই: /etc/httpd/conf.d/*.conf-এ file রাখলেই চালু</text>
+</svg>

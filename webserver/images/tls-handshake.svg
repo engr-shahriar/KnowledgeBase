@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="তালা লাগানোর আলাপ (TLS 1.3 handshake)" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="518" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight="700">তালা লাগানোর আলাপ (TLS 1.3 handshake)</text>
+<rect x="40" y="60" width="200" height="55" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="140.0" y="93.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight="700">Browser</text>
+<rect x="680" y="60" width="200" height="55" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="780.0" y="93.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight="700">Web server</text>
+<line x1="140" y1="115" x2="140" y2="495" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="780" y1="115" x2="780" y2="495" stroke="#adb5bd" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="142" y1="155" x2="778" y2="155" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="146" font-size="15" fill="#212529" text-anchor="middle">১. &quot;আমি shop.com চাই। এই তালাগুলো চিনি।&quot;</text>
+<text x="460" y="173" font-size="13" fill="#868e96" text-anchor="middle">ClientHello + SNI</text>
+<line x1="778" y1="220" x2="142" y2="220" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="211" font-size="15" fill="#212529" text-anchor="middle">২. &quot;এই তালাটা নিলাম। এই আমার পরিচয়পত্র।&quot;</text>
+<text x="460" y="238" font-size="13" fill="#868e96" text-anchor="middle">ServerHello + Certificate + সই</text>
+<line x1="142" y1="345" x2="778" y2="345" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="336" font-size="15" fill="#212529" text-anchor="middle">৪. &quot;ঠিক আছে, শুরু করি।&quot;</text>
+<text x="460" y="363" font-size="13" fill="#868e96" text-anchor="middle">Finished</text>
+<line x1="142" y1="410" x2="778" y2="410" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="401" font-size="15" fill="#212529" text-anchor="middle">৫. আসল request, পুরোটা তালা দেওয়া</text>
+<text x="460" y="428" font-size="13" fill="#868e96" text-anchor="middle">GET /cart  🔒</text>
+<line x1="778" y1="478" x2="142" y2="478" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="469" font-size="15" fill="#212529" text-anchor="middle">৬. উত্তর, এটাও তালা দেওয়া</text>
+<rect x="40" y="255" width="430" height="48" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="255" y="285" font-size="14" fill="#a06a00" text-anchor="middle" font-weight="700">৩. Browser যাচাই করে: নাম মেলে? মেয়াদ আছে? CA চেনা?</text>
+</svg>

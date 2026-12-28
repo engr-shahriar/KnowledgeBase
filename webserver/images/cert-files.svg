@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="একই certificate, তিন server, তিন ভাবে" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight="700">একই certificate, তিন server, তিন ভাবে</text>
+<rect x="30" y="65" width="230" height="60" rx="10" fill="#f0e9fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="145.0" y="90.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight="700">CA দিল</text>
+<text x="145.0" y="112.5" font-size="14" fill="#212529" text-anchor="middle">cert.pem + chain.pem</text>
+<rect x="30" y="150" width="230" height="60" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="145.0" y="175.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight="700">আপনার কাছে</text>
+<text x="145.0" y="197.5" font-size="14" fill="#212529" text-anchor="middle">privkey.pem (গোপন!)</text>
+<rect x="340" y="65" width="240" height="60" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="460.0" y="90.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight="700">fullchain.pem</text>
+<text x="460.0" y="112.5" font-size="14" fill="#212529" text-anchor="middle">cert + chain, এক file</text>
+<rect x="340" y="150" width="240" height="60" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460.0" y="175.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight="700">web.p12</text>
+<text x="460.0" y="197.5" font-size="14" fill="#212529" text-anchor="middle">key + cert + chain, এক সিন্দুক</text>
+<line x1="262" y1="95" x2="338" y2="95" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="262" y1="112" x2="338" y2="165" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="262" y1="185" x2="338" y2="185" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="240" width="270" height="155" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="165" y="267" font-size="17" fill="#1e7d3c" text-anchor="middle" font-weight="700">Nginx</text>
+<text x="52" y="295" font-size="14" fill="#212529" text-anchor="start" font-family="Consolas,Menlo,monospace">ssl_certificate</text>
+<text x="52" y="319" font-size="14" fill="#212529" text-anchor="start" font-family="Consolas,Menlo,monospace">  fullchain.pem;</text>
+<text x="52" y="343" font-size="14" fill="#212529" text-anchor="start" font-family="Consolas,Menlo,monospace">ssl_certificate_key</text>
+<text x="52" y="367" font-size="14" fill="#212529" text-anchor="start" font-family="Consolas,Menlo,monospace">  privkey.pem;</text>
+<rect x="325" y="240" width="270" height="155" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="460" y="267" font-size="17" fill="#1f5fae" text-anchor="middle" font-weight="700">Apache</text>
+<text x="347" y="295" font-size="14" fill="#212529" text-anchor="start" font-family="Consolas,Menlo,monospace">SSLCertificateFile</text>
+<text x="347" y="319" font-size="14" fill="#212529" text-anchor="start" font-family="Consolas,Menlo,monospace">  fullchain.pem</text>
+<text x="347" y="343" font-size="14" fill="#212529" text-anchor="start" font-family="Consolas,Menlo,monospace">SSLCertificateKeyFile</text>
+<text x="347" y="367" font-size="14" fill="#212529" text-anchor="start" font-family="Consolas,Menlo,monospace">  privkey.pem</text>
+<rect x="620" y="240" width="270" height="155" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="755" y="267" font-size="17" fill="#a06a00" text-anchor="middle" font-weight="700">Java (Tomcat, Spring)</text>
+<text x="642" y="295" font-size="14" fill="#212529" text-anchor="start" font-family="Consolas,Menlo,monospace">certificateKeystoreFile</text>
+<text x="642" y="319" font-size="14" fill="#212529" text-anchor="start" font-family="Consolas,Menlo,monospace">  web.p12</text>
+<text x="642" y="343" font-size="14" fill="#212529" text-anchor="start">অথবা নতুন version-এ</text>
+<text x="642" y="367" font-size="14" fill="#212529" text-anchor="start">  সরাসরি PEM</text>
+<rect x="645" y="95" width="245" height="80" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="767.5" y="130.5" font-size="16" fill="#868e96" text-anchor="middle" font-weight="700">openssl pkcs12 -export</text>
+<text x="767.5" y="152.5" font-size="14" fill="#212529" text-anchor="middle">PEM → PKCS12</text>
+</svg>

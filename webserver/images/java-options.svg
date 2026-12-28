@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-label="Java app-এ HTTPS: দুই পথ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight="700">Java app-এ HTTPS: দুই পথ</text>
+<text x="35" y="85" font-size="17" fill="#1e7d3c" text-anchor="start" font-weight="700">পথ ১: সামনে Nginx/Apache (বেশির ভাগের জন্য এটাই) ⭐</text>
+<rect x="35" y="105" width="150" height="80" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="110.0" y="151.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight="700">Browser</text>
+<rect x="330" y="105" width="220" height="80" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="440.0" y="140.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight="700">Nginx / Apache</text>
+<text x="440.0" y="162.5" font-size="14" fill="#212529" text-anchor="middle">certificate এখানে</text>
+<rect x="700" y="105" width="185" height="80" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="792.5" y="140.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight="700">Tomcat / Spring</text>
+<text x="792.5" y="162.5" font-size="14" fill="#212529" text-anchor="middle">8080, সাধারণ HTTP</text>
+<line x1="187" y1="145" x2="328" y2="145" stroke="#1e7d3c" stroke-width="2" marker-end="url(#a)"/>
+<text x="257.5" y="137.0" font-size="14" fill="#1e7d3c" text-anchor="middle">🔒 HTTPS 443</text>
+<line x1="552" y1="145" x2="698" y2="145" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="625.0" y="137.0" font-size="14" fill="#495057" text-anchor="middle">127.0.0.1</text>
+<text x="460" y="212" font-size="14" fill="#495057" text-anchor="middle">এক জায়গায় certificate, নবায়ন সহজ, একই port-এ অনেক app</text>
+<text x="35" y="262" font-size="17" fill="#6236a8" text-anchor="start" font-weight="700">পথ ২: Java নিজেই তালা সামলায়</text>
+<rect x="35" y="282" width="150" height="80" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="110.0" y="328.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight="700">Browser</text>
+<rect x="620" y="282" width="265" height="80" rx="10" fill="#f0e9fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="752.5" y="317.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight="700">Tomcat / Spring</text>
+<text x="752.5" y="339.5" font-size="14" fill="#212529" text-anchor="middle">certificate এখানে, 8443</text>
+<line x1="187" y1="322" x2="618" y2="322" stroke="#6236a8" stroke-width="2" marker-end="url(#a)"/>
+<text x="402.5" y="314.0" font-size="14" fill="#6236a8" text-anchor="middle">🔒 HTTPS, শেষ পর্যন্ত</text>
+<text x="460" y="395" font-size="14" fill="#495057" text-anchor="middle">সামনে কিছু না থাকলে, বা ভেতরের network-ও গোপন রাখতে হলে</text>
+</svg>

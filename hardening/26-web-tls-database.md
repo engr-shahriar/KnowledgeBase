@@ -107,6 +107,8 @@ curl -sI https://example.com | grep -iE 'server|strict|content'
 
 ## 26.3 TLS certificate (Let's Encrypt)
 
+> 📘 ছবিসহ বিস্তারিত, আর Apache ও Java (Tomcat, Spring Boot)-তে HTTPS: [Web Server ও HTTPS course](../webserver/README.md)।
+
 ```bash
 sudo apt install certbot python3-certbot-nginx
 sudo certbot --nginx -d example.com

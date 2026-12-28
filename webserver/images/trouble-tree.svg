@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500" role="img" aria-label="HTTPS চলছে না? উপর থেকে নিচে দেখুন" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="498" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight="700">HTTPS চলছে না? উপর থেকে নিচে দেখুন</text>
+<rect x="40" y="58" width="330" height="46" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="205" y="87" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight="700">১. Server চালু? config ঠিক?</text>
+<line x1="372" y1="81" x2="418" y2="81" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="420" y="58" width="460" height="46" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="650" y="87" font-size="15" fill="#212529" text-anchor="middle">nginx -t / apachectl configtest</text>
+<line x1="205" y1="105" x2="205" y2="118" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="119" width="330" height="46" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="205" y="148" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight="700">২. 443-এ কেউ শুনছে?</text>
+<line x1="372" y1="142" x2="418" y2="142" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="420" y="119" width="460" height="46" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="650" y="148" font-size="15" fill="#212529" text-anchor="middle">ss -tlnp | grep 443 → listen, firewall</text>
+<line x1="205" y1="166" x2="205" y2="179" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="180" width="330" height="46" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="205" y="209" font-size="16" fill="#a06a00" text-anchor="middle" font-weight="700">৩. বাইরে থেকে 443-এ পৌঁছায়?</text>
+<line x1="372" y1="203" x2="418" y2="203" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="420" y="180" width="460" height="46" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="650" y="209" font-size="15" fill="#212529" text-anchor="middle">timeout → firewall / cloud security group</text>
+<line x1="205" y1="227" x2="205" y2="240" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="241" width="330" height="46" rx="10" fill="#f0e9fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="205" y="270" font-size="16" fill="#6236a8" text-anchor="middle" font-weight="700">৪. Certificate-এ নাম মেলে?</text>
+<line x1="372" y1="264" x2="418" y2="264" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="420" y="241" width="460" height="46" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="650" y="270" font-size="15" fill="#212529" text-anchor="middle">না → SAN-এ নাম নেই, বা ভুল site-এর certificate</text>
+<line x1="205" y1="288" x2="205" y2="301" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="302" width="330" height="46" rx="10" fill="#f0e9fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="205" y="331" font-size="16" fill="#6236a8" text-anchor="middle" font-weight="700">৫. মেয়াদ আছে?</text>
+<line x1="372" y1="325" x2="418" y2="325" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="420" y="302" width="460" height="46" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="650" y="331" font-size="15" fill="#212529" text-anchor="middle">না → certbot renew, তারপর reload</text>
+<line x1="205" y1="349" x2="205" y2="362" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="363" width="330" height="46" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="205" y="392" font-size="16" fill="#b3291e" text-anchor="middle" font-weight="700">৬. Chain সম্পূর্ণ?</text>
+<line x1="372" y1="386" x2="418" y2="386" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="420" y="363" width="460" height="46" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="650" y="392" font-size="15" fill="#212529" text-anchor="middle">error 21 → fullchain.pem দিন</text>
+<line x1="205" y1="410" x2="205" y2="423" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="424" width="330" height="46" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="205" y="453" font-size="16" fill="#b3291e" text-anchor="middle" font-weight="700">৭. 502 / 503?</text>
+<line x1="372" y1="447" x2="418" y2="447" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="420" y="424" width="460" height="46" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="650" y="453" font-size="15" fill="#212529" text-anchor="middle">পেছনের Java app বন্ধ</text>
+</svg>

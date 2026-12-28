@@ -1,0 +1,9 @@
+<Connector port="8443" protocol="org.apache.coyote.http11.Http11NioProtocol"
+           maxThreads="150" SSLEnabled="true" scheme="https" secure="true">
+    <UpgradeProtocol className="org.apache.coyote.http2.Http2Protocol" />
+    <SSLHostConfig protocols="TLSv1.2+TLSv1.3">
+        <Certificate certificateKeystoreFile="/etc/tomcat11/ssl/web.p12"
+                     certificateKeystoreType="PKCS12"
+                     certificateKeystorePassword="changeit" type="EC" />
+    </SSLHostConfig>
+</Connector>

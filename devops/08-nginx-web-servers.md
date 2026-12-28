@@ -8,6 +8,8 @@
 
 ## 8.1 Web server ও reverse proxy কী?
 
+> 📘 ছবিসহ বিস্তারিত, আর Apache ও Java (Tomcat, Spring Boot)-তে HTTPS: [Web Server ও HTTPS course](../webserver/README.md)।
+
 - **Web server**: Browser যখন একটা page চায়, যে program সেটা পাঠায়। যেমন HTML, CSS, ছবি।
 - **Reverse proxy**: ব্যবহারকারী ও আপনার আসল app-এর মাঝখানে বসা একজন **রিসেপশনিস্ট**। সবাই রিসেপশনে আসে, রিসেপশন ঠিক করে কাকে কোন রুমে (app) পাঠাবে।
 

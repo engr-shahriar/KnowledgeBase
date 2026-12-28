@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" role="img" aria-label="Nginx config = বাক্সের ভেতরে বাক্স" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight="700">Nginx config = বাক্সের ভেতরে বাক্স</text>
+<rect x="25" y="60" width="870" height="350" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="45" y="86" font-size="15" fill="#868e96" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">nginx.conf   (main)</text>
+<rect x="45" y="100" width="230" height="60" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="160" y="126" font-size="15" fill="#a06a00" text-anchor="middle" font-weight="700" font-family="Consolas,Menlo,monospace">events { }</text>
+<text x="160" y="148" font-size="14" fill="#212529" text-anchor="middle">কত connection</text>
+<rect x="45" y="172" width="830" height="222" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="65" y="198" font-size="15" fill="#1f5fae" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">http { }</text>
+<text x="170" y="198" font-size="14" fill="#212529" text-anchor="start">সব site-এর জন্য সাধারণ নিয়ম: gzip, log</text>
+<rect x="65" y="212" width="385" height="168" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="80" y="237" font-size="15" fill="#1e7d3c" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">server { }</text>
+<text x="195" y="237" font-size="14" fill="#212529" text-anchor="start">shop.com  (একটা দোকান)</text>
+<rect x="80" y="250" width="355" height="54" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="95" y="283" font-size="14" fill="#212529" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">location /</text>
+<text x="420" y="283" font-size="14" fill="#212529" text-anchor="end">→ file দাও</text>
+<rect x="80" y="312" width="355" height="54" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="95" y="345" font-size="14" fill="#212529" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">location /app/</text>
+<text x="420" y="345" font-size="14" fill="#212529" text-anchor="end">→ Tomcat-এ পাঠাও</text>
+<rect x="475" y="212" width="385" height="168" rx="10" fill="#f0e9fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="490" y="237" font-size="15" fill="#6236a8" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">server { }</text>
+<text x="605" y="237" font-size="14" fill="#212529" text-anchor="start">blog.com  (একটা দোকান)</text>
+<rect x="490" y="250" width="355" height="54" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="505" y="283" font-size="14" fill="#212529" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">location /</text>
+<text x="830" y="283" font-size="14" fill="#212529" text-anchor="end">→ file দাও</text>
+<rect x="490" y="312" width="355" height="54" rx="10" fill="#fafbfc" stroke="#868e96" stroke-width="1.6"/>
+<text x="505" y="345" font-size="14" fill="#212529" text-anchor="start" font-weight="700" font-family="Consolas,Menlo,monospace">location ~ \.php$</text>
+<text x="830" y="345" font-size="14" fill="#212529" text-anchor="end">→ PHP-তে পাঠাও</text>
+<text x="600" y="130" font-size="15" fill="#495057" text-anchor="middle">বাইরের বাক্সের নিয়ম ভেতরেও চলে।</text>
+</svg>
