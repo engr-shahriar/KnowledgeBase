@@ -1,0 +1,8 @@
+[mysqld]
+# VICIdial পুরনো ধাঁচের SQL লেখে, তাই strict mode বন্ধ
+sql_mode = NO_ENGINE_SUBSTITUTION
+default_storage_engine = MyISAM
+skip-name-resolve
+max_connections = 500
+key_buffer_size = 128M
+bind-address = 0.0.0.0

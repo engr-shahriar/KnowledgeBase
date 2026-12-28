@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="আটটা menu আর তাদের কাজ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Admin panel-এর মানচিত্র</text>
+<rect x="20.0" y="65" width="208.0" height="110" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="124.0" y="106.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Reports</text>
+<text x="124.0" y="128.0" font-size="14" fill="#212529" text-anchor="middle">Real-time, call,</text>
+<text x="124.0" y="149.0" font-size="14" fill="#212529" text-anchor="middle">agent, carrier</text>
+<rect x="244.0" y="65" width="208.0" height="110" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="348.0" y="106.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Users</text>
+<text x="348.0" y="128.0" font-size="14" fill="#212529" text-anchor="middle">কে login করবে</text>
+<text x="348.0" y="149.0" font-size="14" fill="#212529" text-anchor="middle">কী পারবে</text>
+<rect x="468.0" y="65" width="208.0" height="110" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="572.0" y="106.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Campaigns</text>
+<text x="572.0" y="128.0" font-size="14" fill="#212529" text-anchor="middle">কীভাবে dial</text>
+<text x="572.0" y="149.0" font-size="14" fill="#212529" text-anchor="middle">কোন list</text>
+<rect x="692.0" y="65" width="208.0" height="110" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="796.0" y="106.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Lists</text>
+<text x="796.0" y="128.0" font-size="14" fill="#212529" text-anchor="middle">lead load</text>
+<text x="796.0" y="149.0" font-size="14" fill="#212529" text-anchor="middle">DNC</text>
+<rect x="20.0" y="189" width="208.0" height="110" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="124.0" y="230.0" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>Scripts, Filters</text>
+<text x="124.0" y="252.0" font-size="14" fill="#212529" text-anchor="middle">কী বলবেন</text>
+<text x="124.0" y="273.0" font-size="14" fill="#212529" text-anchor="middle">কাকে বাদ</text>
+<rect x="244.0" y="189" width="208.0" height="110" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="348.0" y="230.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Inbound</text>
+<text x="348.0" y="252.0" font-size="14" fill="#212529" text-anchor="middle">DID, in-group</text>
+<text x="348.0" y="273.0" font-size="14" fill="#212529" text-anchor="middle">Call Menu</text>
+<rect x="468.0" y="189" width="208.0" height="110" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="572.0" y="230.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>User Groups</text>
+<text x="572.0" y="252.0" font-size="14" fill="#212529" text-anchor="middle">দল ধরে</text>
+<text x="572.0" y="273.0" font-size="14" fill="#212529" text-anchor="middle">অনুমতি</text>
+<rect x="692.0" y="189" width="208.0" height="110" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="796.0" y="230.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Admin</text>
+<text x="796.0" y="252.0" font-size="14" fill="#212529" text-anchor="middle">ফোন, carrier</text>
+<text x="796.0" y="273.0" font-size="14" fill="#212529" text-anchor="middle">server, system</text>
+<text x="460" y="350" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>ক্রম: ফোন → user → carrier → list → campaign। একটা আরেকটার উপর দাঁড়িয়ে।</text>
+<text x="460" y="378" font-size="15" fill="#495057" text-anchor="middle">যেকোনো ঘরের পাশে ? চিহ্নে চাপলে তার মানে লেখা আছে।</text>
+</svg>

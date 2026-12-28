@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="ISO থেকে SSL পর্যন্ত ছয় ধাপ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="338" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>ViciBox 13: খালি server থেকে প্রথম login</text>
+<rect x="20.0" y="70" width="263.3333333333333" height="88" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="151.66666666666666" y="100.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>১. ISO</text>
+<text x="151.66666666666666" y="122.0" font-size="14" fill="#212529" text-anchor="middle">vicibox.com</text>
+<text x="151.66666666666666" y="143.0" font-size="14" fill="#212529" text-anchor="middle">USB বা VM</text>
+<line x1="284.3333333333333" y1="114.0" x2="327.3333333333333" y2="114.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="328.3333333333333" y="70" width="263.3333333333333" height="88" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="100.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>২. Install</text>
+<text x="460.0" y="122.0" font-size="14" fill="#212529" text-anchor="middle">disk বাছা</text>
+<text x="460.0" y="143.0" font-size="14" fill="#212529" text-anchor="middle">reboot</text>
+<line x1="592.6666666666666" y1="114.0" x2="635.6666666666666" y2="114.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="636.6666666666666" y="70" width="263.3333333333333" height="88" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="768.3333333333333" y="100.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>৩. vicibox</text>
+<text x="768.3333333333333" y="122.0" font-size="14" fill="#212529" text-anchor="middle">network</text>
+<text x="768.3333333333333" y="143.0" font-size="14" fill="#212529" text-anchor="middle">timezone</text>
+<rect x="20.0" y="200" width="263.3333333333333" height="88" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="151.66666666666666" y="230.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৪. Express</text>
+<text x="151.66666666666666" y="252.0" font-size="14" fill="#212529" text-anchor="middle">বা Cluster</text>
+<text x="151.66666666666666" y="273.0" font-size="14" fill="#212529" text-anchor="middle">reboot</text>
+<line x1="284.3333333333333" y1="244.0" x2="327.3333333333333" y2="244.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="328.3333333333333" y="200" width="263.3333333333333" height="88" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="230.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>৫. নিরাপত্তা</text>
+<text x="460.0" y="252.0" font-size="14" fill="#212529" text-anchor="middle">password</text>
+<text x="460.0" y="273.0" font-size="14" fill="#212529" text-anchor="middle">whitelist</text>
+<line x1="592.6666666666666" y1="244.0" x2="635.6666666666666" y2="244.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="636.6666666666666" y="200" width="263.3333333333333" height="88" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="768.3333333333333" y="230.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>৬. SSL</text>
+<text x="768.3333333333333" y="252.0" font-size="14" fill="#212529" text-anchor="middle">আসল নাম</text>
+<text x="768.3333333333333" y="273.0" font-size="14" fill="#212529" text-anchor="middle">HTTPS</text>
+<path d="M780 160 C780 188 150 172 150 197" fill="none" stroke="#495057" stroke-width="2"  marker-end="url(#a)"/>
+<text x="460" y="322" font-size="15" fill="#495057" text-anchor="middle">সব কাজ একটা menu থেকে: root হয়ে লিখুন  vicibox</text>
+</svg>

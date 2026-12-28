@@ -8,7 +8,9 @@
 
 ![VICIdial-এর অংশগুলো](images/vicidial-map.svg)
 
-⚠️ এই module ও পরের দুটোর তথ্য VICIdial ও ViciBox-এর official document, forum আর source code থেকে নেওয়া। আমার lab-এ VICIdial চালিয়ে পরীক্ষা করা হয়নি। তাই প্রথমবার নিজের VM-এ করুন, তারপর client-এর server-এ।
+⭐ VICIdial গোড়া থেকে শিখতে, আর নিজের PC-তে পুরো VICIdial চালাতে: **[VICIdial course](../vicidial/README.md)** (৩৬ module, Docker lab সহ)।
+
+⚠️ এই module ও পরের দুটোর তথ্য official document, forum আর source code থেকে নেওয়া। এই পাতার command-গুলো ViciBox-এ চালিয়ে দেখা হয়নি। তাই প্রথমবার নিজের VM-এ করুন, তারপর client-এর server-এ।
 
 ## 9.0 VICIdial কী, এক মিনিটে
 
@@ -41,25 +43,21 @@
 |---|---|---|---|---|
 | [Freelancer](https://www.freelancer.com/projects/mysql/vicidial-installation-configuration) | গড় bid $210 | ⚪ শেষ | ⭐⭐ | 4 core, 16 GB, SSD, আলাদা server |
 
-**ধাপ ১: ViciBox 12 ISO** (vicibox.com থেকে, openSUSE Leap ভিত্তিক)। আলাদা server, অন্য কিছু সাথে নয়।
+**ধাপ ১: ViciBox 13 ISO** (vicibox.com থেকে, openSUSE Leap ভিত্তিক)। আলাদা server, অন্য কিছু সাথে নয়। ViciBox 13-এ `yast`, `vicibox-express`, `vicibox-certbot` **আর নেই**, সব একটা menu-তে।
 
 **ধাপ ২: প্রথম boot-এর পর, ক্রম মেনে**
 
 ```bash
-yast lan
-vicibox-timezone
-zypper ref && zypper up
-reboot
-vicibox-express
-reboot
+vicibox      # Network setup, Timezone, System updates (zypper up), তারপর reboot
+vicibox      # Install Express, তারপর আবার reboot
 ```
 
-| Command | মানে |
+| `vicibox` menu | মানে (পুরনো ViciBox 12-এ) |
 |---|---|
-| `yast lan` | Static IP বসানো। ⭐ এটা আগে, কারণ IP পরে বদলালে VICIdial-ও বদলাতে হয় |
-| `vicibox-timezone` | ঘড়ির এলাকা |
-| `zypper up` | Update। ⚠️ `zypper dup` **নয়**, সেটা OS-এর version বদলে দেয় |
-| `vicibox-express` | এক server-এ সব (database, web, dialer) বসায় |
+| Network setup (`yast lan`) | Static IP বসানো। ⭐ এটা আগে, কারণ IP পরে বদলালে VICIdial-ও বদলাতে হয় |
+| Timezone (`vicibox-timezone`) | ঘড়ির এলাকা |
+| System updates (`zypper up`) | Update। ⚠️ `zypper dup` **নয়**, সেটা OS-এর version বদলে দেয় |
+| Install Express (`vicibox-express`) | এক server-এ সব (database, web, dialer) বসায় |
 
 **ধাপ ৩: চলছে?**
 
@@ -129,7 +127,7 @@ exten => _91NXXNXXXXXX,3,Hangup()
 
 | অংশ | মানে |
 |---|---|
-| Protocol: SIP | বেশিরভাগ VICIdial install এখনো `chan_sip` ব্যবহার করে, তাই `type=peer` ([Asterisk Module 09](../asterisk/09-chan-sip-and-migration.md)) |
+| Protocol: SIP | পুরনো install `chan_sip` ব্যবহার করে, তাই `type=peer`। ViciBox 13-এ default PJSIP, তখন Protocol: PJSIP ([VICIdial Module 08](../vicidial/08-carrier-and-dialplan.md)) ([Asterisk Module 09](../asterisk/09-chan-sip-and-migration.md)) |
 | `91NXX...` | `9` = VICIdial-এর Dial Prefix, `1` = আমেরিকা |
 | `+${EXTEN:1}` | `9` বাদ দিয়ে সামনে `+`, মানে `+1...` |
 | ⭐ `call_log` line | বাদ দিলে call যায়, কিন্তু VICIdial জানেই না। Report ফাঁকা, dialer আটকে যায় |
@@ -176,11 +174,10 @@ firewall-cmd --reload && firewall-cmd --list-all
 
 **ধাপ ২: SSL:** domain (`dial.example.com`) → server-এর IP, তারপর:
 
-```bash
-vicibox-certbot
-```
+- ViciBox 13: `vicibox` → **SSL certificate** → নাম, email → **Get certificate**
+- ViciBox 12: `vicibox-certbot`, না থাকলে `certbot --apache -d dial.example.com`
 
-এটা Let's Encrypt certificate নেয়। Command-টা আপনার image-এ না থাকলে `certbot --apache -d dial.example.com`।
+দুটোই Let's Encrypt certificate নেয়। বিস্তারিত: [VICIdial Module 32](../vicidial/32-ssl-and-webphone.md)।
 
 **ধাপ ৩: webphone (ViciPhone):**
 

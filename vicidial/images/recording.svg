@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="conference থেকে MP3 ও archive" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Recording-এর কারখানা</text>
+<rect x="20.0" y="85" width="150.4" height="95" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="95.2" y="129.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Conference</text>
+<text x="95.2" y="151.0" font-size="14" fill="#212529" text-anchor="middle">দুই পাশের কথা</text>
+<line x1="171.4" y1="132.5" x2="201.4" y2="132.5" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="202.4" y="85" width="150.4" height="95" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="277.6" y="118.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>monitor/</text>
+<text x="277.6" y="140.5" font-size="14" fill="#212529" text-anchor="middle">-in.wav</text>
+<text x="277.6" y="161.5" font-size="14" fill="#212529" text-anchor="middle">-out.wav</text>
+<line x1="353.8" y1="132.5" x2="383.8" y2="132.5" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="384.8" y="85" width="150.4" height="95" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460.0" y="118.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>মেশানো</text>
+<text x="460.0" y="140.5" font-size="14" fill="#212529" text-anchor="middle">-all.wav</text>
+<text x="460.0" y="161.5" font-size="14" fill="#212529" text-anchor="middle">৩ মিনিটে</text>
+<line x1="536.2" y1="132.5" x2="566.2" y2="132.5" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="567.2" y="85" width="150.4" height="95" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="642.4000000000001" y="118.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>MP3</text>
+<text x="642.4000000000001" y="140.5" font-size="14" fill="#212529" text-anchor="middle">monitorDONE</text>
+<text x="642.4000000000001" y="161.5" font-size="14" fill="#212529" text-anchor="middle">/MP3</text>
+<line x1="718.6" y1="132.5" x2="748.6" y2="132.5" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="749.6" y="85" width="150.4" height="95" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="824.8000000000001" y="129.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Archive</text>
+<text x="824.8000000000001" y="151.0" font-size="14" fill="#212529" text-anchor="middle">আলাদা server</text>
+<rect x="170" y="215" width="580" height="58" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="460.0" y="251.0" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>recording_log.location: link তৈরি হলে তবেই ভরে</text>
+<text x="460" y="305" font-size="15" fill="#495057" text-anchor="middle">কথা শেষের ৩ থেকে ৬ মিনিট পর link আসে। তার আগে ফাঁকা থাকা স্বাভাবিক।</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="non-agent ও agent API-র তুলনা" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="338" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>দুই API: একটা system-এর, একটা agent-এর</text>
+<rect x="20" y="110" width="190" height="120" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="115.0" y="156.0" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>আপনার CRM</text>
+<text x="115.0" y="178.0" font-size="14" fill="#212529" text-anchor="middle">website, app</text>
+<text x="115.0" y="199.0" font-size="14" fill="#212529" text-anchor="middle">script</text>
+<rect x="330" y="65" width="570" height="100" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="615.0" y="101.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Non-Agent API: /vicidial/non_agent_api.php</text>
+<text x="615.0" y="123.0" font-size="14" fill="#212529" text-anchor="middle">lead, list, user, DID, report</text>
+<text x="615.0" y="144.0" font-size="14" fill="#212529" text-anchor="middle">কেউ login না থাকলেও চলে</text>
+<rect x="330" y="190" width="570" height="100" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="615.0" y="226.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Agent API: /agc/api.php</text>
+<text x="615.0" y="248.0" font-size="14" fill="#212529" text-anchor="middle">dial, hangup, status, transfer</text>
+<text x="615.0" y="269.0" font-size="14" fill="#212529" text-anchor="middle">agent-কে login থাকতে হয়</text>
+<line x1="212" y1="150" x2="328" y2="115" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="212" y1="190" x2="328" y2="240" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="320" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>HTTP 200 মানে সফল নয়। লেখায় SUCCESS আছে কিনা দেখুন।</text>
+</svg>

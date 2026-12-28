@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-label="Lead list থেকে report পর্যন্ত আট ধাপ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>একটা outbound call-এর পথ</text>
+<rect x="20.0" y="70" width="190.0" height="90" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="115.0" y="101.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>১. List</text>
+<text x="115.0" y="123.0" font-size="14" fill="#212529" text-anchor="middle">vicidial_list</text>
+<text x="115.0" y="144.0" font-size="14" fill="#212529" text-anchor="middle">সব lead</text>
+<line x1="211.0" y1="115.0" x2="249.0" y2="115.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="250.0" y="70" width="190.0" height="90" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="345.0" y="101.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>২. Hopper</text>
+<text x="345.0" y="123.0" font-size="14" fill="#212529" text-anchor="middle">সামনের তাক</text>
+<text x="345.0" y="144.0" font-size="14" fill="#212529" text-anchor="middle">প্রতি মিনিটে ভরে</text>
+<line x1="441.0" y1="115.0" x2="479.0" y2="115.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="480.0" y="70" width="190.0" height="90" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="575.0" y="101.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>৩. Auto dial</text>
+<text x="575.0" y="123.0" font-size="14" fill="#212529" text-anchor="middle">ASTVDauto</text>
+<text x="575.0" y="144.0" font-size="14" fill="#212529" text-anchor="middle">কয়টা call দরকার?</text>
+<line x1="671.0" y1="115.0" x2="709.0" y2="115.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="710.0" y="70" width="190.0" height="90" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="805.0" y="101.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>৪. Asterisk</text>
+<text x="805.0" y="123.0" font-size="14" fill="#212529" text-anchor="middle">carrier দিয়ে</text>
+<text x="805.0" y="144.0" font-size="14" fill="#212529" text-anchor="middle">বাইরে</text>
+<rect x="20.0" y="215" width="190.0" height="90" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="115.0" y="246.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>৮. Log</text>
+<text x="115.0" y="268.0" font-size="14" fill="#212529" text-anchor="middle">vicidial_log</text>
+<text x="115.0" y="289.0" font-size="14" fill="#212529" text-anchor="middle">report</text>
+<rect x="250.0" y="215" width="190.0" height="90" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="345.0" y="246.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৭. Agent</text>
+<text x="345.0" y="268.0" font-size="14" fill="#212529" text-anchor="middle">কান আর পর্দা</text>
+<text x="345.0" y="289.0" font-size="14" fill="#212529" text-anchor="middle">একসাথে</text>
+<rect x="480.0" y="215" width="190.0" height="90" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="575.0" y="246.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>৬. 8368</text>
+<text x="575.0" y="268.0" font-size="14" fill="#212529" text-anchor="middle">ফাঁকা agent</text>
+<text x="575.0" y="289.0" font-size="14" fill="#212529" text-anchor="middle">খোঁজে (AGI)</text>
+<rect x="710.0" y="215" width="190.0" height="90" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="805.0" y="256.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৫. গ্রাহক</text>
+<text x="805.0" y="278.5" font-size="14" fill="#212529" text-anchor="middle">&quot;হ্যালো?&quot;</text>
+<line x1="805" y1="162" x2="805" y2="213" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="708" y1="260" x2="672" y2="260" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="478" y1="260" x2="442" y2="260" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="248" y1="260" x2="212" y2="260" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="330" y="340" width="260" height="60" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="366.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>DROP</text>
+<text x="460.0" y="388.5" font-size="14" fill="#212529" text-anchor="middle">ফাঁকা agent নেই</text>
+<line x1="560" y1="307" x2="520" y2="338" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="420" font-size="14" fill="#495057" text-anchor="middle">৬ নম্বর ধাপই সবচেয়ে দামি: ২ সেকেন্ডের বেশি লাগলে গ্রাহক কেটে দেন।</text>
+</svg>

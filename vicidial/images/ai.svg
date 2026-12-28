@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="call-এর পরে, মাঝে ও agent-এর বদলে" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>AI তিন জায়গায়</text>
+<rect x="20.0" y="70" width="282.6666666666667" height="140" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="161.33333333333334" y="115.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>পরে ⭐ শুরু এখানে</text>
+<text x="161.33333333333334" y="137.5" font-size="14" fill="#212529" text-anchor="middle">recording → লেখা</text>
+<text x="161.33333333333334" y="158.5" font-size="14" fill="#212529" text-anchor="middle">মান যাচাই, সারাংশ</text>
+<text x="161.33333333333334" y="179.5" font-size="14" fill="#212529" text-anchor="middle">ঝুঁকি কম</text>
+<rect x="318.6666666666667" y="70" width="282.6666666666667" height="140" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460.0" y="115.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>মাঝে: agent-এর পাশে</text>
+<text x="460.0" y="137.5" font-size="14" fill="#212529" text-anchor="middle">পরের কথার ইঙ্গিত</text>
+<text x="460.0" y="158.5" font-size="14" fill="#212529" text-anchor="middle">মানুষই কথা বলেন</text>
+<text x="460.0" y="179.5" font-size="14" fill="#212529" text-anchor="middle">ঝুঁকি মাঝারি</text>
+<rect x="617.3333333333334" y="70" width="282.6666666666667" height="140" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="758.6666666666667" y="115.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Agent-এর বদলে</text>
+<text x="758.6666666666667" y="137.5" font-size="14" fill="#212529" text-anchor="middle">AI নিজে কথা বলে</text>
+<text x="758.6666666666667" y="158.5" font-size="14" fill="#212529" text-anchor="middle">Remote Agent দিয়ে জোড়া</text>
+<text x="758.6666666666667" y="179.5" font-size="14" fill="#212529" text-anchor="middle">ঝুঁকি বেশি</text>
+<line x1="150" y1="240" x2="770" y2="240" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="268" font-size="15" fill="#495057" text-anchor="middle">ঝুঁকি আর আইনের দায় বাড়ে</text>
+<text x="460" y="310" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>Agent-এর বদলে হলে শুরু করুন রাতের inbound দিয়ে, আর &quot;মানুষ চাই&quot; পথ সব সময় খোলা।</text>
+</svg>

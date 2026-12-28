@@ -8,6 +8,8 @@
 
 ![VICIdial API-র দুই দরজা](images/vicidial-api.svg)
 
+⭐ গোড়া থেকে শিখতে: [VICIdial course](../vicidial/README.md), এই বিষয়ে [VICIdial Module 26](../vicidial/26-non-agent-api.md)।
+
 ## 11.0 VICIdial-এর দুই API ⭐
 
 | | Non-Agent API | Agent API |

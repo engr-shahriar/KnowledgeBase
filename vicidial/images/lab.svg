@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="vici, pstn আর phones container" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Practice lab: এক PC, তিন container</text>
+<rect x="20" y="60" width="880" height="265" rx="14" fill="#fafbfc" stroke="#adb5bd" stroke-dasharray="7 5"/>
+<text x="36" y="84" font-size="15" fill="#495057" text-anchor="start" font-weight='700'>আপনার PC (Docker)</text>
+<rect x="330" y="100" width="250" height="190" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="455.0" y="149.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>vici  172.30.7.10</text>
+<text x="455.0" y="171.5" font-size="14" fill="#212529" text-anchor="middle">VICIdial web</text>
+<text x="455.0" y="192.5" font-size="14" fill="#212529" text-anchor="middle">MariaDB: ৩৪৬ table</text>
+<text x="455.0" y="213.5" font-size="14" fill="#212529" text-anchor="middle">Asterisk 20</text>
+<text x="455.0" y="234.5" font-size="14" fill="#212529" text-anchor="middle">৮টা কর্মী (screen)</text>
+<text x="455.0" y="255.5" font-size="14" fill="#212529" text-anchor="middle">recording → MP3</text>
+<rect x="45" y="130" width="215" height="130" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="152.5" y="170.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>pstn  172.30.7.20</text>
+<text x="152.5" y="192.5" font-size="14" fill="#212529" text-anchor="middle">নকল provider</text>
+<text x="152.5" y="213.5" font-size="14" fill="#212529" text-anchor="middle">৪০ জন নকল গ্রাহক</text>
+<text x="152.5" y="234.5" font-size="14" fill="#212529" text-anchor="middle">শেষ অঙ্কে আচরণ</text>
+<rect x="655" y="130" width="220" height="130" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="765.0" y="170.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>phones  172.30.7.30</text>
+<text x="765.0" y="192.5" font-size="14" fill="#212529" text-anchor="middle">agent-এর ফোন</text>
+<text x="765.0" y="213.5" font-size="14" fill="#212529" text-anchor="middle">cc101, cc102</text>
+<text x="765.0" y="234.5" font-size="14" fill="#212529" text-anchor="middle">নিজে ধরে</text>
+<line x1="328" y1="175" x2="262" y2="175" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="295.0" y="167.0" font-size="13" fill="#495057" text-anchor="middle">dial</text>
+<line x1="262" y1="220" x2="328" y2="220" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="295.0" y="212.0" font-size="13" fill="#495057" text-anchor="middle">inbound</text>
+<line x1="653" y1="195" x2="582" y2="195" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="617.5" y="187.0" font-size="13" fill="#495057" text-anchor="middle">register</text>
+<rect x="330" y="340" width="250" height="44" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="455.0" y="369.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Browser: localhost:8080</text>
+<line x1="455" y1="338" x2="455" y2="292" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+</svg>

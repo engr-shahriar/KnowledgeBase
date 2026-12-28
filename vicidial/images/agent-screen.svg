@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 450" width="920" height="450" role="img" aria-label="বোতাম, তথ্য আর অবস্থার জায়গা" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="448" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Agent screen-এর নকশা</text>
+<rect x="20" y="65" width="880" height="46" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="95.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>উপরে: কে, কোন ফোন, কোন campaign, session, LIVE CALL চিহ্ন</text>
+<rect x="20" y="122" width="200" height="240" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="120.0" y="175.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>বাঁয়ে: বোতাম</text>
+<text x="120.0" y="197.5" font-size="14" fill="#212529" text-anchor="middle">YOU ARE ACTIVE</text>
+<text x="120.0" y="218.5" font-size="14" fill="#212529" text-anchor="middle">RECORDING</text>
+<text x="120.0" y="239.5" font-size="14" fill="#212529" text-anchor="middle">WEB FORM</text>
+<text x="120.0" y="260.5" font-size="14" fill="#212529" text-anchor="middle">PARK CALL</text>
+<text x="120.0" y="281.5" font-size="14" fill="#212529" text-anchor="middle">TRANSFER - CONF</text>
+<text x="120.0" y="302.5" font-size="14" fill="#212529" text-anchor="middle">HANGUP CUSTOMER</text>
+<text x="120.0" y="323.5" font-size="14" fill="#212529" text-anchor="middle">SEND DTMF</text>
+<rect x="235" y="122" width="440" height="150" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="455.0" y="183.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>মাঝে: গ্রাহকের তথ্য</text>
+<text x="455.0" y="205.0" font-size="14" fill="#212529" text-anchor="middle">নাম, নম্বর, ঠিকানা, মন্তব্য</text>
+<text x="455.0" y="226.0" font-size="14" fill="#212529" text-anchor="middle">Call এলে নিজে ভরে যায়</text>
+<rect x="690" y="122" width="210" height="150" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="795.0" y="172.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Tab</text>
+<text x="795.0" y="194.5" font-size="14" fill="#212529" text-anchor="middle">VICIDIAL</text>
+<text x="795.0" y="215.5" font-size="14" fill="#212529" text-anchor="middle">SCRIPT</text>
+<text x="795.0" y="236.5" font-size="14" fill="#212529" text-anchor="middle">FORM</text>
+<rect x="235" y="285" width="665" height="77" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="567.5" y="320.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>নিচে</text>
+<text x="567.5" y="342.0" font-size="14" fill="#212529" text-anchor="middle">MANUAL DIAL   FAST DIAL   ENTER A PAUSE CODE   CALLBACKS   Agents View</text>
+<rect x="20.0" y="378" width="153.6" height="56" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="96.8" y="402.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>READY</text>
+<text x="96.8" y="424.5" font-size="12" fill="#212529" text-anchor="middle">অপেক্ষা</text>
+<line x1="174.6" y1="406.0" x2="200.6" y2="406.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="201.6" y="378" width="153.6" height="56" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="278.4" y="402.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>INCALL</text>
+<text x="278.4" y="424.5" font-size="12" fill="#212529" text-anchor="middle">কথা</text>
+<line x1="356.2" y1="406.0" x2="382.2" y2="406.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="383.2" y="378" width="153.6" height="56" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="413.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>HANGUP</text>
+<line x1="537.8" y1="406.0" x2="563.8" y2="406.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="564.8" y="378" width="153.6" height="56" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="641.5999999999999" y="402.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>DISPO</text>
+<text x="641.5999999999999" y="424.5" font-size="12" fill="#212529" text-anchor="middle">ফল লেখা</text>
+<line x1="719.4" y1="406.0" x2="745.4" y2="406.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="746.4" y="378" width="153.6" height="56" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="823.1999999999999" y="413.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>আবার READY</text>
+</svg>

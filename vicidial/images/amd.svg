@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" role="img" aria-label="ছোট কথা ও নীরবতা বনাম একটানা কথা" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="408" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>AMD কীভাবে মানুষ আর মেশিন আলাদা করে</text>
+<rect x="20" y="65" width="150" height="100" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="95.0" y="111.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>মানুষ</text>
+<text x="95.0" y="133.5" font-size="14" fill="#212529" text-anchor="middle">&quot;Hello?&quot;</text>
+<rect x="185" y="65" width="510" height="100" rx="10" fill="#f8f9fa" stroke="#ced4da"/>
+<line x1="205" y1="109" x2="205" y2="121" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="214" y1="97" x2="214" y2="133" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="223" y1="102" x2="223" y2="128" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="232" y1="107" x2="232" y2="123" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="241" y1="95" x2="241" y2="135" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="250" y1="100" x2="250" y2="130" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="259" y1="105" x2="259" y2="125" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="268" y1="93" x2="268" y2="137" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="277" y1="98" x2="277" y2="132" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="286" y1="103" x2="286" y2="127" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="295" y1="108" x2="295" y2="122" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="304" y1="96" x2="304" y2="134" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<line x1="313" y1="101" x2="313" y2="129" stroke="#1e7d3c" stroke-width="4" stroke-linecap="round"/>
+<text x="480" y="120" font-size="14" fill="#1e7d3c" text-anchor="middle" font-weight='700'>১ সেকেন্ড চুপ</text>
+<rect x="710" y="65" width="190" height="100" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="805.0" y="101.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>HUMAN</text>
+<text x="805.0" y="123.0" font-size="13" fill="#212529" text-anchor="middle">HUMAN-1001-1000</text>
+<text x="805.0" y="144.0" font-size="13" fill="#212529" text-anchor="middle">→ agent</text>
+<rect x="20" y="190" width="150" height="100" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="95.0" y="236.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>মেশিন</text>
+<text x="95.0" y="258.5" font-size="12" fill="#212529" text-anchor="middle">&quot;You have reached&quot;</text>
+<rect x="185" y="190" width="510" height="100" rx="10" fill="#f8f9fa" stroke="#ced4da"/>
+<line x1="205" y1="234" x2="205" y2="246" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="214" y1="222" x2="214" y2="258" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="223" y1="227" x2="223" y2="253" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="232" y1="232" x2="232" y2="248" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="241" y1="220" x2="241" y2="260" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="250" y1="225" x2="250" y2="255" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="259" y1="230" x2="259" y2="250" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="268" y1="218" x2="268" y2="262" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="277" y1="223" x2="277" y2="257" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="286" y1="228" x2="286" y2="252" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="295" y1="233" x2="295" y2="247" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="304" y1="221" x2="304" y2="259" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="313" y1="226" x2="313" y2="254" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="322" y1="231" x2="322" y2="249" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="331" y1="219" x2="331" y2="261" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="340" y1="224" x2="340" y2="256" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="349" y1="229" x2="349" y2="251" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="358" y1="234" x2="358" y2="246" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="367" y1="222" x2="367" y2="258" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="376" y1="227" x2="376" y2="253" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="385" y1="232" x2="385" y2="248" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="394" y1="220" x2="394" y2="260" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="403" y1="225" x2="403" y2="255" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="412" y1="230" x2="412" y2="250" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="421" y1="218" x2="421" y2="262" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="430" y1="223" x2="430" y2="257" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="439" y1="228" x2="439" y2="252" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="448" y1="233" x2="448" y2="247" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="457" y1="221" x2="457" y2="259" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="466" y1="226" x2="466" y2="254" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="475" y1="231" x2="475" y2="249" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="484" y1="219" x2="484" y2="261" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="493" y1="224" x2="493" y2="256" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="502" y1="229" x2="502" y2="251" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="511" y1="234" x2="511" y2="246" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="520" y1="222" x2="520" y2="258" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="529" y1="227" x2="529" y2="253" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="538" y1="232" x2="538" y2="248" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="547" y1="220" x2="547" y2="260" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="556" y1="225" x2="556" y2="255" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="565" y1="230" x2="565" y2="250" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="574" y1="218" x2="574" y2="262" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="583" y1="223" x2="583" y2="257" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="592" y1="228" x2="592" y2="252" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="601" y1="233" x2="601" y2="247" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="610" y1="221" x2="610" y2="259" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="619" y1="226" x2="619" y2="254" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="628" y1="231" x2="628" y2="249" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="637" y1="219" x2="637" y2="261" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="646" y1="224" x2="646" y2="256" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="655" y1="229" x2="655" y2="251" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="664" y1="234" x2="664" y2="246" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<line x1="673" y1="222" x2="673" y2="258" stroke="#b3291e" stroke-width="4" stroke-linecap="round"/>
+<rect x="710" y="190" width="190" height="100" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="805.0" y="226.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>MACHINE</text>
+<text x="805.0" y="248.0" font-size="13" fill="#212529" text-anchor="middle">LONGGREETING</text>
+<text x="805.0" y="269.0" font-size="13" fill="#212529" text-anchor="middle">→ AA</text>
+<text x="205" y="312" font-size="13" fill="#212529" text-anchor="middle">০</text>
+<text x="330" y="312" font-size="13" fill="#212529" text-anchor="middle">১</text>
+<text x="455" y="312" font-size="13" fill="#212529" text-anchor="middle">২</text>
+<text x="580" y="312" font-size="13" fill="#212529" text-anchor="middle">৩ সেকেন্ড</text>
+<text x="460" y="350" font-size="16" fill="#495057" text-anchor="middle">AMD কথার মানে বোঝে না, শুধু কথা আর নীরবতার দৈর্ঘ্য মাপে।</text>
+<text x="460" y="382" font-size="14" fill="#b3291e" text-anchor="middle" font-weight='700'>তাই লম্বা নাম বলা receptionist মেশিন হয়ে যান। সব সময় শুনে যাচাই করুন।</text>
+</svg>

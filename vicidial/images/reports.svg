@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="প্রশ্ন ধরে report বাছা" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>কোন প্রশ্নে কোন report</text>
+<rect x="40" y="65" width="390" height="42" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="235.0" y="93.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>এখন কে কী করছেন?</text>
+<line x1="432" y1="86" x2="498" y2="86" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="500" y="65" width="380" height="42" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="690.0" y="93.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Real-Time Main</text>
+<rect x="40" y="115" width="390" height="42" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="235.0" y="143.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>গতকাল কেমন গেল?</text>
+<line x1="432" y1="136" x2="498" y2="136" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="500" y="115" width="380" height="42" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="690.0" y="143.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Outbound Calling</text>
+<rect x="40" y="165" width="390" height="42" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="235.0" y="193.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>কতজন অপেক্ষায় কেটে দিলেন?</text>
+<line x1="432" y1="186" x2="498" y2="186" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="500" y="165" width="380" height="42" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="690.0" y="193.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Inbound Report</text>
+<rect x="40" y="215" width="390" height="42" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="235.0" y="243.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>কে কতক্ষণ বসে?</text>
+<line x1="432" y1="236" x2="498" y2="236" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="500" y="215" width="380" height="42" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="690.0" y="243.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Agent Time Detail</text>
+<rect x="40" y="265" width="390" height="42" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="235.0" y="293.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>List শেষ?</text>
+<line x1="432" y1="286" x2="498" y2="286" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="500" y="265" width="380" height="42" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="690.0" y="293.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Lists Campaign Statuses</text>
+<rect x="40" y="315" width="390" height="42" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="235.0" y="343.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Call লাগছে না?</text>
+<line x1="432" y1="336" x2="498" y2="336" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="500" y="315" width="380" height="42" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="690.0" y="343.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Carrier Log</text>
+<text x="460" y="387" font-size="15" fill="#495057" text-anchor="middle">মুখস্থ নয়, প্রশ্ন দিয়ে শুরু করুন।</text>
+</svg>

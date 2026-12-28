@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="লেভেল ১ থেকে ৯" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="388" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>User level: কে কতটা পারেন</text>
+<rect x="40" y="280" width="300" height="60" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="190.0" y="306.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Level 1: Agent</text>
+<text x="190.0" y="328.5" font-size="14" fill="#212529" text-anchor="middle">শুধু agent screen</text>
+<rect x="190" y="212" width="300" height="60" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="340.0" y="238.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>Level 7: Team lead</text>
+<text x="340.0" y="260.5" font-size="14" fill="#212529" text-anchor="middle">report, listen</text>
+<rect x="340" y="144" width="300" height="60" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="490.0" y="170.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Level 8: Manager</text>
+<text x="490.0" y="192.5" font-size="14" fill="#212529" text-anchor="middle">list, campaign, user</text>
+<rect x="490" y="76" width="300" height="60" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="640.0" y="102.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Level 9: Admin</text>
+<text x="640.0" y="124.5" font-size="14" fill="#212529" text-anchor="middle">সব, server-ও</text>
+<text x="60" y="100" font-size="15" fill="#495057" text-anchor="start" font-weight='700'>উপরে উঠলে ক্ষমতা বাড়ে,</text>
+<text x="60" y="124" font-size="15" fill="#495057" text-anchor="start" font-weight='700'>মানুষ কমে।</text>
+<text x="460" y="366" font-size="14" fill="#495057" text-anchor="middle">Level শুধু দরজা খোলে। ভেতরে কী কী পারবেন, তা User পাতার আলাদা আলাদা অনুমতি ঠিক করে।</text>
+</svg>

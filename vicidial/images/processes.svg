@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" role="img" aria-label="database মাঝখানে, চারপাশে আট process" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="458" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>VICIdial-এর আটটা কর্মী</text>
+<rect x="340" y="165" width="240" height="130" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="216.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Database</text>
+<text x="460.0" y="238.0" font-size="14" fill="#212529" text-anchor="middle">সবাই এখানেই কথা</text>
+<text x="460.0" y="259.0" font-size="14" fill="#212529" text-anchor="middle">লেখে আর পড়ে</text>
+<rect x="20" y="65" width="240" height="75" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="140.0" y="99.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>ASTVDauto</text>
+<text x="140.0" y="121.0" font-size="14" fill="#212529" text-anchor="middle">call করে</text>
+<line x1="262" y1="102" x2="338" y2="190.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="160" width="240" height="75" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="140.0" y="194.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>ASTsend</text>
+<text x="140.0" y="216.0" font-size="14" fill="#212529" text-anchor="middle">হুকুম → Asterisk</text>
+<line x1="262" y1="197" x2="338" y2="216.6" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="255" width="240" height="75" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="140.0" y="289.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>ASTlisten</text>
+<text x="140.0" y="311.0" font-size="14" fill="#212529" text-anchor="middle">Asterisk → খবর</text>
+<line x1="262" y1="292" x2="338" y2="243.2" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="350" width="240" height="75" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="140.0" y="384.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>ASTupdate</text>
+<text x="140.0" y="406.0" font-size="14" fill="#212529" text-anchor="middle">কোন channel চলছে</text>
+<line x1="262" y1="387" x2="338" y2="269.8" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="660" y="65" width="240" height="75" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="780.0" y="99.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>ASTVDadapt</text>
+<text x="780.0" y="121.0" font-size="14" fill="#212529" text-anchor="middle">predictive অংক</text>
+<line x1="658" y1="102" x2="582" y2="190.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="660" y="160" width="240" height="75" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="780.0" y="194.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>ASTfastlog</text>
+<text x="780.0" y="216.0" font-size="14" fill="#212529" text-anchor="middle">call-এর হিসাব</text>
+<line x1="658" y1="197" x2="582" y2="216.6" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="660" y="255" width="240" height="75" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="780.0" y="289.0" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>ASTVDremote</text>
+<text x="780.0" y="311.0" font-size="14" fill="#212529" text-anchor="middle">remote agent</text>
+<line x1="658" y1="292" x2="582" y2="243.2" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="660" y="350" width="240" height="75" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="780.0" y="384.0" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>ASTConfUpdater</text>
+<text x="780.0" y="406.0" font-size="14" fill="#212529" text-anchor="middle">conference গোছায়</text>
+<line x1="658" y1="387" x2="582" y2="269.8" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="340" y="350" width="240" height="75" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="384.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>keepalive (cron)</text>
+<text x="460.0" y="406.0" font-size="14" fill="#212529" text-anchor="middle">মরলে এক মিনিটে তোলে</text>
+<line x1="460" y1="348" x2="460" y2="297" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+</svg>

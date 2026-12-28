@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="dial level কম হলে অপেক্ষা, বেশি হলে drop" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="388" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Predictive: দাঁড়িপাল্লার দুই দিক</text>
+<path d="M460 300 L425 350 L495 350 Z" fill="#495057"/><line x1="150" y1="268" x2="770" y2="268" stroke="#495057" stroke-width="7"/><line x1="460" y1="268" x2="460" y2="305" stroke="#495057" stroke-width="7"/>
+<rect x="60" y="120" width="280" height="140" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="200.0" y="165.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Level কম</text>
+<text x="200.0" y="187.5" font-size="14" fill="#212529" text-anchor="middle">Agent বসে থাকেন</text>
+<text x="200.0" y="208.5" font-size="14" fill="#212529" text-anchor="middle">drop নেই</text>
+<text x="200.0" y="229.5" font-size="14" fill="#212529" text-anchor="middle">টাকা নষ্ট</text>
+<rect x="580" y="120" width="280" height="140" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="720.0" y="165.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Level বেশি</text>
+<text x="720.0" y="187.5" font-size="14" fill="#212529" text-anchor="middle">Agent সব সময় ব্যস্ত</text>
+<text x="720.0" y="208.5" font-size="14" fill="#212529" text-anchor="middle">গ্রাহক নীরবতা শোনেন</text>
+<text x="720.0" y="229.5" font-size="14" fill="#212529" text-anchor="middle">আইনের ঝুঁকি</text>
+<rect x="370" y="75" width="180" height="95" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="460.0" y="108.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>ADAPT</text>
+<text x="460.0" y="130.5" font-size="14" fill="#212529" text-anchor="middle">নিজে মাঝখানে</text>
+<text x="460.0" y="151.5" font-size="14" fill="#212529" text-anchor="middle">রাখে</text>
+<text x="460" y="205" font-size="15" fill="#1e7d3c" text-anchor="middle" font-weight='700'>লক্ষ্য: drop ৩%-এর নিচে</text>
+<text x="460" y="230" font-size="14" fill="#212529" text-anchor="middle">অপেক্ষা ১০ থেকে ২০ সেকেন্ড</text>
+<text x="460" y="376" font-size="15" fill="#495057" text-anchor="middle">Agent যত বেশি, আন্দাজ তত ঠিক। ৫ জনের দলে predictive প্রায় কাজ করে না।</text>
+</svg>

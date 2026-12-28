@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="monitor, barge ও whisper কে কী শোনে" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="348" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Real-time-এ তিনভাবে ঘরে ঢোকা</text>
+<rect x="30" y="65" width="860" height="48" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="96.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Conference room: Agent + গ্রাহক + Supervisor</text>
+<rect x="30.0" y="130" width="276.0" height="110" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="168.0" y="171.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>MONITOR</text>
+<text x="168.0" y="193.0" font-size="14" fill="#212529" text-anchor="middle">Supervisor শোনেন</text>
+<text x="168.0" y="214.0" font-size="14" fill="#212529" text-anchor="middle">কেউ তাঁকে শোনে না</text>
+<rect x="322.0" y="130" width="276.0" height="110" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460.0" y="171.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>WHISPER</text>
+<text x="460.0" y="193.0" font-size="14" fill="#212529" text-anchor="middle">শুধু agent শোনেন</text>
+<text x="460.0" y="214.0" font-size="14" fill="#212529" text-anchor="middle">গ্রাহক টের পান না</text>
+<rect x="614.0" y="130" width="276.0" height="110" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="752.0" y="171.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>BARGE</text>
+<text x="752.0" y="193.0" font-size="14" fill="#212529" text-anchor="middle">দুজনই শোনেন</text>
+<text x="752.0" y="214.0" font-size="14" fill="#212529" text-anchor="middle">তিনজনের কথা</text>
+<text x="460" y="280" font-size="16" fill="#495057" text-anchor="middle">শেখানোয়: আগে MONITOR, দরকারে WHISPER, শেষ উপায় BARGE।</text>
+<text x="460" y="315" font-size="14" fill="#b3291e" text-anchor="middle" font-weight='700'>Agent-দের আগে থেকে জানান যে call শোনা হয়। অনেক দেশে এটা আইন।</text>
+</svg>

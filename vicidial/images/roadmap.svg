@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="দশ সপ্তাহের পাঁচ ধাপ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>VICIdial expert-এর সিঁড়ি</text>
+<rect x="30" y="325" width="262" height="60" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="161.0" y="351.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>সপ্তাহ ১ থেকে ২</text>
+<text x="161.0" y="373.5" font-size="14" fill="#212529" text-anchor="middle">Lab, server, user</text>
+<rect x="180" y="261" width="262" height="60" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="311.0" y="287.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>সপ্তাহ ৩ থেকে ৪</text>
+<text x="311.0" y="309.5" font-size="14" fill="#212529" text-anchor="middle">Outbound, predictive</text>
+<rect x="330" y="197" width="262" height="60" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="461.0" y="223.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>সপ্তাহ ৫ থেকে ৬</text>
+<text x="461.0" y="245.5" font-size="14" fill="#212529" text-anchor="middle">Inbound, report, আইন</text>
+<rect x="480" y="133" width="262" height="60" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="611.0" y="159.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>সপ্তাহ ৭ থেকে ৮</text>
+<text x="611.0" y="181.5" font-size="14" fill="#212529" text-anchor="middle">ভেতর, SQL, API</text>
+<rect x="630" y="69" width="262" height="60" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="761.0" y="95.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>সপ্তাহ ৯ থেকে ১০</text>
+<text x="761.0" y="117.5" font-size="14" fill="#212529" text-anchor="middle">Cluster, AI, capstone</text>
+<text x="50" y="100" font-size="15" fill="#495057" text-anchor="start" font-weight='700'>প্রতি ধাপের শেষে</text>
+<text x="50" y="124" font-size="15" fill="#495057" text-anchor="start" font-weight='700'>lab-এ কিছু একটা চালু।</text>
+<text x="460" y="408" font-size="14" fill="#495057" text-anchor="middle">শেষ পরীক্ষা: Module 34-এর ছয়টা ভাঙা নিজে সারানো।</text>
+</svg>

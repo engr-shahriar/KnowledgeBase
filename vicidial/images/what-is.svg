@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" role="img" aria-label="গ্রাহক, provider, VICIdial, agent ও CRM-এর সম্পর্ক" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Call center-এ VICIdial-এর জায়গা</text>
+<rect x="20" y="90" width="150" height="110" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="95.0" y="131.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>গ্রাহক</text>
+<text x="95.0" y="153.0" font-size="14" fill="#212529" text-anchor="middle">হাজারো</text>
+<text x="95.0" y="174.0" font-size="14" fill="#212529" text-anchor="middle">মোবাইল</text>
+<rect x="210" y="90" width="150" height="110" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="285.0" y="141.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Provider</text>
+<text x="285.0" y="163.5" font-size="14" fill="#212529" text-anchor="middle">SIP trunk</text>
+<rect x="410" y="70" width="220" height="150" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="520.0" y="120.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>VICIdial</text>
+<text x="520.0" y="142.5" font-size="14" fill="#212529" text-anchor="middle">নিজে dial করে</text>
+<text x="520.0" y="163.5" font-size="14" fill="#212529" text-anchor="middle">ধরলে তবেই দেয়</text>
+<text x="520.0" y="184.5" font-size="14" fill="#212529" text-anchor="middle">রেকর্ড আর হিসাব</text>
+<rect x="700" y="60" width="200" height="75" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="800.0" y="94.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Agent ১</text>
+<text x="800.0" y="116.0" font-size="14" fill="#212529" text-anchor="middle">headset + browser</text>
+<rect x="700" y="155" width="200" height="75" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="800.0" y="189.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Agent ২</text>
+<text x="800.0" y="211.0" font-size="14" fill="#212529" text-anchor="middle">headset + browser</text>
+<line x1="208" y1="130" x2="172" y2="130" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="172" y1="165" x2="208" y2="165" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="408" y1="130" x2="362" y2="130" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="362" y1="165" x2="408" y2="165" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="632" y1="120" x2="698" y2="100" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="632" y1="170" x2="698" y2="190" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="410" y="270" width="220" height="70" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="520.0" y="301.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Manager</text>
+<text x="520.0" y="323.5" font-size="14" fill="#212529" text-anchor="middle">report, listen</text>
+<line x1="520" y1="268" x2="520" y2="222" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="120" y="270" width="220" height="70" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="230.0" y="301.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>CRM</text>
+<text x="230.0" y="323.5" font-size="14" fill="#212529" text-anchor="middle">lead, ফলাফল</text>
+<path d="M342 300 L408 215" fill="none" stroke="#495057" stroke-width="2"  marker-end="url(#a)"/>
+<text x="460" y="366" font-size="15" fill="#495057" text-anchor="middle">যারা ধরেনি, ব্যস্ত, বা বন্ধ: তারা agent পর্যন্ত আসেই না।</text>
+</svg>

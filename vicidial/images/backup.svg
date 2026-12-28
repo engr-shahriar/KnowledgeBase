@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="database, web, dialer backup ও restore মহড়া" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="388" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Backup-এর তিন ভাগ আর পরীক্ষার চক্র</text>
+<rect x="20" y="65" width="230" height="64" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="135.0" y="93.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Database</text>
+<text x="135.0" y="115.5" font-size="14" fill="#212529" text-anchor="middle">lead, setting</text>
+<line x1="252" y1="97" x2="338" y2="160" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="141" width="230" height="64" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="135.0" y="169.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Web ও config</text>
+<text x="135.0" y="191.5" font-size="14" fill="#212529" text-anchor="middle">/etc, /srv/www</text>
+<line x1="252" y1="173" x2="338" y2="160" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="217" width="230" height="64" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="135.0" y="245.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Dialer</text>
+<text x="135.0" y="267.5" font-size="14" fill="#212529" text-anchor="middle">voicemail, sounds</text>
+<line x1="252" y1="249" x2="338" y2="160" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="340" y="120" width="220" height="84" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="450.0" y="158.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>এনক্রিপ্ট</text>
+<text x="450.0" y="180.5" font-size="14" fill="#212529" text-anchor="middle">রাত ৩টা, cron</text>
+<line x1="562" y1="162" x2="648" y2="162" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="605.0" y="154.0" font-size="13" fill="#495057" text-anchor="middle">SFTP</text>
+<rect x="650" y="120" width="250" height="84" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="775.0" y="169.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>অন্য জায়গার server</text>
+<rect x="650" y="250" width="250" height="62" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="775.0" y="277.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>মাসে একবার restore</text>
+<text x="775.0" y="299.5" font-size="14" fill="#212529" text-anchor="middle">resttest-এ</text>
+<line x1="775" y1="206" x2="775" y2="248" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="340" y="250" width="220" height="62" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="450.0" y="277.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>গুনে মেলানো</text>
+<text x="450.0" y="299.5" font-size="14" fill="#212529" text-anchor="middle">৩৪৬ = ৩৪৬</text>
+<line x1="648" y1="281" x2="562" y2="281" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="20" y="300" width="230" height="56" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="135.0" y="324.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Recording: আলাদা!</text>
+<text x="135.0" y="346.5" font-size="13" fill="#212529" text-anchor="middle">এর কোনোটায় নেই</text>
+<text x="600" y="350" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>ফেরত আনা না গেলে সেটা backup নয়, আশা।</text>
+</svg>

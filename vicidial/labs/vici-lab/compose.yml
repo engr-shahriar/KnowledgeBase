@@ -1,0 +1,24 @@
+# VICIdial lab: vici = পুরো VICIdial, pstn = নকল provider + গ্রাহক, phones = দুজন agent-এর ফোন
+services:
+  vici:
+    build: .
+    image: vici-lab
+    hostname: dial1
+    ports: ["127.0.0.1:8080:80"]        # শুধু নিজের PC থেকে
+    volumes: ["db:/var/lib/mysql", "rec:/var/spool/asterisk"]
+    networks: { lab: { ipv4_address: 172.30.7.10 } }
+  pstn:
+    image: vici-lab
+    hostname: pstn
+    command: ["/etc/lab/start-pstn.sh"]
+    depends_on: [vici]
+    networks: { lab: { ipv4_address: 172.30.7.20 } }
+  phones:                               # আলাদা IP চাই: provider-এর IP থেকে এলে VICIdial ওটাকে trunk ভাবে
+    image: vici-lab
+    hostname: phones
+    command: ["/etc/lab/start-pstn.sh", "phones"]
+    depends_on: [vici]
+    networks: { lab: { ipv4_address: 172.30.7.30 } }
+networks:
+  lab: { ipam: { config: [ { subnet: 172.30.7.0/24 } ] } }
+volumes: { db: {}, rec: {} }

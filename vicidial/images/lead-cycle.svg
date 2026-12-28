@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" role="img" aria-label="dial, recycle, reset ও শেষ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>একটা lead-এর চক্র</text>
+<rect x="20.0" y="85" width="144.0" height="90" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="92.0" y="126.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>NEW</text>
+<text x="92.0" y="148.5" font-size="14" fill="#212529" text-anchor="middle">প্রথমবার</text>
+<line x1="165.0" y1="130.0" x2="203.0" y2="130.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="204.0" y="85" width="144.0" height="90" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="276.0" y="126.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Dial</text>
+<text x="276.0" y="148.5" font-size="14" fill="#212529" text-anchor="middle">called = Y</text>
+<line x1="349.0" y1="130.0" x2="387.0" y2="130.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="388.0" y="85" width="144.0" height="90" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="126.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>NA / AB</text>
+<text x="460.0" y="148.5" font-size="14" fill="#212529" text-anchor="middle">ধরেনি</text>
+<line x1="533.0" y1="130.0" x2="571.0" y2="130.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="572.0" y="85" width="144.0" height="90" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="644.0" y="116.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Recycle</text>
+<text x="644.0" y="138.0" font-size="14" fill="#212529" text-anchor="middle">২ ঘণ্টা পর</text>
+<text x="644.0" y="159.0" font-size="14" fill="#212529" text-anchor="middle">সর্বোচ্চ ৩ বার</text>
+<line x1="717.0" y1="130.0" x2="755.0" y2="130.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="756.0" y="85" width="144.0" height="90" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="828.0" y="116.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Reset</text>
+<text x="828.0" y="138.0" font-size="14" fill="#212529" text-anchor="middle">কাল আবার</text>
+<text x="828.0" y="159.0" font-size="14" fill="#212529" text-anchor="middle">called = N</text>
+<path d="M620 178 C620 235 300 235 300 180" fill="none" stroke="#a06a00" stroke-width="2" stroke-dasharray='6 5' marker-end="url(#a)"/>
+<path d="M820 178 C820 275 280 275 280 180" fill="none" stroke="#6236a8" stroke-width="2" stroke-dasharray='6 5' marker-end="url(#a)"/>
+<text x="460" y="212" font-size="13" fill="#a06a00" text-anchor="middle">একই দিনে</text>
+<text x="600" y="280" font-size="13" fill="#6236a8" text-anchor="middle">পরের দিনে</text>
+<rect x="150" y="300" width="620" height="56" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="335.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>শেষ: SALE, DNC, ADC, বা চেষ্টার সীমা পূর্ণ</text>
+</svg>

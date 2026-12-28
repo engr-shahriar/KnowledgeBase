@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="অনুমতি থেকে drop পর্যন্ত" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Call করার আগে পাঁচটা দরজা</text>
+<rect x="20.0" y="85" width="125.6" height="90" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="82.8" y="126.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>১. অনুমতি</text>
+<text x="82.8" y="148.5" font-size="14" fill="#212529" text-anchor="middle">প্রমাণসহ</text>
+<line x1="146.6" y1="130.0" x2="172.6" y2="130.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="173.6" y="85" width="125.6" height="90" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="236.39999999999998" y="126.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>২. DNC</text>
+<text x="236.39999999999998" y="148.5" font-size="14" fill="#212529" text-anchor="middle">সরকারি + নিজের</text>
+<line x1="300.2" y1="130.0" x2="326.2" y2="130.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="327.2" y="85" width="125.6" height="90" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="390.0" y="126.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৩. সময়</text>
+<text x="390.0" y="148.5" font-size="14" fill="#212529" text-anchor="middle">ওখানকার ঘড়ি</text>
+<line x1="453.79999999999995" y1="130.0" x2="479.79999999999995" y2="130.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="480.79999999999995" y="85" width="125.6" height="90" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="543.5999999999999" y="126.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>৪. কতবার</text>
+<text x="543.5999999999999" y="148.5" font-size="14" fill="#212529" text-anchor="middle">সীমার ভেতরে</text>
+<line x1="607.4" y1="130.0" x2="633.4" y2="130.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="634.4" y="85" width="125.6" height="90" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="697.1999999999999" y="126.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>৫. Agent আছে</text>
+<text x="697.1999999999999" y="148.5" font-size="14" fill="#212529" text-anchor="middle">drop ৩% নিচে</text>
+<rect x="790" y="85" width="110" height="90" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="845.0" y="137.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Call</text>
+<line x1="762" y1="130" x2="788" y2="130" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="225" font-size="17" fill="#b3291e" text-anchor="middle" font-weight='700'>যেকোনো একটা দরজা বন্ধ হলে call নয়।</text>
+<text x="460" y="260" font-size="15" fill="#495057" text-anchor="middle">VICIdial ২ থেকে ৫ নিজে দেখতে পারে, যদি আপনি চালু করেন।</text>
+<text x="460" y="288" font-size="15" fill="#495057" text-anchor="middle">১ নম্বর দরজা শুধু আপনার হাতে।</text>
+</svg>

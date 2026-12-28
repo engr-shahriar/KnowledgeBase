@@ -243,6 +243,51 @@ Asterisk PBX-এর সবকিছু সহজ ভাষায়, প্র�
 | Expert | 39 | [Expert হওয়ার পথ: Capstone, Interview, Roadmap](asterisk/39-expert-path.md) |
 | Expert | 40 | [Project: Asterisk + ARI + AI Agent, ধাপে ধাপে](asterisk/40-ari-ai-agent-step-by-step.md) |
 
+### VICIdial: শূন্য থেকে Expert
+
+Folder: [`vicidial/`](vicidial/README.md) · ৩৬টি module + চলা VICIdial lab (Docker) · Beginner → Expert
+
+Open source call center software: outbound, predictive, inbound, IVR, recording, report, API, CRM, cluster, নিরাপত্তা, AI। নিজের PC-তেই নকল provider আর নকল গ্রাহক দিয়ে পুরো call center চালিয়ে শেখা।
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 01 | [VICIdial কী, আর call center কীভাবে চলে](vicidial/01-what-is-vicidial.md) |
+| Beginner | 02 | [ভেতরের ছবি: একটা call-এর জীবন](vicidial/02-life-of-a-call.md) |
+| Beginner | 03 | [নিজের PC-তে practice VICIdial (Docker)](vicidial/03-practice-lab.md) |
+| Beginner | 04 | [ViciBox 13 দিয়ে আসল server বসানো](vicidial/04-install-vicibox.md) |
+| Beginner | 05 | [Admin panel চেনা ও প্রথম setup](vicidial/05-admin-panel.md) |
+| Beginner | 06 | [User, User Group ও অনুমতি](vicidial/06-users-and-groups.md) |
+| Beginner | 07 | [ফোন: softphone, PJSIP ও webphone](vicidial/07-phones.md) |
+| Beginner | 08 | [Carrier ও dialplan: বাইরের দুনিয়ার দরজা](vicidial/08-carrier-and-dialplan.md) |
+| Beginner | 09 | [List, lead load ও hopper](vicidial/09-lists-leads-hopper.md) |
+| Beginner | 10 | [প্রথম outbound campaign](vicidial/10-first-campaign.md) |
+| Beginner | 11 | [Agent screen: agent-এর পুরো একটা দিন](vicidial/11-agent-screen.md) |
+| Intermediate | 12 | [Status, pause code, hotkey ও callback](vicidial/12-statuses-and-callbacks.md) |
+| Intermediate | 13 | [Dial method ও predictive-এর অংক](vicidial/13-dial-methods-predictive.md) |
+| Intermediate | 14 | [List-এর কৌশল: recycle, filter, mix, reset](vicidial/14-list-strategy.md) |
+| Intermediate | 15 | [Inbound: DID, in-group ও blended](vicidial/15-inbound.md) |
+| Intermediate | 16 | [Call Menu (IVR), আওয়াজ ও after hours](vicidial/16-call-menu-ivr.md) |
+| Intermediate | 17 | [Transfer, 3-way ও park](vicidial/17-transfer-3way-park.md) |
+| Intermediate | 18 | [Script, web form ও custom field](vicidial/18-scripts-forms-fields.md) |
+| Intermediate | 19 | [Recording: তোলা, বদলানো, রাখা](vicidial/19-recording.md) |
+| Intermediate | 20 | [Real-time, listen, barge ও whisper](vicidial/20-realtime-and-monitoring.md) |
+| Intermediate | 21 | [Report: সংখ্যা দিয়ে দল চালানো](vicidial/21-reports.md) |
+| Intermediate | 22 | [DNC, আইন, আর drop rate](vicidial/22-dnc-law-drop-rate.md) |
+| Advanced | 23 | [AMD, voicemail বার্তা, survey ও remote agent](vicidial/23-amd-survey-remote-agents.md) |
+| Advanced | 24 | [ভেতরের যন্ত্রপাতি: screen, cron, log](vicidial/24-processes-cron-logs.md) |
+| Advanced | 25 | [Database ও দরকারি SQL](vicidial/25-database-and-sql.md) |
+| Advanced | 26 | [Non-Agent API: বাইরে থেকে VICIdial চালানো](vicidial/26-non-agent-api.md) |
+| Expert | 27 | [Agent API, Dispo Call URL ও CRM জোড়া](vicidial/27-agent-api-and-crm.md) |
+| Expert | 28 | [নিরাপত্তা: toll fraud থেকে পুরনো ছিদ্র](vicidial/28-security.md) |
+| Advanced | 29 | [Backup, restore ও update](vicidial/29-backup-and-update.md) |
+| Expert | 30 | [Cluster: ২০ থেকে ৫০০ agent](vicidial/30-cluster.md) |
+| Expert | 31 | [Performance: "সব ধীর" থেকে মসৃণ](vicidial/31-performance.md) |
+| Expert | 32 | [SSL আর ViciPhone: browser-ই ফোন](vicidial/32-ssl-and-webphone.md) |
+| Expert | 33 | [VICIdial-এর সাথে AI](vicidial/33-ai-with-vicidial.md) |
+| Expert | 34 | [সমস্যা সারানো: লক্ষণ ধরে গাছ](vicidial/34-troubleshooting.md) |
+| Expert | 35 | [Scratch install: ভেতরের প্রতিটা ধাপ](vicidial/35-scratch-install.md) |
+| Expert | 36 | [শেষ project, interview ও পথচলা](vicidial/36-capstone-and-roadmap.md) |
+
 ### Asterisk ও Voice Freelance Jobs: ১০০টা আসল কাজ, হাতে-কলমে সমাধান
 
 Folder: [`asterisk-jobs/`](asterisk-jobs/README.md) · ১৮টি module + পরীক্ষা করা labs · Beginner → Expert

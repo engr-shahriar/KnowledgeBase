@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="HTTPS, WSS ও SRTP তিনটা সংযোগ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="348" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>ViciPhone-এর পথ</text>
+<rect x="20" y="75" width="230" height="210" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="135.0" y="155.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Agent-এর browser</text>
+<text x="135.0" y="177.5" font-size="14" fill="#212529" text-anchor="middle">ViciPhone</text>
+<text x="135.0" y="198.5" font-size="14" fill="#212529" text-anchor="middle">headset</text>
+<text x="135.0" y="219.5" font-size="14" fill="#212529" text-anchor="middle">microphone: Allow</text>
+<rect x="620" y="65" width="280" height="65" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="760.0" y="94.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Apache :443</text>
+<text x="760.0" y="116.0" font-size="14" fill="#212529" text-anchor="middle">VICIdial-এর পাতা</text>
+<rect x="620" y="145" width="280" height="65" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="760.0" y="174.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Asterisk :8089</text>
+<text x="760.0" y="196.0" font-size="14" fill="#212529" text-anchor="middle">register, call-এর কথা</text>
+<rect x="620" y="225" width="280" height="65" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="760.0" y="254.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Asterisk UDP 10000-20000</text>
+<text x="760.0" y="276.0" font-size="14" fill="#212529" text-anchor="middle">কণ্ঠ</text>
+<line x1="252" y1="97" x2="618" y2="97" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="435.0" y="89.0" font-size="13" fill="#495057" text-anchor="middle">HTTPS</text>
+<line x1="252" y1="177" x2="618" y2="177" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="435.0" y="169.0" font-size="13" fill="#495057" text-anchor="middle">WSS</text>
+<line x1="252" y1="257" x2="618" y2="257" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="435.0" y="249.0" font-size="13" fill="#495057" text-anchor="middle">SRTP</text>
+<text x="460" y="325" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>443 আর 8089, দুটোতেই একই আসল certificate। একটা পুরনো হলেই ফোন মরে।</text>
+</svg>

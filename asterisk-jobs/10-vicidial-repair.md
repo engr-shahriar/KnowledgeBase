@@ -8,6 +8,8 @@
 
 ![VICIdial: call না এলে কোথায় দেখবেন](images/vicidial-fix.svg)
 
+⭐ গোড়া থেকে শিখতে: [VICIdial course](../vicidial/README.md), এই বিষয়ে [VICIdial Module 34](../vicidial/34-troubleshooting.md)।
+
 ## 10.0 প্রথম ৬টা command, সব job-এ ⭐
 
 ```bash

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" role="img" aria-label="READY কিন্তু call নেই এর ধাপ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>রোগ ধরার গাছ</text>
+<rect x="330" y="60" width="260" height="52" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="93.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>READY, কিন্তু call নেই</text>
+<rect x="290" y="130" width="340" height="44" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="159.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Campaign চালু, level &gt; ০?</text>
+<line x1="460" y1="113" x2="460" y2="129" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="632" y1="152" x2="698" y2="152" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="665.0" y="144.0" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<rect x="700" y="130" width="205" height="44" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="802.5" y="159.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Campaign পাতা</text>
+<rect x="290" y="186" width="340" height="44" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="215.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Hopper-এ lead আছে?</text>
+<line x1="460" y1="172" x2="460" y2="185" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="632" y1="208" x2="698" y2="208" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="665.0" y="200.0" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<rect x="700" y="186" width="205" height="44" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="802.5" y="215.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Status, সময়, filter, DNC</text>
+<rect x="290" y="242" width="340" height="44" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="271.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>ASTVDauto চলছে?</text>
+<line x1="460" y1="228" x2="460" y2="241" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="632" y1="264" x2="698" y2="264" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="665.0" y="256.0" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<rect x="700" y="242" width="205" height="44" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="802.5" y="271.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>screen, keepalive</text>
+<rect x="290" y="298" width="340" height="44" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="327.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Carrier log-এ ANSWER আছে?</text>
+<line x1="460" y1="284" x2="460" y2="297" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="632" y1="320" x2="698" y2="320" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="665.0" y="312.0" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<rect x="700" y="298" width="205" height="44" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="802.5" y="327.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>403, 404, 503: sngrep</text>
+<rect x="290" y="354" width="340" height="44" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="383.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>BLENDED-এ টিক ছিল?</text>
+<line x1="460" y1="340" x2="460" y2="353" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="632" y1="376" x2="698" y2="376" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="665.0" y="368.0" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<rect x="700" y="354" width="205" height="44" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="802.5" y="383.0" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>আবার login</text>
+<rect x="20" y="130" width="215" height="268" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="127.5" y="218.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>আগে, সব রোগে</text>
+<text x="127.5" y="240.5" font-size="14" fill="#212529" text-anchor="middle">disk ভরা?</text>
+<text x="127.5" y="261.5" font-size="14" fill="#212529" text-anchor="middle">load, RAM</text>
+<text x="127.5" y="282.5" font-size="14" fill="#212529" text-anchor="middle">৮টা screen?</text>
+<text x="127.5" y="303.5" font-size="14" fill="#212529" text-anchor="middle">registration</text>
+<text x="127.5" y="324.5" font-size="14" fill="#212529" text-anchor="middle">সময় এক?</text>
+<text x="460" y="426" font-size="15" fill="#495057" text-anchor="middle" font-weight='700'>প্রথম &quot;না&quot;-তেই থামুন, সেটাই কারণ।</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340" role="img" aria-label="lead-এর নম্বর থেকে provider পর্যন্ত নম্বরের রূপ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="338" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>নম্বরটা পথে কীভাবে বদলায়</text>
+<rect x="20.0" y="90" width="153.6" height="90" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="96.8" y="131.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Lead</text>
+<text x="96.8" y="153.5" font-size="14" fill="#212529" text-anchor="middle">2025550110</text>
+<line x1="174.6" y1="135.0" x2="200.6" y2="135.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="201.6" y="90" width="153.6" height="90" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="278.4" y="131.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>+ code</text>
+<text x="278.4" y="153.5" font-size="14" fill="#212529" text-anchor="middle">1 2025550110</text>
+<line x1="356.2" y1="135.0" x2="382.2" y2="135.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="383.2" y="90" width="153.6" height="90" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460.0" y="131.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>+ prefix</text>
+<text x="460.0" y="153.5" font-size="14" fill="#212529" text-anchor="middle">9 1 2025550110</text>
+<line x1="537.8" y1="135.0" x2="563.8" y2="135.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="564.8" y="90" width="153.6" height="90" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="641.5999999999999" y="121.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Dialplan</text>
+<text x="641.5999999999999" y="143.0" font-size="14" fill="#212529" text-anchor="middle">_91NXXNXXXXXX</text>
+<text x="641.5999999999999" y="164.0" font-size="14" fill="#212529" text-anchor="middle">${EXTEN:1}</text>
+<line x1="719.4" y1="135.0" x2="745.4" y2="135.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="746.4" y="90" width="153.6" height="90" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="823.1999999999999" y="131.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Provider</text>
+<text x="823.1999999999999" y="153.5" font-size="14" fill="#212529" text-anchor="middle">12025550110</text>
+<text x="460" y="225" font-size="16" fill="#495057" text-anchor="middle">9 দেখে dialplan কোন provider বাছে, তারপর ${EXTEN:1} দিয়ে 9 ফেলে দেয়।</text>
+<text x="460" y="255" font-size="15" fill="#495057" text-anchor="middle">দুই provider? 9 আর 8, দুটো pattern, দুটো campaign prefix।</text>
+<text x="460" y="300" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>ভুল pattern মানে call বেরোয়ই না। খোলা pattern (_X.) মানে চোরের জন্য দরজা।</text>
+</svg>
