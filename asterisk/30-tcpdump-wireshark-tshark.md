@@ -202,6 +202,8 @@ ethtool -S eth0 | grep -iE 'drop|err' | grep -v ': 0'
 
 ⚠️ mtr-এ মাঝের hop-এ loss কিন্তু **শেষ hop-এ ০%** হলে সমস্যা নেই; ওই router শুধু ICMP-কে কম গুরুত্ব দেয়।
 
+> 📘 traceroute, mtr, UDP port পরীক্ষা, আর one-way audio, loss, DTMF, QoS, fragmentation-এর case নিজে ভেঙে শেখার lab: [Linux Module 27](../linux/27-network-tools-practical.md)।
+
 ---
 
 ## 30.8 Troubleshooting

@@ -76,6 +76,7 @@
 | 24 | [Bash Scripting for Admins](24-bash-scripting-for-admins.md) | Safe script, test, loop, function, trap, বাস্তব admin script |
 | 25 | [Modern Admin Toolbox](25-modern-admin-toolbox.md) | tmux, htop/btop, ncdu, rg/fd/bat/fzf, jq, Cockpit, Ansible, Podman, etckeeper |
 | 26 | [Expert Path ও Master Cheat Sheet](26-expert-path-and-cheatsheet.md) | sysctl/tuned, RHEL বনাম Debian cheat sheet, RHCSA, roadmap, capstone, interview |
+| 27 | [Network Tool হাতে-কলমে](27-network-tools-practical.md) | traceroute, mtr, tcpdump, Wireshark, tshark, nmap, iperf3; UDP/SIP/RTP-র ১২টা বাস্তব case, lab সহ |
 
 ---
 
@@ -87,6 +88,7 @@
 | SSH key, `.pem`, অনেক server-এ login | [20](20-ssh-keys-pem-certificates.md) |
 | netplan / nmcli / ifcfg / interfaces | [16](16-network-configuration.md) |
 | iptables / nftables / firewalld / ufw | [17](17-iptables-in-depth.md), [18](18-nftables-firewalld-ufw.md) |
+| traceroute, tcpdump, Wireshark (UDP, SIP, RTP) | [27](27-network-tools-practical.md) |
 | Storage, LVM, RAID | [13](13-storage-basics.md), [14](14-lvm-raid-network-storage.md) |
 | grep, sed, awk, vim, nano | [04](04-text-viewing-pipes-nano.md)–[07](07-sed-awk-text-processing.md) |
 | Troubleshooting | [23](23-troubleshooting-playbook.md) (+ প্রতিটি module-এর শেষাংশ) |

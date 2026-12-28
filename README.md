@@ -106,7 +106,7 @@ Linux, Bash, networking, Python, Nginx, Docker, GitHub Actions, Jenkins, GitLab 
 
 ### Linux Administrator: শূন্য থেকে Expert
 
-Folder: [`linux/`](linux/README.md) · ২৬টি module · Beginner → Expert
+Folder: [`linux/`](linux/README.md) · ২৭টি module · Beginner → Expert
 
 Linux administration-এর সবকিছু, প্রতিটি command-এর অংশ ও option উদাহরণসহ, Red Hat ও Debian/Ubuntu পরিবারের পার্থক্য পাশাপাশি: vim, grep, sed, awk, storage ও LVM, network config (netplan, NetworkManager, sysconfig), iptables ও আধুনিক firewall, SELinux, troubleshooting আর আধুনিক tool।
 
@@ -138,6 +138,7 @@ Linux administration-এর সবকিছু, প্রতিটি command-�
 | Expert | 24 | [Bash Scripting for Admins](linux/24-bash-scripting-for-admins.md) |
 | Expert | 25 | [Modern Admin Toolbox](linux/25-modern-admin-toolbox.md) |
 | Expert | 26 | [Expert Path ও RHEL বনাম Debian Master Cheat Sheet](linux/26-expert-path-and-cheatsheet.md) |
+| Expert | 27 | [Network Tool হাতে-কলমে: traceroute, tcpdump, Wireshark (UDP, SIP, RTP)](linux/27-network-tools-practical.md) |
 
 ### Asterisk Administrator: শূন্য থেকে Expert
 

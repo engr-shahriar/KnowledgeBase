@@ -1,6 +1,6 @@
 # Module 26: Expert Path — Tuning, RHEL vs Debian Master Cheat Sheet, Certification ও Roadmap
 
-[⬅ পূর্ববর্তী: Modern Admin Toolbox](25-modern-admin-toolbox.md) | [Course home](README.md)
+[⬅ পূর্ববর্তী: Modern Admin Toolbox](25-modern-admin-toolbox.md) | [Course home](README.md) | [পরবর্তী: Network Tool হাতে-কলমে ➡](27-network-tools-practical.md)
 
 **Level:** Expert · **সময়:** চলমান · **Hands-on:** হ্যাঁ (Capstone project)
 
@@ -233,4 +233,4 @@ sudo tuned-adm profile throughput-performance
 
 ---
 
-[⬅ পূর্ববর্তী: Modern Admin Toolbox](25-modern-admin-toolbox.md) | [Course home](README.md)
+[⬅ পূর্ববর্তী: Modern Admin Toolbox](25-modern-admin-toolbox.md) | [Course home](README.md) | [পরবর্তী: Network Tool হাতে-কলমে ➡](27-network-tools-practical.md)

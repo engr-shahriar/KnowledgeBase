@@ -269,6 +269,8 @@ sudo tcpdump -i ens33 -nn udp port 53              # DNS query
 
 অন্যান্য: `nmap` (port scan, শুধু নিজের/অনুমোদিত network-এ!), `iftop`/`nload` (bandwidth), `ethtool ens33` (link speed, duplex), `iperf3` (throughput test)।
 
+> 📘 traceroute, mtr, tcpdump, Wireshark, tshark বিস্তারিত, আর UDP/SIP/RTP-র ১২টা বাস্তব case (lab সহ): [Module 27](27-network-tools-practical.md)।
+
 ---
 
 ## 15.8 Troubleshooting পদ্ধতি: নিচ থেকে উপরে
