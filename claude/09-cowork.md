@@ -99,13 +99,15 @@ Cowork-কে বলুন কাজটা কত ঘনঘন চলবে ("�
 
 💡 Scheduled কাজ এমনভাবে লিখুন যাতে স্বয়ংসম্পূর্ণ হয়: হুবহু input, output আর নিয়ম বলে দিন, কারণ চলার সময় আগের chat মনে থাকবে না।
 
+**কোথায় চলে:** connector আর Claude account-এ রাখা file নিয়ে কাজ হলে task cloud-এ চলে, কম্পিউটার বন্ধ থাকলেও। কম্পিউটারের কোনো folder বাছলে (**Require this computer**) কম্পিউটার জাগ্রত আর Claude Desktop খোলা থাকতে হবে। একাধিক AI কর্মী সময় ধরে চালাতে [Module 23](23-ai-office-team.md)।
+
 ## ৭. Plugins
 
 একটা **plugin** একটা ভূমিকার জন্য skill, connector, slash command আর sub-agent একসাথে বান্ডিল করে। Cowork-এর plugin directory থেকে install করুন (যেমন sales, finance, legal, marketing, product management, customer support), তারপর এর command ব্যবহার করুন। নিজেও বানাতে পারেন (plugin-এর গঠন Claude Code-এর সাথে একই, Module 11-এ আছে)।
 
 ## ৮. ফোন থেকে Cowork ব্যবহার
 
-আপনার setup অনুযায়ী, Claude mobile app থেকে Cowork কাজ শুরু করতে বা খোঁজ নিতে পারেন, আর কাজটা হয় আপনার কম্পিউটারের desktop app-এ। কম্পিউটার চালু, জাগ্রত আর Claude app চালু থাকতে হবে।
+আপনার setup অনুযায়ী, Claude mobile app থেকে Cowork কাজ শুরু করতে বা খোঁজ নিতে পারেন, আর কাজটা cloud-এ চলতে পারে। কাজে আপনার কম্পিউটারের folder বা app লাগলে কম্পিউটার চালু, জাগ্রত আর Claude app খোলা থাকতে হবে।
 
 ## ৯. Usage আর খরচ
 

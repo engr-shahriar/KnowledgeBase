@@ -75,6 +75,8 @@
 | 17 | [Claude-কে দৈনন্দিন কাজের assistant বানানো](17-daily-work-assistant.md) | Profile, connector, project, skill আর Cowork মিলিয়ে নিজের work assistant; প্রতিদিনের রুটিন, তৈরি আর analysis |
 | 18 | [YouTube ও social media-র জন্য content তৈরি](18-content-creation-youtube.md) | আইডিয়া, research, script, title/thumbnail, SEO, Shorts/Reels-এ রূপান্তর, calendar, AI disclosure আর copyright |
 | 19 | [AI দিয়ে video: animated storyline, explainer, technical tutorial](19-ai-video-animation.md) | Character Bible, shot list, Veo/Kling/Runway, ElevenLabs voice, Remotion ও Manim (Claude Code), OBS দিয়ে tutorial |
+| 22 | [নিজের কণ্ঠ আর নিজের মতো avatar দিয়ে tutorial](22-voice-avatar-tutorials.md) | নিজের AI কণ্ঠ (free ও paid), নিজের চেহারার কার্টুন avatar, free [Avatar Studio](labs/avatar-studio.html), সব জোড়া দেওয়া, AI disclosure |
+| 23 | [AI দল দিয়ে অফিস চালানো](23-ai-office-team.md) | আলাদা দায়িত্বের AI কর্মী, coordinator, হঠাৎ আসা আর ঘড়ি ধরা কাজ, approval, খরচ, ৪ সপ্তাহের পরিকল্পনা |
 
 ### Level 6: গভীরে (Expert deep-dive)
 

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avatar Studio</title>
+<!-- Free offline lip-sync avatar. Nothing is uploaded: image, audio and video stay in this browser. -->
+<style>
+  body { font-family: "Noto Sans Bengali", "Hind Siliguri", system-ui, sans-serif; margin: 0; background: #f4f5f7; color: #1c2330; }
+  main { max-width: 900px; margin: 0 auto; padding: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 20px; }
+  h1 { font-size: 1.4rem; grid-column: 1 / -1; margin: 0; }
+  section { background: #fff; border: 1px solid #d9dde4; border-radius: 10px; padding: 16px; }
+  h2 { font-size: 1rem; margin: 0 0 8px; }
+  label { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 8px 0; flex-wrap: wrap; }
+  input[type=file] { max-width: 100%; }
+  canvas { width: 100%; border-radius: 8px; display: block; }
+  button { font: inherit; padding: 10px 16px; border-radius: 8px; border: 1px solid #1f5fbf; background: #1f5fbf; color: #fff; cursor: pointer; margin: 8px 8px 0 0; }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  #status { min-height: 1.5em; margin-top: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Avatar Studio: ছবি + কণ্ঠ = কথা বলা কার্টুন avatar</h1>
+  <section>
+    <canvas id="stage" width="720" height="720"></canvas>
+    <button id="preview" disabled>Preview</button>
+    <button id="record" disabled>Record</button>
+    <button id="stop" disabled>Stop</button>
+    <div id="status" role="status">প্রথমে একটা audio file দিন।</div>
+  </section>
+  <section>
+    <h2>১. কণ্ঠ</h2>
+    <label>Audio (WAV/MP3) <input type="file" id="audio" accept="audio/*"></label>
+    <label>মুখ খোলার মাত্রা <input type="range" id="gain" min="0.5" max="2" step="0.1" value="1"></label>
+    <h2>২. নিজের ছবি (ঐচ্ছিক, ৩টাই একই মাপের PNG)</h2>
+    <label>মুখ বন্ধ <input type="file" id="img0" accept="image/*"></label>
+    <label>অল্প খোলা <input type="file" id="img1" accept="image/*"></label>
+    <label>পুরো খোলা <input type="file" id="img2" accept="image/*"></label>
+    <h2>৩. অথবা তৈরি কার্টুন সাজান</h2>
+    <label>ত্বক <input type="color" id="skin" value="#c98f62"></label>
+    <label>চুল <input type="color" id="hair" value="#1d1714"></label>
+    <label>জামা <input type="color" id="shirt" value="#1f5fbf"></label>
+    <label>চশমা <input type="checkbox" id="glasses" checked></label>
+    <label>দাড়ি <input type="checkbox" id="beard"></label>
+    <label>লম্বা চুল <input type="checkbox" id="longhair"></label>
+    <h2>৪. Background</h2>
+    <label>রং (সবুজ = editor-এ মুছে ফেলা যায়) <input type="color" id="bg" value="#00ff00"></label>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const canvas = $('stage'), g = canvas.getContext('2d');
+const FPS = 30;
+let ac, buffer, levels = [], images = [null, null, null], run = null;
+
+// One mouth level (0..1) per video frame: loudness, scaled to this recording, lightly smoothed.
+function mouthLevels(data, rate) {
+  const size = Math.floor(rate / FPS), rms = [];
+  for (let i = 0; i < data.length; i += size) {
+    let sum = 0; const end = Math.min(i + size, data.length);
+    for (let j = i; j < end; j++) sum += data[j] * data[j];
+    rms.push(Math.sqrt(sum / (end - i)));
+  }
+  const sorted = [...rms].sort((a, b) => a - b);
+  const loud = sorted[Math.floor(sorted.length * 0.95)] || 0;
+  if (loud < 0.0005) return rms.map(() => 0);
+  const floor = Math.min(sorted[Math.floor(sorted.length * 0.1)] * 1.5, loud * 0.3);
+  let last = 0;
+  return rms.map(v => {
+    const x = Math.max(0, Math.min(1, (v - floor) / (loud - floor)));
+    last = x > last ? last + (x - last) * 0.8 : last + (x - last) * 0.5;
+    return last;
+  });
+}
+
+function shape(x, y, w, h, color) { g.fillStyle = color; g.beginPath(); g.ellipse(x, y, w, h, 0, 0, Math.PI * 2); g.fill(); }
+
+function drawCartoon(m, t) {
+  const skin = $('skin').value, hair = $('hair').value;
+  const blink = t % 3.7 < 0.13;
+  g.save();
+  g.translate(360, 360 + Math.sin(t * 1.6) * 4);
+  g.rotate(Math.sin(t * 0.9) * 0.015 + m * 0.01);
+  if ($('longhair').checked) shape(0, 40, 205, 260, hair);
+  g.fillStyle = $('shirt').value;
+  g.beginPath(); g.roundRect(-230, 235, 460, 300, 110); g.fill();
+  g.fillStyle = skin; g.fillRect(-48, 170, 96, 95);
+  shape(0, 262, 48, 26, skin);
+  shape(-165, 10, 26, 40, skin); shape(165, 10, 26, 40, skin);
+  shape(0, -105, 178, 140, hair);
+  shape(0, 10, 162, 200, skin);
+  g.fillStyle = hair; g.beginPath(); g.moveTo(-160, -40); g.quadraticCurveTo(-120, -215, 20, -205);
+  g.quadraticCurveTo(150, -200, 160, -40); g.quadraticCurveTo(110, -125, 10, -122); g.quadraticCurveTo(-100, -122, -160, -40); g.fill();
+  if ($('beard').checked) {
+    g.fillStyle = hair; g.beginPath(); g.moveTo(-158, 45); g.quadraticCurveTo(-140, 222, 0, 226);
+    g.quadraticCurveTo(140, 222, 158, 45); g.quadraticCurveTo(95, 78, 0, 76); g.quadraticCurveTo(-95, 78, -158, 45); g.fill();
+  }
+  for (const s of [-1, 1]) {
+    if (blink) { g.strokeStyle = '#2a1d14'; g.lineWidth = 6; g.beginPath(); g.moveTo(s * 65 - 24, -8); g.lineTo(s * 65 + 24, -8); g.stroke(); }
+    else { shape(s * 65, -10, 28, 20, '#fff'); shape(s * 65, -9, 13, 14, '#2a1d14'); shape(s * 65 + 4, -14, 4, 4, '#fff'); }
+    g.strokeStyle = hair; g.lineWidth = 10; g.lineCap = 'round';
+    g.beginPath(); g.moveTo(s * 35, -52 - m * 5); g.quadraticCurveTo(s * 65, -66 - m * 5, s * 97, -50 - m * 5); g.stroke();
+    if ($('glasses').checked) { g.strokeStyle = '#20242c'; g.lineWidth = 6; g.beginPath(); g.roundRect(s * 65 - 44, -45, 88, 70, 20); g.stroke(); }
+  }
+  if ($('glasses').checked) { g.beginPath(); g.moveTo(-21, -14); g.lineTo(21, -14); g.stroke(); }
+  g.strokeStyle = 'rgba(60,30,10,.45)'; g.lineWidth = 6; g.beginPath(); g.moveTo(-14, 55); g.quadraticCurveTo(0, 66, 14, 55); g.stroke();
+  const open = 3 + m * 36, wide = 52 - m * 10;
+  shape(0, 118, wide + 7, open + 7, '#a5473f');
+  g.save(); g.beginPath(); g.ellipse(0, 118, wide, open, 0, 0, Math.PI * 2); g.clip();
+  g.fillStyle = '#4a1414'; g.fillRect(-80, 60, 160, 120);
+  if (m > 0.15) { g.fillStyle = '#fff'; g.fillRect(-36, 118 - open, 72, Math.min(12, open * 0.5)); shape(0, 118 + open, 32, open * 0.55, '#d3666a'); }
+  g.restore();
+  g.restore();
+}
+
+function draw(level, t) {
+  const m = Math.max(0, Math.min(1, level * $('gain').value));
+  g.fillStyle = $('bg').value; g.fillRect(0, 0, canvas.width, canvas.height);
+  if (images.every(Boolean)) {
+    const img = images[m < 0.2 ? 0 : m < 0.55 ? 1 : 2];
+    const k = Math.min(canvas.width / img.width, canvas.height / img.height);
+    const w = img.width * k, h = img.height * k;
+    g.drawImage(img, (canvas.width - w) / 2, canvas.height - h + 4 + Math.sin(t * 1.6) * 4, w, h);
+  } else drawCartoon(m, t);
+}
+
+function buttons() {
+  $('preview').disabled = $('record').disabled = !buffer || !!run;
+  $('stop').disabled = !run;
+}
+
+async function start(recording) {
+  await ac.resume();
+  const src = ac.createBufferSource(); src.buffer = buffer;
+  let recorder = null;
+  if (recording) {
+    const type = ['video/mp4;codecs=avc1.42E01F,mp4a.40.2', 'video/webm;codecs=vp9,opus', 'video/webm'].find(x => MediaRecorder.isTypeSupported(x));
+    const out = ac.createMediaStreamDestination(); src.connect(out);
+    const stream = canvas.captureStream(FPS); stream.addTrack(out.stream.getAudioTracks()[0]);
+    recorder = new MediaRecorder(stream, { mimeType: type, videoBitsPerSecond: 6e6 });
+    const chunks = [];
+    recorder.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+    recorder.onstop = () => {
+      const blob = new Blob(chunks, { type }); window.lastRecording = blob;
+      const ext = type.startsWith('video/mp4') ? 'mp4' : 'webm';
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'avatar.' + ext; a.click();
+      $('status').textContent = 'শেষ: avatar.' + ext + ' (' + (blob.size / 1e6).toFixed(1) + ' MB) Downloads folder-এ।';
+    };
+    recorder.start(1000);
+  }
+  src.connect(ac.destination);
+  const t0 = ac.currentTime; src.start();
+  run = { src, recorder, timer: setInterval(() => {
+    const t = ac.currentTime - t0;
+    draw(levels[Math.floor(t * FPS)] || 0, t);
+    $('status').textContent = (recording ? 'Record হচ্ছে, এই tab খোলা রাখুন: ' : 'Preview: ') + t.toFixed(0) + ' / ' + buffer.duration.toFixed(0) + ' সেকেন্ড';
+  }, 1000 / FPS) };
+  src.onended = finish; buttons();
+}
+
+function finish() {
+  if (!run) return;
+  const r = run; run = null;
+  clearInterval(r.timer); r.src.onended = null;
+  try { r.src.stop(); } catch (e) {}
+  draw(0, 1); $('status').textContent = 'শেষ।';
+  if (r.recorder) r.recorder.stop();
+  buttons();
+}
+
+$('audio').onchange = async e => {
+  const file = e.target.files[0]; if (!file) return;
+  finish(); buffer = null; buttons();
+  try {
+    ac = ac || new AudioContext();
+    buffer = await ac.decodeAudioData(await file.arrayBuffer());
+    levels = mouthLevels(buffer.getChannelData(0), buffer.sampleRate);
+    $('status').textContent = 'Audio তৈরি (' + buffer.duration.toFixed(1) + ' সেকেন্ড)। Preview চাপুন।';
+  } catch (err) { $('status').textContent = 'এই audio পড়া গেল না। WAV বা MP3 দিন।'; }
+  buttons();
+};
+[0, 1, 2].forEach(i => $('img' + i).onchange = e => {
+  const file = e.target.files[0]; if (!file) { images[i] = null; draw(0, 1); return; }
+  const img = new Image();
+  img.onload = () => { images[i] = img; if (!run) draw(0, 1); };
+  img.onerror = () => { $('status').textContent = 'এই ছবিটা পড়া গেল না। PNG বা JPG দিন।'; };
+  img.src = URL.createObjectURL(file);
+});
+$('preview').onclick = () => start(false);
+$('record').onclick = () => start(true);
+$('stop').onclick = finish;
+['skin', 'hair', 'shirt', 'glasses', 'beard', 'longhair', 'bg'].forEach(id => $(id).oninput = () => { if (!run) draw(0, 1); });
+draw(0, 1);
+</script>
+</body>
+</html>

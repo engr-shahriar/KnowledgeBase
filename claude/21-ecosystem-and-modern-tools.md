@@ -80,7 +80,7 @@ my-project/
 | **CLAUDE.md** | স্থায়ী নোট, প্রতিটা session-এ পড়া হয় | project-এর নিয়ম, command, গঠন | `/memory`, `/init` |
 | **Settings / permissions** | কী করতে পারবে, কী পারবে না | নিরাপত্তা, প্রশ্ন কম করা | `/permissions` |
 | **Skill** | দরকারের সময় load হওয়া নির্দেশনা ও script; `/name` দিয়েও চালানো যায় | বারবারের workflow (release note, report) | `/skills` |
-| **Subagent** | আলাদা context-এ কাজ করা সহকারী | বড় খোঁজ, review, আলাদা দক্ষতা | `/agents` |
+| **Subagent** | আলাদা context-এ কাজ করা সহকারী | বড় খোঁজ, review, আলাদা দক্ষতা | `.claude/agents/` (Module 23) |
 | **Hook** | নির্দিষ্ট ঘটনায় স্বয়ংক্রিয় command | প্রতিবার edit-এর পর format, বিপজ্জনক command আটকানো | `/hooks` |
 | **MCP server** | বাইরের service-এর tool (GitHub, database, Figma, ElevenLabs) | Claude-কে নতুন ক্ষমতা দেওয়া | `/mcp`, `claude mcp add` |
 | **Plugin** | উপরের সবকিছু একটা package-এ, এক command-এ install | অন্যের বানানো set নেওয়া বা নিজেরটা share করা | `/plugin` |
@@ -280,4 +280,4 @@ Team plan → shared Projects → দলের plugin marketplace (§৫) git-�
 - [ ] কোন কাজে কোন SDK বা library লাগবে জানি।
 - [ ] নিজের কাজের জন্য আধুনিক tool মিলিয়ে একটা setup সাজাতে পারি।
 
-**পরবর্তী:** [Course index-এ ফিরে যান](README.md)
+**পরবর্তী:** [Module 22: নিজের কণ্ঠ আর নিজের মতো avatar দিয়ে tutorial](22-voice-avatar-tutorials.md)

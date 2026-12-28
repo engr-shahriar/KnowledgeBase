@@ -4,7 +4,7 @@
 
 **সময়:** setup ১.৫–২ ঘণ্টা, তারপর প্রতিদিন ১০–২০ মিনিট · **Level:** Power user · **লাগবে:** Pro বা উপরের plan (Cowork আর scheduled task-এর জন্য), Claude desktop app, ফোনে Claude app
 
-> এখানে "agent চালু করা" মানে কোনো আলাদা software নয়। আপনার account-এ কয়েকটা জিনিস (profile, memory, connector, project, skill, Cowork schedule) একবার সাজিয়ে রাখলেই Claude আপনার কাজের প্রেক্ষাপট জেনে আপনার হয়ে কাজ করা একটা assistant হয়ে যায়। নিজস্ব code-চালিত agent চাইলে Module 15 দেখুন।
+> এখানে "agent চালু করা" মানে কোনো আলাদা software নয়। আপনার account-এ কয়েকটা জিনিস (profile, memory, connector, project, skill, Cowork schedule) একবার সাজিয়ে রাখলেই Claude আপনার কাজের প্রেক্ষাপট জেনে আপনার হয়ে কাজ করা একটা assistant হয়ে যায়। নিজস্ব code-চালিত agent চাইলে Module 15, আর পুরো অফিসের জন্য একাধিক AI কর্মীর দল চাইলে [Module 23](23-ai-office-team.md) দেখুন।
 
 ---
 
@@ -126,7 +126,7 @@ Completed, In progress, Blockers, Next week sections.
 
 **Inbox পরিষ্কার (প্রতিদিন বিকেল ৫টা):** "আজকের unanswered mail-এর list আর খসড়া উত্তর, পাঠাবে না।"
 
-⚠️ Scheduled task চলতে কম্পিউটার চালু আর Claude app খোলা থাকতে হয়। Usage বেশি খরচ হয়, তাই যেগুলো আসলেই সময় বাঁচায় শুধু সেগুলো রাখুন।
+⚠️ Scheduled task cloud-এ চলতে পারে, তখন কম্পিউটার বন্ধ থাকলেও চলে। কিন্তু ওপরের উদাহরণের মতো **নিজের কম্পিউটারের folder** ব্যবহার করলে কম্পিউটার চালু আর Claude app খোলা থাকতে হয়। Usage বেশি খরচ হয়, তাই যেগুলো আসলেই সময় বাঁচায় শুধু সেগুলো রাখুন।
 
 ## ৭. ধাপ ৬: ফোন আর voice
 

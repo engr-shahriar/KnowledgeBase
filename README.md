@@ -37,7 +37,7 @@ Folder: [`git-github/`](git-github/README.md) · ২২টি module · Beginner
 
 ### Claude: Zero to Expert
 
-Folder: [`claude/`](claude/README.md) · ২১টি module · Beginner → Expert
+Folder: [`claude/`](claude/README.md) · ২৩টি module · Beginner → Expert
 
 Claude-এর সবকিছু: token আর সাশ্রয়ের কৌশল, context management ও prompt caching, projects, skills, plugins, desktop ও mobile app, Cowork, Claude Code, MCP, API, Linux ও Windows-এ agent তৈরি, আর AI দিয়ে YouTube video ও animation।
 
@@ -64,6 +64,8 @@ Claude-এর সবকিছু: token আর সাশ্রয়ের ক�
 | বাস্তব প্রয়োগ | 19 | [AI দিয়ে Video: Animated Storyline, Explainer আর Technical Tutorial](claude/19-ai-video-animation.md) |
 | Expert deep-dive | 20 | [Context Management, Token Optimization আর Prompt Caching](claude/20-context-and-caching.md) |
 | Expert deep-dive | 21 | [Claude Code-এর সব Option আর আধুনিক AI Tool](claude/21-ecosystem-and-modern-tools.md) |
+| বাস্তব প্রয়োগ | 22 | [নিজের কণ্ঠ আর নিজের মতো Avatar দিয়ে Tutorial](claude/22-voice-avatar-tutorials.md) |
+| বাস্তব প্রয়োগ | 23 | [AI দল দিয়ে অফিস চালানো](claude/23-ai-office-team.md) |
 
 ### DevOps: শূন্য থেকে Expert
 

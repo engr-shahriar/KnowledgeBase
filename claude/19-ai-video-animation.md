@@ -40,7 +40,7 @@ Editor (আপনি): সব clip জোড়া, subtitle, transition → Exp
 | ছবি / চরিত্র ডিজাইন | Midjourney, Adobe Firefly, Leonardo, Ideogram, ChatGPT image, Google Gemini image | চরিত্রকে একরকম রাখার feature (character reference) |
 | ছবি থেকে video / লেখা থেকে video | **Google Veo 3.1**, **Kling 3.0**, **Runway Gen-4.5**, Seedance 2.0, Higgsfield, Pika, Luma, Hailuo (MiniMax), LTX (open-weights) | প্রতি clip-এর দৈর্ঘ্য (সাধারণত ৫–১৫ সেকেন্ড), character consistency, lip sync, নিজস্ব sound আছে কি না |
 | Voiceover / চরিত্রের কণ্ঠ | **ElevenLabs** (Bengali সহ বহু ভাষা), Google/Microsoft-এর TTS | ভাষা আর উচ্চারণের মান, commercial license |
-| Talking avatar (মুখে কথা বলা মানুষ) | HeyGen, Synthesia | শুধু নিজের চেহারা বা স্টক avatar ব্যবহার করুন |
+| Talking avatar (মুখে কথা বলা মানুষ) | HeyGen, Synthesia; free কার্টুন avatar: **[Module 22](22-voice-avatar-tutorials.md)** | শুধু নিজের চেহারা বা স্টক avatar ব্যবহার করুন |
 | Music আর sound effect | Suno, Udio, ElevenLabs Music/SFX, YouTube Audio Library (free) | commercial use-এর অনুমতি |
 | Edit, subtitle | CapCut, DaVinci Resolve (free), Descript, Premiere Pro | Bengali font আর auto-caption |
 | Code-চালিত animation | **Remotion** (React), **Manim** (Python), Motion Canvas | Claude Code দিয়ে লেখানো যায় |
@@ -151,7 +151,7 @@ Rules:
 3. প্রতিটা লাইন আলাদা audio file হিসেবে download করুন (`line01.mp3`...)।
 4. কিছু video tool (Veo, Kling) নিজেই কথা আর sound বানাতে পারে, কিন্তু Bengali উচ্চারণ ভালো না-ও হতে পারে। সাধারণত আলাদা voiceover বেশি নিয়ন্ত্রণযোগ্য।
 
-> **কণ্ঠস্বর clone করা:** শুধু নিজের কণ্ঠ, বা লিখিত অনুমতি আছে এমন কারো কণ্ঠ clone করুন। বিখ্যাত মানুষের কণ্ঠ নকল করা নিষিদ্ধ আর আইনত ঝুঁকিপূর্ণ।
+> **কণ্ঠস্বর clone করা:** ধাপে ধাপে [Module 22](22-voice-avatar-tutorials.md)-এ। শুধু নিজের কণ্ঠ, বা লিখিত অনুমতি আছে এমন কারো কণ্ঠ clone করুন। বিখ্যাত মানুষের কণ্ঠ নকল করা নিষিদ্ধ আর আইনত ঝুঁকিপূর্ণ।
 
 ## ১০. ধাপ ৮: Music, sound আর edit
 
