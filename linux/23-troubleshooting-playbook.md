@@ -1,12 +1,12 @@
-# Module 22: Troubleshooting Playbook — বাস্তব সমস্যা, ধাপে ধাপে সমাধান
+# Module 23: Troubleshooting Playbook — বাস্তব সমস্যা, ধাপে ধাপে সমাধান
 
-[⬅ পূর্ববর্তী: Log ও Monitoring](21-logs-and-monitoring.md) | [Course home](README.md) | [পরবর্তী: Bash Scripting for Admins ➡](23-bash-scripting-for-admins.md)
+[⬅ পূর্ববর্তী: Log ও Monitoring](22-logs-and-monitoring.md) | [Course home](README.md) | [পরবর্তী: Bash Scripting for Admins ➡](24-bash-scripting-for-admins.md)
 
 **Level:** Advanced · **সময়:** ৪ ঘণ্টা (তারপর সারাজীবন) · **Hands-on:** হ্যাঁ
 
 ---
 
-## 22.1 Expert-এর troubleshooting পদ্ধতি
+## 23.1 Expert-এর troubleshooting পদ্ধতি
 
 ২০ বছরে শেখা সবচেয়ে বড় শিক্ষা: **অনুমান নয়, প্রমাণ।**
 
@@ -24,7 +24,7 @@
 
 ---
 
-## 22.2 Scenario 1: "Website খুলছে না" ⭐
+## 23.2 Scenario 1: "Website খুলছে না" ⭐
 
 ```bash
 # ক. Client দিক থেকে
@@ -71,7 +71,7 @@ curl -I http://127.0.0.1:8000        # app server
 
 ---
 
-## 22.3 Scenario 2: "Disk full" ⭐
+## 23.3 Scenario 2: "Disk full" ⭐
 
 ```bash
 df -h                                    # কোন filesystem?
@@ -95,7 +95,7 @@ ls /boot                                # পুরনো kernel
 
 ---
 
-## 22.4 Scenario 3: "Server খুব ধীর"
+## 23.4 Scenario 3: "Server খুব ধীর"
 
 ```bash
 uptime                          # load কত, বাড়ছে না কমছে?
@@ -130,7 +130,7 @@ strace -e trace=network curl -s example.com >/dev/null
 
 ---
 
-## 22.5 Scenario 4: "Service চালু হচ্ছে না"
+## 23.5 Scenario 4: "Service চালু হচ্ছে না"
 
 ```bash
 systemctl status myapp                  # exit code, শেষ log
@@ -153,7 +153,7 @@ systemd-analyze verify myapp.service
 
 ---
 
-## 22.6 Scenario 5: "SSH-এ ঢুকতে পারছি না"
+## 23.6 Scenario 5: "SSH-এ ঢুকতে পারছি না"
 
 | লক্ষণ | কারণ ও সমাধান |
 |---|---|
@@ -174,7 +174,7 @@ sudo /usr/sbin/sshd -d -p 2223           # debug mode-এ আলাদা port-�
 
 ---
 
-## 22.7 Scenario 6: DNS সমস্যা
+## 23.7 Scenario 6: DNS সমস্যা
 
 ```bash
 getent hosts site.com                    # system কী পাচ্ছে
@@ -190,7 +190,7 @@ sudo resolvectl flush-caches             # 🟠 cache পরিষ্কার
 
 ---
 
-## 22.8 Scenario 7: Boot হচ্ছে না
+## 23.8 Scenario 7: Boot হচ্ছে না
 
 Module 12 দেখুন। সংক্ষেপে:
 1. GRUB আসে? না → firmware/disk/GRUB reinstall (Live ISO + chroot)
@@ -200,7 +200,7 @@ Module 12 দেখুন। সংক্ষেপে:
 
 ---
 
-## 22.9 Scenario 8: সময়/তারিখ সংক্রান্ত অদ্ভুত error
+## 23.9 Scenario 8: সময়/তারিখ সংক্রান্ত অদ্ভুত error
 
 TLS "certificate not yet valid", Kerberos/AD login ব্যর্থ, log-এর সময় এলোমেলো:
 
@@ -212,7 +212,7 @@ sudo systemctl restart chronyd && sudo chronyc makestep
 
 ---
 
-## 22.10 Scenario 9: "Too many open files"
+## 23.10 Scenario 9: "Too many open files"
 
 ```bash
 ulimit -n                                # এই shell-এর সীমা
@@ -225,7 +225,7 @@ cat /proc/sys/fs/file-nr                 # সারা system
 
 ---
 
-## 22.11 Scenario 10: Server হ্যাক হয়েছে বলে সন্দেহ
+## 23.11 Scenario 10: Server হ্যাক হয়েছে বলে সন্দেহ
 
 1. **শান্ত থাকুন, প্রমাণ নষ্ট করবেন না।** সম্ভব হলে network থেকে বিচ্ছিন্ন করুন, reboot করবেন না (memory-র প্রমাণ হারাবে)।
 2. দেখুন:
@@ -246,7 +246,7 @@ debsums -c                               # 🟠
 
 ---
 
-## 22.12 Troubleshooting toolbox (এক পাতায়)
+## 23.12 Troubleshooting toolbox (এক পাতায়)
 
 | স্তর | Tool |
 |---|---|
@@ -283,4 +283,4 @@ debsums -c                               # 🟠
 
 ---
 
-[⬅ পূর্ববর্তী: Log ও Monitoring](21-logs-and-monitoring.md) | [Course home](README.md) | [পরবর্তী: Bash Scripting for Admins ➡](23-bash-scripting-for-admins.md)
+[⬅ পূর্ববর্তী: Log ও Monitoring](22-logs-and-monitoring.md) | [Course home](README.md) | [পরবর্তী: Bash Scripting for Admins ➡](24-bash-scripting-for-admins.md)

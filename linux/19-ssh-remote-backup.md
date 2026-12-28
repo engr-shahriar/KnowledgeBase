@@ -1,6 +1,6 @@
 # Module 19: SSH, Remote Administration, File Transfer ও Backup
 
-[⬅ পূর্ববর্তী: nftables, firewalld, ufw](18-nftables-firewalld-ufw.md) | [Course home](README.md) | [পরবর্তী: Security Hardening ➡](20-security-hardening.md)
+[⬅ পূর্ববর্তী: nftables, firewalld, ufw](18-nftables-firewalld-ufw.md) | [Course home](README.md) | [পরবর্তী: SSH Key, PEM ও Certificate ➡](20-ssh-keys-pem-certificates.md)
 
 **Level:** Intermediate → Advanced · **সময়:** ৩–৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
@@ -69,6 +69,10 @@ eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/id_ed25519
 ssh-add -l
 ```
+
+---
+
+💡 Key type, `.pem`, format রূপান্তর, একই key অনেক server-এ আর SSH certificate বিস্তারিত আছে [Module 20](20-ssh-keys-pem-certificates.md)-এ।
 
 ---
 
@@ -266,7 +270,7 @@ for h in web01 web02 web03; do ssh "$h" 'hostname; uptime'; done
 pssh -h hosts.txt -i 'df -h /'          # parallel-ssh
 ```
 
-বড় পরিসরে: **Ansible** (Module 24)।
+বড় পরিসরে: **Ansible** (Module 25)।
 
 ---
 
@@ -308,4 +312,4 @@ chronyc tracking                             # কতটা পার্থক�
 
 ---
 
-[⬅ পূর্ববর্তী: nftables, firewalld, ufw](18-nftables-firewalld-ufw.md) | [Course home](README.md) | [পরবর্তী: Security Hardening ➡](20-security-hardening.md)
+[⬅ পূর্ববর্তী: nftables, firewalld, ufw](18-nftables-firewalld-ufw.md) | [Course home](README.md) | [পরবর্তী: SSH Key, PEM ও Certificate ➡](20-ssh-keys-pem-certificates.md)

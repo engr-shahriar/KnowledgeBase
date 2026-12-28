@@ -1,12 +1,12 @@
-# Module 25: Expert Path — Tuning, RHEL vs Debian Master Cheat Sheet, Certification ও Roadmap
+# Module 26: Expert Path — Tuning, RHEL vs Debian Master Cheat Sheet, Certification ও Roadmap
 
-[⬅ পূর্ববর্তী: Modern Admin Toolbox](24-modern-admin-toolbox.md) | [Course home](README.md)
+[⬅ পূর্ববর্তী: Modern Admin Toolbox](25-modern-admin-toolbox.md) | [Course home](README.md)
 
 **Level:** Expert · **সময়:** চলমান · **Hands-on:** হ্যাঁ (Capstone project)
 
 ---
 
-## 25.1 Performance tuning: sysctl ও tuned
+## 26.1 Performance tuning: sysctl ও tuned
 
 ### sysctl: চলমান kernel-এর setting
 
@@ -66,7 +66,7 @@ sudo tuned-adm profile throughput-performance
 
 ---
 
-## 25.2 ⭐ RHEL বনাম Debian/Ubuntu: Master Cheat Sheet
+## 26.2 ⭐ RHEL বনাম Debian/Ubuntu: Master Cheat Sheet
 
 | বিষয় | 🔴 RHEL / Rocky / Alma | 🟠 Debian / Ubuntu |
 |---|---|---|
@@ -110,7 +110,7 @@ sudo tuned-adm profile throughput-performance
 
 ---
 
-## 25.3 Certification পথ
+## 26.3 Certification পথ
 
 | Certification | প্রতিষ্ঠান | ধরন | কেন |
 |---|---|---|---|
@@ -130,29 +130,29 @@ sudo tuned-adm profile throughput-performance
 | User, group, sudo, password নীতি | 08 |
 | Permission, ACL, SGID shared folder | 09 |
 | Package, repo, dnf | 10 |
-| systemd, boot target, journal, cron/at, tuned | 11, 12, 25 |
+| systemd, boot target, journal, cron/at, tuned | 11, 12, 26 |
 | Root password reset, rescue | 12 |
 | Partition, LVM, swap, fstab, NFS, autofs | 13, 14 |
 | Network (nmcli), hostname, firewalld | 16, 18 |
-| SELinux | 20 |
-| SSH key, chrony | 19 |
-| Shell script | 23 |
-| Container (podman) | 24 |
+| SELinux | 21 |
+| SSH key, chrony | 19, 20 |
+| Shell script | 24 |
+| Container (podman) | 25 |
 
 💡 Exam-এ internet নেই, শুধু `man`। তাই `man`, `--help`, `/usr/share/doc` থেকে উত্তর বের করার অভ্যাস (Module 02) সোনার মতো দামী। Objective সবসময় Red Hat-এর অফিসিয়াল page থেকে মিলিয়ে নিন, version অনুযায়ী বদলায়।
 
 ---
 
-## 25.4 Zero থেকে Expert: ৬ মাসের roadmap
+## 26.4 Zero থেকে Expert: ৬ মাসের roadmap
 
 | মাস | লক্ষ্য | Module | প্রতিদিন |
 |---|---|---|---|
 | **১** | Command line স্বাচ্ছন্দ্য | 01–07 | ১ ঘণ্টা; vimtutor; শুধু terminal |
 | **২** | System admin মৌলিক | 08–12 | user/permission/service/boot lab |
 | **৩** | Storage ও network | 13–16 | LVM, RAID, nmcli, netplan, প্রতিটা দুই distro-তে |
-| **৪** | Security | 17–20 | firewall নিজে লিখুন, SELinux enforcing রেখে সব কাজ |
-| **৫** | Operations | 21–24 | monitoring, "ভাঙো ও সারাও", script, Ansible |
-| **৬** | Expert ও certification | 25 + capstone | RHCSA mock exam, capstone, blog/GitHub-এ লিখুন |
+| **৪** | Security | 17–21 | firewall নিজে লিখুন, SELinux enforcing রেখে সব কাজ |
+| **৫** | Operations | 22–25 | monitoring, "ভাঙো ও সারাও", script, Ansible |
+| **৬** | Expert ও certification | 26 + capstone | RHCSA mock exam, capstone, blog/GitHub-এ লিখুন |
 
 ### Expert-এর পরের ধাপ (চাকরির বাজারে)
 
@@ -165,7 +165,7 @@ sudo tuned-adm profile throughput-performance
 
 ---
 
-## 25.5 Capstone project: সব একসাথে ⭐
+## 26.5 Capstone project: সব একসাথে ⭐
 
 দুই VM (Rocky + Ubuntu) দিয়ে একটা ছোট production পরিবেশ বানান:
 
@@ -183,7 +183,7 @@ sudo tuned-adm profile throughput-performance
 
 ---
 
-## 25.6 Interview প্রশ্ন (নিজেকে যাচাই করুন)
+## 26.6 Interview প্রশ্ন (নিজেকে যাচাই করুন)
 
 1. `ls` command চাপার পর থেকে output আসা পর্যন্ত কী কী ঘটে?
 2. Hard link ও symlink-এর পার্থক্য; inode কী?
@@ -210,7 +210,7 @@ sudo tuned-adm profile throughput-performance
 
 ---
 
-## 25.7 শেষ কথা (একজন পুরনো admin-এর কাছ থেকে)
+## 26.7 শেষ কথা (একজন পুরনো admin-এর কাছ থেকে)
 
 - **Expert মানে সব মুখস্থ নয়।** Expert জানেন কোথায় খুঁজতে হবে (`man`, log, docs) আর কীভাবে চিন্তা করতে হবে।
 - **ভাঙুন, সারান, লিখুন।** সবচেয়ে বেশি শিখবেন নিজের VM ভেঙে ঠিক করে।
@@ -233,4 +233,4 @@ sudo tuned-adm profile throughput-performance
 
 ---
 
-[⬅ পূর্ববর্তী: Modern Admin Toolbox](24-modern-admin-toolbox.md) | [Course home](README.md)
+[⬅ পূর্ববর্তী: Modern Admin Toolbox](25-modern-admin-toolbox.md) | [Course home](README.md)

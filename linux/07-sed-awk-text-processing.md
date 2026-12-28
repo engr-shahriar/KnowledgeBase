@@ -215,7 +215,7 @@ awk -F: '{
 | `rev` | লাইন উল্টাও | — |
 | `fold -w 80` | লম্বা লাইন ভাঙো | — |
 | `envsubst` | template-এ `$VAR` বসাও | config template |
-| `jq` | JSON-এর জন্য sed/awk (Module 24) | `curl ... \| jq .name` |
+| `jq` | JSON-এর জন্য sed/awk (Module 25) | `curl ... \| jq .name` |
 
 ### `diff` বোঝা
 

@@ -12,7 +12,7 @@
 3. **Copy-paste না করে টাইপ করুন**, অন্তত প্রথমবার।
 4. **VM-এর snapshot নিন** ঝুঁকিপূর্ণ কাজের আগে (boot, storage, firewall)।
 5. **প্রতিটি module-এর শেষে Checkpoint ও Practice করুন।** আসল শেখা সেখানেই।
-6. কাজের সময় **[Master Cheat Sheet](25-expert-path-and-cheatsheet.md) (section 25.2)** খোলা রাখুন।
+6. কাজের সময় **[Master Cheat Sheet](26-expert-path-and-cheatsheet.md) (section 26.2)** খোলা রাখুন।
 
 ### চিহ্নগুলোর মানে
 
@@ -69,12 +69,13 @@
 | 17 | [iptables in Depth](17-iptables-in-depth.md) | Table/chain/packet flow, conntrack, পূর্ণ firewall, NAT, ipset, persistence |
 | 18 | [Modern Firewall: nftables, firewalld ও ufw](18-nftables-firewalld-ufw.md) | nft ruleset ও set, firewalld zone/rich rule, ufw, তুলনা |
 | 19 | [SSH, Remote Admin ও Backup](19-ssh-remote-backup.md) | Key auth, ssh config, hardening, tunnel, rsync, 3-2-1, restic, chrony |
-| 20 | [Security Hardening](20-security-hardening.md) | SELinux in depth, AppArmor, fail2ban, auditd, hardening checklist |
-| 21 | [Log ও Performance Monitoring](21-logs-and-monitoring.md) | journald/rsyslog, logrotate, USE পদ্ধতি, vmstat/iostat/sar, OOM |
-| 22 | [Troubleshooting Playbook](22-troubleshooting-playbook.md) | ১০টা বাস্তব scenario: web down, disk full, slow, SSH, DNS, hacked |
-| 23 | [Bash Scripting for Admins](23-bash-scripting-for-admins.md) | Safe script, test, loop, function, trap, বাস্তব admin script |
-| 24 | [Modern Admin Toolbox](24-modern-admin-toolbox.md) | tmux, htop/btop, ncdu, rg/fd/bat/fzf, jq, Cockpit, Ansible, Podman, etckeeper |
-| 25 | [Expert Path ও Master Cheat Sheet](25-expert-path-and-cheatsheet.md) | sysctl/tuned, RHEL বনাম Debian cheat sheet, RHCSA, roadmap, capstone, interview |
+| 20 | [SSH Key, PEM ও Certificate in Depth](20-ssh-keys-pem-certificates.md) | ssh-keygen, `.pem`/`.ppk` রূপান্তর, একই key অনেক server-এ, agent, SSH CA, troubleshoot |
+| 21 | [Security Hardening](21-security-hardening.md) | SELinux in depth, AppArmor, fail2ban, auditd, hardening checklist |
+| 22 | [Log ও Performance Monitoring](22-logs-and-monitoring.md) | journald/rsyslog, logrotate, USE পদ্ধতি, vmstat/iostat/sar, OOM |
+| 23 | [Troubleshooting Playbook](23-troubleshooting-playbook.md) | ১০টা বাস্তব scenario: web down, disk full, slow, SSH, DNS, hacked |
+| 24 | [Bash Scripting for Admins](24-bash-scripting-for-admins.md) | Safe script, test, loop, function, trap, বাস্তব admin script |
+| 25 | [Modern Admin Toolbox](25-modern-admin-toolbox.md) | tmux, htop/btop, ncdu, rg/fd/bat/fzf, jq, Cockpit, Ansible, Podman, etckeeper |
+| 26 | [Expert Path ও Master Cheat Sheet](26-expert-path-and-cheatsheet.md) | sysctl/tuned, RHEL বনাম Debian cheat sheet, RHCSA, roadmap, capstone, interview |
 
 ---
 
@@ -82,12 +83,13 @@
 
 | বিষয় | Module |
 |---|---|
-| RHEL বনাম Debian পার্থক্য (একসাথে) | [25.2](25-expert-path-and-cheatsheet.md) |
+| RHEL বনাম Debian পার্থক্য (একসাথে) | [26.2](26-expert-path-and-cheatsheet.md) |
+| SSH key, `.pem`, অনেক server-এ login | [20](20-ssh-keys-pem-certificates.md) |
 | netplan / nmcli / ifcfg / interfaces | [16](16-network-configuration.md) |
 | iptables / nftables / firewalld / ufw | [17](17-iptables-in-depth.md), [18](18-nftables-firewalld-ufw.md) |
 | Storage, LVM, RAID | [13](13-storage-basics.md), [14](14-lvm-raid-network-storage.md) |
 | grep, sed, awk, vim, nano | [04](04-text-viewing-pipes-nano.md)–[07](07-sed-awk-text-processing.md) |
-| Troubleshooting | [22](22-troubleshooting-playbook.md) (+ প্রতিটি module-এর শেষাংশ) |
+| Troubleshooting | [23](23-troubleshooting-playbook.md) (+ প্রতিটি module-এর শেষাংশ) |
 
 ---
 

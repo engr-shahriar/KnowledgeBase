@@ -222,7 +222,7 @@ df -h                  # filesystem অনুযায়ী ব্যবহা�
 df -i                  # ⭐ inode ব্যবহার (অনেক ছোট file → জায়গা থাকলেও "No space left")
 du -sh /var/*          # কোন folder বড়
 du -xh / --max-depth=1 2>/dev/null | sort -h | tail
-ncdu /                 # interactive (Module 24)
+ncdu /                 # interactive (Module 25)
 ```
 
 ### "Disk full" কিন্তু `du`-তে জায়গা মেলে না?

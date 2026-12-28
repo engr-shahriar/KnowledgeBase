@@ -106,7 +106,7 @@ Linux, Bash, networking, Python, Nginx, Docker, GitHub Actions, Jenkins, GitLab 
 
 ### Linux Administrator: শূন্য থেকে Expert
 
-Folder: [`linux/`](linux/README.md) · ২৫টি module · Beginner → Expert
+Folder: [`linux/`](linux/README.md) · ২৬টি module · Beginner → Expert
 
 Linux administration-এর সবকিছু, প্রতিটি command-এর অংশ ও option উদাহরণসহ, Red Hat ও Debian/Ubuntu পরিবারের পার্থক্য পাশাপাশি: vim, grep, sed, awk, storage ও LVM, network config (netplan, NetworkManager, sysconfig), iptables ও আধুনিক firewall, SELinux, troubleshooting আর আধুনিক tool।
 
@@ -131,12 +131,13 @@ Linux administration-এর সবকিছু, প্রতিটি command-�
 | Expert | 17 | [iptables in Depth](linux/17-iptables-in-depth.md) |
 | Expert | 18 | [Modern Firewall: nftables, firewalld ও ufw](linux/18-nftables-firewalld-ufw.md) |
 | Expert | 19 | [SSH, Remote Admin ও Backup](linux/19-ssh-remote-backup.md) |
-| Expert | 20 | [Security Hardening (SELinux, AppArmor, fail2ban, auditd)](linux/20-security-hardening.md) |
-| Expert | 21 | [Log ও Performance Monitoring](linux/21-logs-and-monitoring.md) |
-| Expert | 22 | [Troubleshooting Playbook](linux/22-troubleshooting-playbook.md) |
-| Expert | 23 | [Bash Scripting for Admins](linux/23-bash-scripting-for-admins.md) |
-| Expert | 24 | [Modern Admin Toolbox](linux/24-modern-admin-toolbox.md) |
-| Expert | 25 | [Expert Path ও RHEL বনাম Debian Master Cheat Sheet](linux/25-expert-path-and-cheatsheet.md) |
+| Expert | 20 | [SSH Key, PEM ও Certificate in Depth](linux/20-ssh-keys-pem-certificates.md) |
+| Expert | 21 | [Security Hardening (SELinux, AppArmor, fail2ban, auditd)](linux/21-security-hardening.md) |
+| Expert | 22 | [Log ও Performance Monitoring](linux/22-logs-and-monitoring.md) |
+| Expert | 23 | [Troubleshooting Playbook](linux/23-troubleshooting-playbook.md) |
+| Expert | 24 | [Bash Scripting for Admins](linux/24-bash-scripting-for-admins.md) |
+| Expert | 25 | [Modern Admin Toolbox](linux/25-modern-admin-toolbox.md) |
+| Expert | 26 | [Expert Path ও RHEL বনাম Debian Master Cheat Sheet](linux/26-expert-path-and-cheatsheet.md) |
 
 ### Asterisk Administrator: শূন্য থেকে Expert
 

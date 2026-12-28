@@ -68,7 +68,7 @@ load average: 0.52, 0.80, 1.10      ← ১, ৫, ১৫ মিনিটের �
            └─ user program
 ```
 
-💡 4-core machine-এ load 4.0 = পুরো ব্যস্ত; 8.0 = সারি দ্বিগুণ লম্বা। আধুনিক বিকল্প: `htop`, `btop` (Module 24)।
+💡 4-core machine-এ load 4.0 = পুরো ব্যস্ত; 8.0 = সারি দ্বিগুণ লম্বা। আধুনিক বিকল্প: `htop`, `btop` (Module 25)।
 
 ---
 
@@ -110,7 +110,7 @@ sudo renice -n 5 -p 1234              # চলমান process-এর priority 
 ionice -c3 rsync ...                  # disk-এর জন্য idle priority
 ```
 
-💡 দীর্ঘ কাজের জন্য `nohup`-এর চেয়ে ভালো `tmux` (Module 24) বা `systemd-run`।
+💡 দীর্ঘ কাজের জন্য `nohup`-এর চেয়ে ভালো `tmux` (Module 25) বা `systemd-run`।
 
 ---
 

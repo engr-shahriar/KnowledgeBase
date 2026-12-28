@@ -1,12 +1,12 @@
-# Module 21: Log Management ও Performance Monitoring
+# Module 22: Log Management ও Performance Monitoring
 
-[⬅ পূর্ববর্তী: Security Hardening](20-security-hardening.md) | [Course home](README.md) | [পরবর্তী: Troubleshooting Playbook ➡](22-troubleshooting-playbook.md)
+[⬅ পূর্ববর্তী: Security Hardening](21-security-hardening.md) | [Course home](README.md) | [পরবর্তী: Troubleshooting Playbook ➡](23-troubleshooting-playbook.md)
 
 **Level:** Intermediate → Advanced · **সময়:** ৩–৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 21.1 Linux-এ log কোথা থেকে আসে?
+## 22.1 Linux-এ log কোথা থেকে আসে?
 
 ```
 Application / service / kernel
@@ -39,7 +39,7 @@ Application / service / kernel
 
 ---
 
-## 21.2 Syslog priority ও facility
+## 22.2 Syslog priority ও facility
 
 | Priority | নম্বর | মানে |
 |---|---|---|
@@ -61,7 +61,7 @@ logger -t mybackup "সম্পূর্ণ"                     # tag সহ �
 
 ---
 
-## 21.3 rsyslog
+## 22.3 rsyslog
 
 ```bash
 # /etc/rsyslog.d/30-myapp.conf
@@ -96,7 +96,7 @@ sudo systemctl restart rsyslog
 
 ---
 
-## 21.4 logrotate: log যেন disk না খায়
+## 22.4 logrotate: log যেন disk না খায়
 
 ```bash
 cat /etc/logrotate.conf
@@ -131,7 +131,7 @@ Journal-এর আকার সীমা: `/etc/systemd/journald.conf` → `Syst
 
 ---
 
-## 21.5 Performance: চারটা সম্পদ (USE পদ্ধতি) ⭐
+## 22.5 Performance: চারটা সম্পদ (USE পদ্ধতি) ⭐
 
 প্রতিটা সম্পদের জন্য দেখুন: **U**tilization (কতটা ব্যস্ত), **S**aturation (সারি/অপেক্ষা), **E**rrors।
 
@@ -161,7 +161,7 @@ top                       # সব একসাথে
 
 ---
 
-## 21.6 CPU
+## 22.6 CPU
 
 ```bash
 nproc                     # core সংখ্যা
@@ -179,7 +179,7 @@ mpstat -P ALL 1
 
 ---
 
-## 21.7 Memory ⭐
+## 22.7 Memory ⭐
 
 ```bash
 free -h
@@ -222,7 +222,7 @@ sudo journalctl -k -g oom
 
 ---
 
-## 21.8 Disk I/O
+## 22.8 Disk I/O
 
 ```bash
 iostat -xz 1
@@ -247,7 +247,7 @@ pidstat -d 1
 
 ---
 
-## 21.9 `sar`: অতীতের performance ⭐
+## 22.9 `sar`: অতীতের performance ⭐
 
 "গতকাল রাত ৩টায় server ধীর ছিল কেন?" — sar ইতিহাস রাখে।
 
@@ -265,7 +265,7 @@ sar -u -s 02:00:00 -e 04:00:00        # নির্দিষ্ট সময়
 
 ---
 
-## 21.10 Monitoring system (দীর্ঘমেয়াদি)
+## 22.10 Monitoring system (দীর্ঘমেয়াদি)
 
 | Tool | ধরন |
 |---|---|
@@ -273,7 +273,7 @@ sar -u -s 02:00:00 -e 04:00:00        # নির্দিষ্ট সময়
 | **Zabbix** | all-in-one, enterprise-এ জনপ্রিয় |
 | **Netdata** | এক command-এ সুন্দর real-time dashboard |
 | **Nagios / Icinga** | পুরনো, check-ভিত্তিক |
-| **Cockpit** | web UI, এক নজরে system (Module 24) |
+| **Cockpit** | web UI, এক নজরে system (Module 25) |
 | **Performance Co-Pilot (PCP)** 🔴 | RHEL-এর নিজস্ব, Cockpit-এ ইতিহাস দেখায় |
 
 ### কী alert করবেন? (ন্যূনতম)
@@ -309,4 +309,4 @@ sar -u -s 02:00:00 -e 04:00:00        # নির্দিষ্ট সময়
 
 ---
 
-[⬅ পূর্ববর্তী: Security Hardening](20-security-hardening.md) | [Course home](README.md) | [পরবর্তী: Troubleshooting Playbook ➡](22-troubleshooting-playbook.md)
+[⬅ পূর্ববর্তী: Security Hardening](21-security-hardening.md) | [Course home](README.md) | [পরবর্তী: Troubleshooting Playbook ➡](23-troubleshooting-playbook.md)

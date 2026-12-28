@@ -154,7 +154,7 @@ sudo updatedb               # database update
 locate sshd_config
 ```
 
-`find` লাইভ disk খোঁজে (ধীর কিন্তু সঠিক), `locate` database খোঁজে (খুব দ্রুত কিন্তু নতুন file দেখাবে না)। আধুনিক বিকল্প `fd` (Module 24)।
+`find` লাইভ disk খোঁজে (ধীর কিন্তু সঠিক), `locate` database খোঁজে (খুব দ্রুত কিন্তু নতুন file দেখাবে না)। আধুনিক বিকল্প `fd` (Module 25)।
 
 ### অন্যান্য দরকারি command
 

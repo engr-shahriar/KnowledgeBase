@@ -1,6 +1,6 @@
-# Module 24: Modern Admin Toolbox — জনপ্রিয় ও কার্যকর tool
+# Module 25: Modern Admin Toolbox — জনপ্রিয় ও কার্যকর tool
 
-[⬅ পূর্ববর্তী: Bash Scripting](23-bash-scripting-for-admins.md) | [Course home](README.md) | [পরবর্তী: Expert Path ও Cheat Sheet ➡](25-expert-path-and-cheatsheet.md)
+[⬅ পূর্ববর্তী: Bash Scripting](24-bash-scripting-for-admins.md) | [Course home](README.md) | [পরবর্তী: Expert Path ও Cheat Sheet ➡](26-expert-path-and-cheatsheet.md)
 
 **Level:** Intermediate → Advanced · **সময়:** ৪–৫ ঘণ্টা · **Hands-on:** হ্যাঁ
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 24.1 tmux: কখনো কাজ হারাবেন না ⭐
+## 25.1 tmux: কখনো কাজ হারাবেন না ⭐
 
 **কী:** Terminal multiplexer। এক SSH connection-এ অনেক window/pane, আর connection কাটলেও ভেতরের কাজ চলতে থাকে।
 
@@ -48,7 +48,7 @@ tmux kill-session -t work
 
 ---
 
-## 24.2 htop ও btop: সুন্দর top
+## 25.2 htop ও btop: সুন্দর top
 
 ```bash
 htop        # 🟠 htop · 🔴 htop (EPEL)
@@ -61,7 +61,7 @@ htop key: `F2` setup, `F3` খোঁজো, `F4` filter, `F5` tree, `F6` sort, `
 
 ---
 
-## 24.3 ncdu: disk কে খাচ্ছে?
+## 25.3 ncdu: disk কে খাচ্ছে?
 
 ```bash
 sudo ncdu -x /            # -x = এক filesystem
@@ -73,7 +73,7 @@ Arrow দিয়ে folder-এ ঢুকুন, `d` = মুছো (সাব�
 
 ---
 
-## 24.4 আধুনিক CLI প্রতিস্থাপন (Rust/Go যুগ)
+## 25.4 আধুনিক CLI প্রতিস্থাপন (Rust/Go যুগ)
 
 | পুরনো | আধুনিক | কেন ভালো | Package |
 |---|---|---|---|
@@ -94,7 +94,7 @@ Arrow দিয়ে folder-এ ঢুকুন, `d` = মুছো (সাব�
 
 ---
 
-## 24.5 fzf: সবকিছুর জন্য fuzzy search ⭐
+## 25.5 fzf: সবকিছুর জন্য fuzzy search ⭐
 
 ```bash
 sudo apt install fzf    # 🔴 dnf install fzf
@@ -115,7 +115,7 @@ journalctl -u $(systemctl list-units --type=service --no-legend | awk '{print $1
 
 ---
 
-## 24.6 jq ও yq: JSON/YAML-এর sed/awk
+## 25.6 jq ও yq: JSON/YAML-এর sed/awk
 
 ```bash
 sudo apt install jq     # 🔴 dnf install jq
@@ -137,7 +137,7 @@ jq '.items[] | select(.status=="failed") | .name' data.json        # filter
 
 ---
 
-## 24.7 Cockpit: Web UI দিয়ে server পরিচালনা
+## 25.7 Cockpit: Web UI দিয়ে server পরিচালনা
 
 **কী:** Browser থেকে server: performance graph, log, service, storage (LVM, RAID), network, firewall, user, update, terminal, container (Podman), VM।
 
@@ -153,7 +153,7 @@ sudo firewall-cmd --permanent --add-service=cockpit && sudo firewall-cmd --reloa
 
 ---
 
-## 24.8 Ansible: শত server, এক command ⭐
+## 25.8 Ansible: শত server, এক command ⭐
 
 **কী:** Agentless automation (শুধু SSH লাগে)। "কী অবস্থা চাই" YAML-এ লিখুন, Ansible সেটা বাস্তবায়ন করে। **Idempotent:** বারবার চালালেও একই ফল।
 
@@ -187,6 +187,7 @@ ansible web -i inventory.ini -b -m package -a "name=htop state=present"
 
 **Playbook** (`web.yml`) — দুই distro-তেই চলে:
 
+<!-- {% raw %} -->
 ```yaml
 - name: Web server setup
   hosts: web
@@ -222,6 +223,7 @@ ansible web -i inventory.ini -b -m package -a "name=htop state=present"
         name: "Nginx Full"
       when: ansible_os_family == "Debian"
 ```
+<!-- {% endraw %} -->
 
 ```bash
 ansible-playbook -i inventory.ini web.yml --check --diff   # ⭐ dry-run, কী বদলাবে দেখাও
@@ -232,7 +234,7 @@ ansible-playbook -i inventory.ini web.yml
 
 ---
 
-## 24.9 Container: Podman ও Docker (admin-এর দৃষ্টিতে)
+## 25.9 Container: Podman ও Docker (admin-এর দৃষ্টিতে)
 
 | | Docker | Podman |
 |---|---|---|
@@ -277,7 +279,7 @@ sudo systemctl start web          # web.service স্বয়ংক্রি�
 
 ---
 
-## 24.10 আরও কিছু দরকারি tool (এক নজরে)
+## 25.10 আরও কিছু দরকারি tool (এক নজরে)
 
 | Tool | কাজ | উদাহরণ |
 |---|---|---|
@@ -297,7 +299,7 @@ sudo systemctl start web          # web.service স্বয়ংক্রি�
 | `needrestart` / `dnf needs-restarting` | update-এর পরে কী restart লাগবে | Module 10 |
 | `sos report` 🔴 | Red Hat support-এর জন্য পুরো diagnostic সংগ্রহ | `sudo sos report` |
 | `lnav` | log navigator: অনেক log একসাথে, রঙিন, SQL query | `lnav /var/log/` |
-| `Netdata` | real-time dashboard | Module 21 |
+| `Netdata` | real-time dashboard | Module 22 |
 | **Webmin** | পুরনো web admin panel | (Cockpit বেশি আধুনিক) |
 
 ### etckeeper (পরিবর্তনের ইতিহাস) ⭐
@@ -312,7 +314,7 @@ sudo git diff HEAD~1              # শেষ পরিবর্তনে কী
 
 ---
 
-## 24.11 আমার প্রস্তাবিত workstation setup
+## 25.11 আমার প্রস্তাবিত workstation setup
 
 ```bash
 # 🟠 Ubuntu
@@ -348,4 +350,4 @@ sudo dnf install -y tmux htop btop ncdu ripgrep fd-find bat fzf jq tree mtr \
 
 ---
 
-[⬅ পূর্ববর্তী: Bash Scripting](23-bash-scripting-for-admins.md) | [Course home](README.md) | [পরবর্তী: Expert Path ও Cheat Sheet ➡](25-expert-path-and-cheatsheet.md)
+[⬅ পূর্ববর্তী: Bash Scripting](24-bash-scripting-for-admins.md) | [Course home](README.md) | [পরবর্তী: Expert Path ও Cheat Sheet ➡](26-expert-path-and-cheatsheet.md)

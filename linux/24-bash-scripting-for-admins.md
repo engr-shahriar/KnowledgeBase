@@ -1,12 +1,12 @@
-# Module 23: Bash Scripting for Admins
+# Module 24: Bash Scripting for Admins
 
-[⬅ পূর্ববর্তী: Troubleshooting Playbook](22-troubleshooting-playbook.md) | [Course home](README.md) | [পরবর্তী: Modern Admin Toolbox ➡](24-modern-admin-toolbox.md)
+[⬅ পূর্ববর্তী: Troubleshooting Playbook](23-troubleshooting-playbook.md) | [Course home](README.md) | [পরবর্তী: Modern Admin Toolbox ➡](25-modern-admin-toolbox.md)
 
 **Level:** Intermediate → Advanced · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 23.1 প্রথম script ও নিরাপদ শুরু
+## 24.1 প্রথম script ও নিরাপদ শুরু
 
 ```bash
 #!/usr/bin/env bash
@@ -30,7 +30,7 @@ bash -n hello.sh        # শুধু syntax পরীক্ষা
 
 ---
 
-## 23.2 Variable
+## 24.2 Variable
 
 ```bash
 NAME="web01"                 # = এর দুপাশে space নয়!
@@ -68,7 +68,7 @@ export PATH="$PATH:/opt/bin" # child process-ও পাবে
 
 ---
 
-## 23.3 Input ও argument
+## 24.3 Input ও argument
 
 ```bash
 read -rp "Username দিন: " USERNAME
@@ -96,7 +96,7 @@ done
 
 ---
 
-## 23.4 শর্ত (if, case)
+## 24.4 শর্ত (if, case)
 
 ```bash
 if [[ -f /etc/redhat-release ]]; then
@@ -132,7 +132,7 @@ esac
 
 ---
 
-## 23.5 Loop
+## 24.5 Loop
 
 ```bash
 for h in web01 web02 db01; do
@@ -162,7 +162,7 @@ until systemctl is-active --quiet nginx; do sleep 2; done
 
 ---
 
-## 23.6 Function, exit code, error handling
+## 24.6 Function, exit code, error handling
 
 ```bash
 log() { echo "[$(date '+%F %T')] $*" | tee -a /var/log/myscript.log; }
@@ -199,7 +199,7 @@ flock -n 200 || die "ইতিমধ্যে চলছে"
 
 ---
 
-## 23.7 Array
+## 24.7 Array
 
 ```bash
 SERVERS=(web01 web02 db01)
@@ -213,7 +213,7 @@ for svc in "${!PORTS[@]}"; do echo "$svc → ${PORTS[$svc]}"; done
 
 ---
 
-## 23.8 বাস্তব admin script
+## 24.8 বাস্তব admin script
 
 ### ১. Health check (দুই distro-তে চলে)
 
@@ -289,13 +289,13 @@ fi
 
 ---
 
-## 23.9 কখন bash নয়?
+## 24.9 কখন bash নয়?
 
 | পরিস্থিতি | ভালো বিকল্প |
 |---|---|
 | ১০০+ লাইন, জটিল data structure | Python |
 | JSON/YAML/API | Python বা `jq` |
-| অনেক server-এ config management | Ansible (Module 24) |
+| অনেক server-এ config management | Ansible (Module 25) |
 | Idempotent infrastructure | Ansible, Terraform |
 
 ---
@@ -318,4 +318,4 @@ fi
 
 ---
 
-[⬅ পূর্ববর্তী: Troubleshooting Playbook](22-troubleshooting-playbook.md) | [Course home](README.md) | [পরবর্তী: Modern Admin Toolbox ➡](24-modern-admin-toolbox.md)
+[⬅ পূর্ববর্তী: Troubleshooting Playbook](23-troubleshooting-playbook.md) | [Course home](README.md) | [পরবর্তী: Modern Admin Toolbox ➡](25-modern-admin-toolbox.md)

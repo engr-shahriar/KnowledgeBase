@@ -293,7 +293,7 @@ sudo firewall-cmd --reload
 | Main config | `/etc/firewalld/firewalld.conf` (`FirewallBackend=nftables`, `LogDenied=all`) |
 
 `LogDenied=all` দিলে বাতিল হওয়া packet log হয়: `journalctl -k -g "REJECT"`।
-GUI: `firewall-config`, web: **Cockpit** (Module 24)।
+GUI: `firewall-config`, web: **Cockpit** (Module 25)।
 
 ---
 

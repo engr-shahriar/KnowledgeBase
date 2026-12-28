@@ -1,12 +1,12 @@
-# Module 20: Security Hardening — SELinux, AppArmor, fail2ban, auditd
+# Module 21: Security Hardening — SELinux, AppArmor, fail2ban, auditd
 
-[⬅ পূর্ববর্তী: SSH ও Backup](19-ssh-remote-backup.md) | [Course home](README.md) | [পরবর্তী: Log ও Performance Monitoring ➡](21-logs-and-monitoring.md)
+[⬅ পূর্ববর্তী: SSH Key ও PEM](20-ssh-keys-pem-certificates.md) | [Course home](README.md) | [পরবর্তী: Log ও Performance Monitoring ➡](22-logs-and-monitoring.md)
 
 **Level:** Advanced · **সময়:** ৪–৫ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 20.1 নিরাপত্তার স্তর (Defense in Depth)
+## 21.1 নিরাপত্তার স্তর (Defense in Depth)
 
 ```
 ① Network firewall / cloud security group
@@ -23,7 +23,7 @@
 
 ---
 
-## 20.2 DAC বনাম MAC
+## 21.2 DAC বনাম MAC
 
 - **DAC (Discretionary Access Control)** = সাধারণ `rwx` permission। Owner নিজে ঠিক করে, root সব পারে।
 - **MAC (Mandatory Access Control)** = system-এর কেন্দ্রীয় নীতি, যা root-কেও আটকায়।
@@ -40,7 +40,7 @@ nginx হ্যাক হলো? DAC অনুযায়ী nginx user যা 
 
 ---
 
-## 20.3 SELinux in depth 🔴 ⭐
+## 21.3 SELinux in depth 🔴 ⭐
 
 > ⚠️ **সবচেয়ে প্রচলিত ভুল:** "কিছু কাজ করছে না → SELinux বন্ধ করে দাও।" Expert-রা কখনো এটা করে না। এই section শেষে আপনি ঠিক করতে পারবেন, বন্ধ করতে হবে না।
 
@@ -166,7 +166,7 @@ sudo semodule -i mypolicy.pp
 
 ---
 
-## 20.4 AppArmor 🟠
+## 21.4 AppArmor 🟠
 
 ```bash
 sudo aa-status                     # কোন profile কোন mode-এ
@@ -201,7 +201,7 @@ sudo apparmor_parser -r /etc/apparmor.d/usr.sbin.mysqld   # profile reload
 
 ---
 
-## 20.5 fail2ban: brute-force রোধ
+## 21.5 fail2ban: brute-force রোধ
 
 Log পড়ে, বারবার ব্যর্থ login দেখলে সেই IP firewall-এ block করে।
 
@@ -245,7 +245,7 @@ sudo fail2ban-client set sshd unbanip 1.2.3.4    # unban
 
 ---
 
-## 20.6 auditd: কে কী করল?
+## 21.6 auditd: কে কী করল?
 
 Kernel-স্তরের audit: file কে খুলল, কে কোন command চালাল।
 
@@ -273,7 +273,7 @@ sudo aureport -au                                # authentication report
 
 ---
 
-## 20.7 Hardening চেকলিস্ট (production server) ⭐
+## 21.7 Hardening চেকলিস্ট (production server) ⭐
 
 | # | কাজ | Command/জায়গা |
 |---|---|---|
@@ -288,7 +288,7 @@ sudo aureport -au                                # authentication report
 | 9 | Password নীতি, account lockout | `pwquality.conf`, `faillock` (`/etc/security/faillock.conf`) |
 | 10 | sudo log ও least privilege | Module 08 |
 | 11 | kernel hardening sysctl | নিচে |
-| 12 | auditd + কেন্দ্রীয় log | Module 21 |
+| 12 | auditd + কেন্দ্রীয় log | Module 22 |
 | 13 | SUID audit, world-writable file | `find / -perm -4000`, `find / -xdev -perm -0002 -type f` |
 | 14 | Time sync | chrony |
 | 15 | Backup + restore পরীক্ষা | Module 19 |
@@ -353,4 +353,4 @@ openssl s_client -connect example.com:443 -servername example.com </dev/null   #
 
 ---
 
-[⬅ পূর্ববর্তী: SSH ও Backup](19-ssh-remote-backup.md) | [Course home](README.md) | [পরবর্তী: Log ও Performance Monitoring ➡](21-logs-and-monitoring.md)
+[⬅ পূর্ববর্তী: SSH Key ও PEM](20-ssh-keys-pem-certificates.md) | [Course home](README.md) | [পরবর্তী: Log ও Performance Monitoring ➡](22-logs-and-monitoring.md)

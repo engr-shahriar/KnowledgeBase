@@ -202,7 +202,7 @@ sudo chattr -i /etc/resolv.conf   # সরাও
 sudo chattr +a /var/log/audit.log # append-only: শুধু শেষে যোগ করা যাবে
 ```
 
-💡 "root হয়েও file মুছতে পারছি না, Operation not permitted!" — প্রথমে `lsattr` দেখুন। (আরেকটা কারণ হতে পারে SELinux, Module 20।)
+💡 "root হয়েও file মুছতে পারছি না, Operation not permitted!" — প্রথমে `lsattr` দেখুন। (আরেকটা কারণ হতে পারে SELinux, Module 21।)
 
 ---
 
@@ -214,7 +214,7 @@ sudo chattr +a /var/log/audit.log # append-only: শুধু শেষে য�
 4. `getfacl file` — ACL আছে কি?
 5. `lsattr file` — immutable?
 6. `mount | grep noexec` — filesystem `noexec` দিয়ে mount করা? (script চলছে না)
-7. SELinux/AppArmor: `ls -Z`, `ausearch -m avc` (Module 20)
+7. SELinux/AppArmor: `ls -Z`, `ausearch -m avc` (Module 21)
 
 ---
 
