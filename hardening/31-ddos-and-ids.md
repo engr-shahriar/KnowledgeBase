@@ -1,12 +1,12 @@
-# Module 27: DDoS ও IDS: ভিড়ের হামলা ও গোয়েন্দা
+# Module 31: DDoS ও IDS: ভিড়ের হামলা ও গোয়েন্দা
 
-[⬅ পূর্ববর্তী: File Integrity, Rootkit ও Wazuh](26-integrity-malware-wazuh.md) | [Course home](README.md) | [পরবর্তী: Backup ও Ransomware ➡](28-backup-ransomware.md)
+[⬅ পূর্ববর্তী: File Integrity, Rootkit ও Wazuh](30-integrity-malware-wazuh.md) | [Course home](README.md) | [পরবর্তী: Backup ও Ransomware ➡](32-backup-ransomware.md)
 
 **Level:** Expert · **সময়:** ৩ ঘণ্টা · **Hands-on:** আংশিক
 
 ---
 
-## 27.1 DDoS কী?
+## 31.1 DDoS কী?
 
 একটা দোকানে ১০,০০০ লোক পাঠানো হলো যারা কিছুই কিনবে না, শুধু দরজায় ভিড় করবে। আসল ক্রেতা ঢুকতেই পারে না।
 
@@ -20,7 +20,7 @@
 
 ---
 
-## 27.2 Server-এ যা করা যায়
+## 31.2 Server-এ যা করা যায়
 
 **১. Kernel**
 
@@ -48,13 +48,13 @@ tcp dport { 80, 443 } ct state new add @syn_rate { ip saddr limit rate over 50/s
 
 এই দুটো `accept`-এর **আগে** বসবে।
 
-**৩. nginx** rate limit ও timeout (Module 22), আর **cache**: প্রতিবার রান্না না করে তৈরি খাবার দেওয়া।
+**৩. nginx** rate limit ও timeout (Module 26), আর **cache**: প্রতিবার রান্না না করে তৈরি খাবার দেওয়া।
 
 **৪. CDN-এর পেছনে থাকলে** 443 শুধু CDN-এর IP থেকে।
 
 ---
 
-## 27.3 হামলা চলছে! প্রথম ১০ মিনিট
+## 31.3 হামলা চলছে! প্রথম ১০ মিনিট
 
 ```bash
 # কে সবচেয়ে বেশি connection খুলেছে
@@ -78,7 +78,7 @@ sysctl net.netfilter.nf_conntrack_count net.netfilter.nf_conntrack_max
 
 ---
 
-## 27.4 আপনিও যেন অস্ত্র না হন
+## 31.4 আপনিও যেন অস্ত্র না হন
 
 খোলা DNS resolver, NTP, Memcached (11211/udp) দিয়ে hacker অন্যকে মারে, আপনার IP থেকে। বাইরে থেকে পরীক্ষা:
 
@@ -89,7 +89,7 @@ sudo nmap -Pn -sU -p 53,123,161,389,1900,11211 198.51.100.20
 
 ---
 
-## 27.5 IDS/IPS: চিঠি পড়া গোয়েন্দা
+## 31.5 IDS/IPS: চিঠি পড়া গোয়েন্দা
 
 | | কাজ |
 |---|---|
@@ -119,7 +119,7 @@ Alert পড়া সহজ করতে: `jq 'select(.event_type=="alert") | {
 
 ---
 
-## 27.6 Load test: নিজের সীমা জানুন
+## 31.6 Load test: নিজের সীমা জানুন
 
 নিজের staging server-এ (provider-এর নিয়ম মেনে):
 
@@ -141,10 +141,10 @@ ab -n 2000 -c 50 https://staging.example.com/
 
 ## 🧪 Practice
 
-1. netlab-এ 27.2-এর দুই নিয়ম যোগ করে (সংখ্যা ছোট করে, যেমন ৩) hacker দিয়ে একসাথে ৫টা connection খুলুন।
+1. netlab-এ 31.2-এর দুই নিয়ম যোগ করে (সংখ্যা ছোট করে, যেমন ৩) hacker দিয়ে একসাথে ৫টা connection খুলুন।
 2. নিজের server-এর জন্য এক পাতার "DDoS হলে" কাগজ বানান: ফোন নম্বর, login, ধাপ।
 3. VM-এ Suricata বসিয়ে testmynids alert ধরুন।
 
 ---
 
-[⬅ পূর্ববর্তী: File Integrity, Rootkit ও Wazuh](26-integrity-malware-wazuh.md) | [Course home](README.md) | [পরবর্তী: Backup ও Ransomware ➡](28-backup-ransomware.md)
+[⬅ পূর্ববর্তী: File Integrity, Rootkit ও Wazuh](30-integrity-malware-wazuh.md) | [Course home](README.md) | [পরবর্তী: Backup ও Ransomware ➡](32-backup-ransomware.md)

@@ -55,6 +55,7 @@ down() {
 
 reset() {  # শুধু server-এর firewall খালি করে
   ip netns exec hl-server nft flush ruleset
+  if command -v ipset >/dev/null; then ip netns exec hl-server ipset destroy 2>/dev/null || true; fi
   echo "hl-server-এর firewall খালি (সব খোলা)।"
 }
 

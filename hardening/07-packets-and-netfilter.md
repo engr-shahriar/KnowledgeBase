@@ -153,7 +153,7 @@ DROP আপনাকে "অদৃশ্য" করে না: একটা port
 ## 07.6 নিয়মের তিন সূত্র ⭐⭐
 
 **সূত্র ১: উপর থেকে নিচে, প্রথম মিলেই শেষ।**
-(ufw আর iptables-এ সত্যি। nftables-এ `drop` চূড়ান্ত, কিন্তু `accept` শুধু সেই table-এর জন্য; Module 15।)
+(ufw আর iptables-এ সত্যি। nftables-এ `drop` চূড়ান্ত, কিন্তু `accept` শুধু সেই table-এর জন্য; Module 17।)
 
 ```
 ১. office থেকে 22 → ACCEPT

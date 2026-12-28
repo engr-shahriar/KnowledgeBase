@@ -1,12 +1,12 @@
-# Module 30: Incident Response: "Hack হয়েছে!" এখন কী?
+# Module 34: Incident Response: "Hack হয়েছে!" এখন কী?
 
-[⬅ পূর্ববর্তী: CIS Benchmark, OpenSCAP ও Ansible](29-compliance-ansible.md) | [Course home](README.md) | [পরবর্তী: Master Checklist ➡](31-step-by-step-checklist.md)
+[⬅ পূর্ববর্তী: CIS Benchmark, OpenSCAP ও Ansible](33-compliance-ansible.md) | [Course home](README.md) | [পরবর্তী: Master Checklist ➡](35-step-by-step-checklist.md)
 
 **Level:** Expert · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ (মহড়া)
 
 ---
 
-## 30.1 প্রথম নিয়ম: ঘাবড়াবেন না, reboot দেবেন না
+## 34.1 প্রথম নিয়ম: ঘাবড়াবেন না, reboot দেবেন না
 
 আগুন লাগলে দৌড়াদৌড়ি নয়, মহড়ায় শেখা ধাপ। **Reboot দিলে memory-র সব প্রমাণ মুছে যায়।** সাথে সাথে file মুছবেন না: প্রমাণ নষ্ট, আর hacker সাবধান।
 
@@ -19,7 +19,7 @@
 
 ---
 
-## 30.2 ① প্রস্তুতি: আজই লিখুন
+## 34.2 ① প্রস্তুতি: আজই লিখুন
 
 এক পাতার কাগজ, **ছাপিয়ে** রাখুন:
 
@@ -31,7 +31,7 @@
 
 ---
 
-## 30.3 ② সত্যিই hack? লক্ষণ
+## 34.3 ② সত্যিই hack? লক্ষণ
 
 | লক্ষণ | সম্ভাবনা |
 |---|---|
@@ -44,7 +44,7 @@
 
 ---
 
-## 30.4 প্রমাণ সংগ্রহ (কম ছোঁয়ায়) ⭐
+## 34.4 প্রমাণ সংগ্রহ (কম ছোঁয়ায়) ⭐
 
 ক্রম: যা আগে মুছে যায় তা আগে। Memory → network → process → disk।
 
@@ -76,7 +76,7 @@ VM হলে সেরা উপায়: hosting panel থেকে **disk sna
 
 ---
 
-## 30.5 ③ আটকানো
+## 34.5 ③ আটকানো
 
 Server বন্ধ না করে **দ্বীপ** বানান: শুধু আপনার IP ঢুকতে পারবে, কিছু বের হবে না।
 
@@ -98,7 +98,7 @@ EOF
 
 ---
 
-## 30.6 ঢুকল কীভাবে? থাকল কীভাবে?
+## 34.6 ঢুকল কীভাবে? থাকল কীভাবে?
 
 ```bash
 # সফল login
@@ -126,12 +126,12 @@ ausearch -k identity -i; ausearch -k cron -i; ausearch -k systemd -i
 
 ---
 
-## 30.7 ④–⑤ নির্মূল ও ফেরা
+## 34.7 ④–⑤ নির্মূল ও ফেরা
 
 ⭐ Hacker root পেয়ে থাকলে "পরিষ্কার" করার চেষ্টা করবেন না। কয়টা backdoor রেখেছে কেউ জানে না। **নতুন server বানান:**
 
 1. নতুন OS, পুরো update
-2. এই course-এর hardening (Module 31)
+2. এই course-এর hardening (Module 35)
 3. **ঢোকার পথটা বন্ধ** (patch, password বন্ধ...)
 4. App code Git থেকে, hacked server থেকে নয়
 5. Data backup থেকে, hack-এর **আগের** তারিখের
@@ -140,7 +140,7 @@ ausearch -k identity -i; ausearch -k cron -i; ausearch -k systemd -i
 
 ---
 
-## 30.8 ⑥ শেখা (কাউকে দোষ নয়)
+## 34.8 ⑥ শেখা (কাউকে দোষ নয়)
 
 এক সপ্তাহের মধ্যে এক পাতা: কী হলো, কখন জানলাম, কেন আগে জানিনি, কোন ৩টা বদল করলে আর হবে না, কে কবে করবে।
 
@@ -148,7 +148,7 @@ ausearch -k identity -i; ausearch -k cron -i; ausearch -k systemd -i
 
 ---
 
-## 30.9 মহড়া (Tabletop)
+## 34.9 মহড়া (Tabletop)
 
 তিন মাসে একবার, চা খেতে খেতে: *"এখন রাত ২টা। Hosting mail দিয়েছে, আপনার server থেকে হামলা হচ্ছে। প্রথম ১৫ মিনিটে কে কী করবে?"* কোথায় আটকালেন, সেটাই কালকের কাজ।
 
@@ -164,10 +164,10 @@ ausearch -k identity -i; ausearch -k cron -i; ausearch -k systemd -i
 
 ## 🧪 Practice
 
-1. VM-এ নিজেই "hacker" হোন: অচেনা user, একটা cron, `/dev/shm`-এ চলমান `sleep`-এর কপি রাখুন। একদিন পর (বা বন্ধুকে দিয়ে) 30.4–30.6 দিয়ে সব খুঁজুন।
+1. VM-এ নিজেই "hacker" হোন: অচেনা user, একটা cron, `/dev/shm`-এ চলমান `sleep`-এর কপি রাখুন। একদিন পর (বা বন্ধুকে দিয়ে) 34.4–34.6 দিয়ে সব খুঁজুন।
 2. নিজের এক পাতার যোগাযোগ-কাগজ ছাপান।
 3. netlab-এ quarantine বসিয়ে `test` চালান।
 
 ---
 
-[⬅ পূর্ববর্তী: CIS Benchmark, OpenSCAP ও Ansible](29-compliance-ansible.md) | [Course home](README.md) | [পরবর্তী: Master Checklist ➡](31-step-by-step-checklist.md)
+[⬅ পূর্ববর্তী: CIS Benchmark, OpenSCAP ও Ansible](33-compliance-ansible.md) | [Course home](README.md) | [পরবর্তী: Master Checklist ➡](35-step-by-step-checklist.md)

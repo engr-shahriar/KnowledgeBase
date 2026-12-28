@@ -95,7 +95,7 @@ sudo faillock --user rahim
 sudo faillock --user rahim --reset
 ```
 
-🟠 Debian/Ubuntu-তে `pam_faillock` আলাদা করে PAM-এ যোগ করতে হয়। ⚠️ PAM file ভুল হলে **কেউই** login করতে পারে না। তাই: root shell একটা খোলা রাখুন, VM-এ আগে পরীক্ষা করুন। শুধু SSH key ব্যবহার করলে আর fail2ban থাকলে (Module 17) অনেক server-এ এটা না করলেও চলে।
+🟠 Debian/Ubuntu-তে `pam_faillock` আলাদা করে PAM-এ যোগ করতে হয়। ⚠️ PAM file ভুল হলে **কেউই** login করতে পারে না। তাই: root shell একটা খোলা রাখুন, VM-এ আগে পরীক্ষা করুন। শুধু SSH key ব্যবহার করলে আর fail2ban থাকলে (Module 21) অনেক server-এ এটা না করলেও চলে।
 
 ⚠️ `unlock_time = 0` (চিরকাল তালা) দেবেন না। Hacker ইচ্ছা করে ভুল password দিয়ে আপনাকেই বের করে রাখবে।
 

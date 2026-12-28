@@ -1,12 +1,12 @@
-# Module 25: Logging ও auditd: CCTV বসানো
+# Module 29: Logging ও auditd: CCTV বসানো
 
-[⬅ পূর্ববর্তী: Container Hardening](24-container-hardening.md) | [Course home](README.md) | [পরবর্তী: File Integrity, Rootkit ও Wazuh ➡](26-integrity-malware-wazuh.md)
+[⬅ পূর্ববর্তী: Container Hardening](28-container-hardening.md) | [Course home](README.md) | [পরবর্তী: File Integrity, Rootkit ও Wazuh ➡](30-integrity-malware-wazuh.md)
 
 **Level:** Advanced · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 25.1 Log ছাড়া আপনি অন্ধ
+## 29.1 Log ছাড়া আপনি অন্ধ
 
 চুরি হয়েছে, CCTV নেই: কে, কখন, কোন দরজা দিয়ে, কী নিয়েছে, কিছুই জানা যাবে না।
 
@@ -20,7 +20,7 @@
 
 ---
 
-## 25.2 Journal যেন হারিয়ে না যায়
+## 29.2 Journal যেন হারিয়ে না যায়
 
 `/etc/systemd/journald.conf.d/keep.conf`:
 
@@ -52,7 +52,7 @@ sudo journalctl -p err -b                      # এই boot-এর সব error
 
 ---
 
-## 25.3 auditd: kernel-এর ডায়েরি ⭐
+## 29.3 auditd: kernel-এর ডায়েরি ⭐
 
 সাধারণ log program নিজে লেখে (মিথ্যা বলতে পারে)। auditd লেখে **kernel**: কে কোন file ছুঁল, কোন command চালাল।
 
@@ -86,7 +86,7 @@ sudo auditctl -l
 
 ---
 
-## 25.4 ডায়েরি পড়া
+## 29.4 ডায়েরি পড়া
 
 ```bash
 sudo ausearch -k identity -i --start today
@@ -108,7 +108,7 @@ sudo aureport -x --summary          # কোন program কতবার
 
 ---
 
-## 25.5 Log বাইরে পাঠান ⭐⭐
+## 29.5 Log বাইরে পাঠান ⭐⭐
 
 Hacker root পেলে প্রথমেই CCTV-র ফুটেজ মোছে। তাই log সাথে সাথে **অন্য machine**-এ:
 
@@ -134,12 +134,12 @@ logger "remote log test"            # ওপাশে এল?
 | বিকল্প | কখন |
 |---|---|
 | Grafana Loki + Alloy | হালকা, Grafana থাকলে |
-| Wazuh | Log + হামলা শনাক্ত (Module 26) |
+| Wazuh | Log + হামলা শনাক্ত (Module 30) |
 | Cloud (CloudWatch ইত্যাদি) | Cloud server |
 
 ---
 
-## 25.6 দেখার অভ্যাস না থাকলে CCTV বৃথা
+## 29.6 দেখার অভ্যাস না থাকলে CCTV বৃথা
 
 যে ৭টা ঘটনায় **সাথে সাথে** জানতে চান:
 
@@ -166,7 +166,7 @@ exit 0
 
 ---
 
-## 25.7 ঘড়ি ঠিক তো?
+## 29.7 ঘড়ি ঠিক তো?
 
 পাঁচ server-এর ঘড়ি পাঁচ রকম হলে ঘটনার ক্রম মেলানো অসম্ভব।
 
@@ -195,4 +195,4 @@ Ubuntu 26.04-এ chrony default এবং NTS (সিলমোহর দেও�
 
 ---
 
-[⬅ পূর্ববর্তী: Container Hardening](24-container-hardening.md) | [Course home](README.md) | [পরবর্তী: File Integrity, Rootkit ও Wazuh ➡](26-integrity-malware-wazuh.md)
+[⬅ পূর্ববর্তী: Container Hardening](28-container-hardening.md) | [Course home](README.md) | [পরবর্তী: File Integrity, Rootkit ও Wazuh ➡](30-integrity-malware-wazuh.md)

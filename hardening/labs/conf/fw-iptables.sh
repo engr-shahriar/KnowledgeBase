@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# পূর্ণ iptables firewall (IPv4 + IPv6)। ব্যাখ্যা: Module 11।
+# পূর্ণ iptables firewall (IPv4 + IPv6)। ব্যাখ্যা: Module 12।
 # OFFICE4/OFFICE6 আপনার নিজের IP দিয়ে বদলান, নইলে নিজেই আটকে যাবেন!
 set -euo pipefail
 OFFICE4=${OFFICE4:-198.51.100.10}

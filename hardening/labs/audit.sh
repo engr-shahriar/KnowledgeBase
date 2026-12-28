@@ -54,22 +54,22 @@ if have sshd && conf=$(sshd -T 2>/dev/null) && [ -n "$conf" ]; then
   want maxauthtries '[1-4]' "MaxAuthTries 3"
 else info "sshd পাওয়া যায়নি বা config পড়া গেল না (sudo sshd -t দেখুন)"; fi
 
-head_ "4. Firewall (Module 07-16)"
+head_ "4. Firewall (Module 07-20)"
 rules=$(have nft && nft list ruleset 2>/dev/null)
 if grep -q 'hook input.*policy drop' <<<"$rules"; then pass "INPUT-এর default: drop"
 elif active firewalld; then pass "firewalld চালু (zone দেখুন: firewall-cmd --list-all)"
 elif have iptables && iptables -S INPUT 2>/dev/null | grep -Eq '^-P INPUT DROP|^-A INPUT -j (DROP|REJECT)'; then pass "iptables INPUT default বন্ধ"
-else fail "আগত traffic-এর default নীতি 'বন্ধ' নয়" "Module 08 (ufw), 11 (iptables) বা 14 (nftables)"; fi
+else fail "আগত traffic-এর default নীতি 'বন্ধ' নয়" "Module 08 (ufw), 12 (iptables) বা 16 (nftables)"; fi
 if [ -d /proc/sys/net/ipv6 ] && have ip6tables && ! grep -Eq 'table (inet|ip6) ' <<<"$rules"; then
   warn "IPv6 চালু, কিন্তু তার কোনো firewall rule নেই" "IPv4 দরজা বন্ধ, IPv6 জানালা খোলা! Module 12"
 fi
 echo "  বাইরের দিকে খোলা port (127.x ও ::1 বাদে):"
 ss -H -tulpn 2>/dev/null | awk '$5 !~ /^(127\.|\[::1\]|\[::ffff:127)/{n=split($5,a,":"); print "     " $1 "/" a[n] "  " $5 "  " $7}' | sort -u
 if ss -H -tln 2>/dev/null | awk '{print $4}' | grep -v -E '^(127\.|\[::1\])' | grep -Eq ':(3306|5432|6379|27017|9200|11211|2375)$'; then
-  fail "Database/cache/Docker API সব interface-এ শুনছে" "bind 127.0.0.1 বা private IP করুন (Module 22)"
+  fail "Database/cache/Docker API সব interface-এ শুনছে" "bind 127.0.0.1 বা private IP করুন (Module 26)"
 else pass "পরিচিত database port বাইরের interface-এ নেই"; fi
 
-head_ "5. Kernel (Module 19)"
+head_ "5. Kernel (Module 23)"
 sc() {  # sc <key> <regex>
   local f="/proc/sys/${1//.//}" v
   [ -r "$f" ] || { info "$1 এই kernel-এ নেই"; return; }
@@ -87,7 +87,7 @@ sc kernel.unprivileged_bpf_disabled '[12]'
 sc fs.suid_dumpable 0
 [ "$(cat /proc/sys/net/ipv4/ip_forward)" = 1 ] && info "ip_forward = 1 (router, VPN বা Docker হলে স্বাভাবিক)"
 
-head_ "6. File (Module 20)"
+head_ "6. File (Module 24)"
 x=$(find / -xdev -type d -perm -0002 ! -perm -1000 -print 2>/dev/null | head -5 | xargs)
 [ -z "$x" ] && pass "sticky bit ছাড়া world-writable folder নেই" || fail "সবাই লিখতে পারে: $x" "chmod o-w বা chmod +t"
 x=$(find /etc -xdev -type f -perm -0002 -print 2>/dev/null | head -5 | xargs)
@@ -96,17 +96,17 @@ x=$(find /usr/local /opt /home /tmp /var /srv -xdev -type f -perm /6000 -print 2
 [ -z "$x" ] && pass "অস্বাভাবিক জায়গায় SUID/SGID file নেই" || warn "SUID/SGID: $x" "চেনা না হলে তদন্ত করুন"
 if have findmnt; then
   o=$(findmnt -no OPTIONS /tmp 2>/dev/null)
-  [[ $o == *nosuid* && $o == *nodev* ]] && pass "/tmp আলাদা, nosuid,nodev" || warn "/tmp nosuid,nodev নয়" "Module 20"
+  [[ $o == *nosuid* && $o == *nodev* ]] && pass "/tmp আলাদা, nosuid,nodev" || warn "/tmp nosuid,nodev নয়" "Module 24"
 fi
 
-head_ "7. পাহারা ও log (Module 17, 21, 25, 26)"
-if active fail2ban || active crowdsec; then pass "fail2ban/crowdsec চালু"; else warn "Brute-force পাহারা নেই" "Module 17"; fi
-active auditd && pass "auditd চালু" || warn "auditd চালু নয়" "Module 25"
-if have getenforce; then [ "$(getenforce)" = Enforcing ] && pass "SELinux enforcing" || fail "SELinux $(getenforce)" "Module 21"
+head_ "7. পাহারা ও log (Module 21, 25, 29, 30)"
+if active fail2ban || active crowdsec; then pass "fail2ban/crowdsec চালু"; else warn "Brute-force পাহারা নেই" "Module 21"; fi
+active auditd && pass "auditd চালু" || warn "auditd চালু নয়" "Module 29"
+if have getenforce; then [ "$(getenforce)" = Enforcing ] && pass "SELinux enforcing" || fail "SELinux $(getenforce)" "Module 25"
 elif have aa-enabled && [ "$(aa-enabled 2>/dev/null)" = Yes ]; then pass "AppArmor চালু"
-else warn "SELinux/AppArmor চালু নয়" "Module 21"; fi
+else warn "SELinux/AppArmor চালু নয়" "Module 25"; fi
 [ -d /var/log/journal ] && pass "journal disk-এ থাকে" || warn "journal শুধু RAM-এ, reboot-এ হারাবে" "sudo mkdir -p /var/log/journal && sudo systemctl restart systemd-journald"
-if have aide; then pass "AIDE install আছে"; else warn "File integrity checker নেই" "Module 26"; fi
+if have aide; then pass "AIDE install আছে"; else warn "File integrity checker নেই" "Module 30"; fi
 if have timedatectl && [ "$(timedatectl show -p NTPSynchronized --value 2>/dev/null)" = yes ]; then pass "ঘড়ি sync করা"; else warn "ঘড়ির sync নিশ্চিত নয়" "chrony চালু করুন, ভুল সময়ে log অর্থহীন"; fi
 
 T=$((P + W + F))

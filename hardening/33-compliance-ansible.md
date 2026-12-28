@@ -1,12 +1,12 @@
-# Module 29: CIS Benchmark, OpenSCAP ও Ansible: ১০০ server এক নিয়মে
+# Module 33: CIS Benchmark, OpenSCAP ও Ansible: ১০০ server এক নিয়মে
 
-[⬅ পূর্ববর্তী: Backup ও Ransomware](28-backup-ransomware.md) | [Course home](README.md) | [পরবর্তী: Incident Response ➡](30-incident-response.md)
+[⬅ পূর্ববর্তী: Backup ও Ransomware](32-backup-ransomware.md) | [Course home](README.md) | [পরবর্তী: Incident Response ➡](34-incident-response.md)
 
 **Level:** Expert · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 29.1 হাতে করলে যা হয়
+## 33.1 হাতে করলে যা হয়
 
 একটা server হাতে শক্ত করলেন। ২০টা? কোনোটায় একটা ধাপ বাদ যাবেই। আর ছয় মাস পর কেউ "একটু পরীক্ষা করতে" কিছু খুলে রেখে যাবে (**drift**)।
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 29.2 CIS Benchmark: দুনিয়ার সম্মিলিত checklist
+## 33.2 CIS Benchmark: দুনিয়ার সম্মিলিত checklist
 
 [CIS](https://www.cisecurity.org/cis-benchmarks) প্রতিটা OS-এর জন্য কয়েকশ পাতার নিয়ম ছাপে, free PDF।
 
@@ -29,7 +29,7 @@
 
 ---
 
-## 29.3 স্বয়ংক্রিয় যাচাই
+## 33.3 স্বয়ংক্রিয় যাচাই
 
 🔴 **OpenSCAP**
 
@@ -59,7 +59,7 @@ sudo usg audit cis_level1_server
 
 ---
 
-## 29.4 Ansible দিয়ে hardening ⭐
+## 33.4 Ansible দিয়ে hardening ⭐
 
 পুরো playbook: [`labs/ansible/hardening.yml`](labs/ansible/hardening.yml)। একটা অংশ ভেঙে:
 
@@ -98,13 +98,13 @@ ansible-playbook -i inventory.ini hardening.yml                   # প্রয
 
 ---
 
-## 29.5 Golden image: জন্ম থেকেই শক্ত
+## 33.5 Golden image: জন্ম থেকেই শক্ত
 
 প্রতিবার নতুন server শক্ত না করে, একবার শক্ত image বানান (Packer + Ansible), সব server সেখান থেকে। Patch মানে নতুন image, পুরনোটা ফেলে দেওয়া (**immutable infrastructure**)। কেউ hack করলেও পরের deploy-এ মুছে যায়।
 
 ---
 
-## 29.6 CI-তে পরীক্ষা
+## 33.6 CI-তে পরীক্ষা
 
 Firewall config Git-এ থাকলে push-এর আগেই ভুল ধরুন:
 
@@ -125,7 +125,7 @@ jobs:
 
 ---
 
-## 29.7 প্রমাণ রাখা
+## 33.7 প্রমাণ রাখা
 
 | কী | কত ঘন ঘন |
 |---|---|
@@ -155,4 +155,4 @@ ISO 27001, PCI DSS, SOC 2: সব auditor মূলত এই প্রমাণ
 
 ---
 
-[⬅ পূর্ববর্তী: Backup ও Ransomware](28-backup-ransomware.md) | [Course home](README.md) | [পরবর্তী: Incident Response ➡](30-incident-response.md)
+[⬅ পূর্ববর্তী: Backup ও Ransomware](32-backup-ransomware.md) | [Course home](README.md) | [পরবর্তী: Incident Response ➡](34-incident-response.md)

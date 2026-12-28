@@ -11,7 +11,7 @@
 2. **ক্রমানুসারে এগোন।** Firewall-এ যাওয়ার আগে [Module 07](07-packets-and-netfilter.md) অবশ্যই।
 3. **টাইপ করে শিখুন**, অন্তত প্রথমবার।
 4. **netlab** চালান: এক machine-এর ভেতরে hacker, office, server ও database। এখানে firewall ভাঙলে কিছুই হয় না।
-5. হাতে নতুন server আছে, সময় কম? সোজা **[Module 31](31-step-by-step-checklist.md)**। আটকে গেছেন? **[Module 32](32-troubleshooting-cheatsheet.md)**।
+5. হাতে নতুন server আছে, সময় কম? সোজা **[Module 35](35-step-by-step-checklist.md)**। আটকে গেছেন? **[Module 36](36-troubleshooting-cheatsheet.md)**।
 6. Linux একদম নতুন হলে আগে [Linux course](../linux/README.md)-এর Beginner অংশ।
 
 ### চিহ্নগুলোর মানে
@@ -44,51 +44,55 @@
 | 06 | [SSH Hardening: সদর দরজার তালা](06-ssh-hardening.md) | Key, প্রতিটি sshd option, নিরাপদ প্রয়োগ, 2FA, post-quantum |
 | 07 | [Packet, Port ও Netfilter: Firewall-এর ভেতরের গল্প](07-packets-and-netfilter.md) | Packet, TCP handshake, ৫টা hook, conntrack, ৬ ধাপের কঙ্কাল |
 
-### Level 2: Firewall (ufw → iptables → nftables, গভীরে)
+### Level 2: Firewall (ufw → iptables → ipset → nftables → firewalld, গভীরে)
 
 | # | Module | যা শিখবেন |
 |---|---|---|
 | 08 | [UFW Basics: সহজ ভাষার দারোয়ান](08-ufw-basics.md) | প্রথম firewall ৫ command-এ, ক্রমের ফাঁদ, limit |
 | 09 | [UFW in Depth: ভেতরের কলকব্জা](09-ufw-in-depth.md) | before.rules, app profile, log পড়া, egress, NAT, Docker-এর ফুটো |
 | 10 | [iptables Basics: প্রতিটি অক্ষর ভেঙে ভেঙে](10-iptables-basics.md) | Table, chain, rule; প্রতিটি অক্ষরের মানে; -F-এর বিপদ |
-| 11 | [iptables দিয়ে পূর্ণ Server Firewall](11-iptables-server-firewall.md) | এক এক লাইনে পূর্ণ firewall, iptables-restore, IPv6, persist |
-| 12 | [iptables Advanced: Rate limit, ipset, NAT ও Trace](12-iptables-advanced.md) | hashlimit, connlimit, ipset, NAT, egress, TRACE |
-| 13 | [nftables Basics: নতুন ভাষা, পরিষ্কার চিন্তা](13-nftables-basics.md) | table/chain/rule, handle, শর্তের অভিধান, iptables অনুবাদ |
-| 14 | [nftables দিয়ে পূর্ণ Server Firewall](14-nftables-server-firewall.md) | পূর্ণ config file লাইন ধরে, set, vmap, SSH পাহারা |
-| 15 | [nftables Advanced: Map, Trap, NAT, Synproxy ও Trace](15-nftables-advanced.md) | Verdict map, port-scan ফাঁদ, NAT, synproxy, monitor trace |
-| 16 | [Firewall বাছাই, Docker, Cloud ও Troubleshooting](16-firewall-choice-docker-cloud.md) | কোনটা নেব, firewalld, DOCKER-USER, cloud, ৫ প্রশ্নের debug |
+| 11 | [iptables-এর ৫ Table ও ৫ Chain: filter, nat, mangle, raw, security](11-iptables-tables-and-chains.md) | filter, nat, mangle, raw, security: কেন, কখন, কীভাবে; packet-এর আসল পথ, MARK, TCPMSS, notrack |
+| 12 | [iptables দিয়ে পূর্ণ Server Firewall](12-iptables-server-firewall.md) | এক এক লাইনে পূর্ণ firewall, iptables-restore, IPv6, persist |
+| 13 | [iptables Advanced: Rate limit, ipset, NAT ও Trace](13-iptables-advanced.md) | hashlimit, connlimit, NAT, egress, TRACE |
+| 14 | [ipset গভীরে: হাজার ঠিকানা, এক নিয়ম](14-ipset.md) | সব ধরনের set, timeout, auto-ban, swap, persist, ufw/firewalld/Docker-এর সাথে |
+| 15 | [nftables Basics: নতুন ভাষা, পরিষ্কার চিন্তা](15-nftables-basics.md) | table/chain/rule, handle, শর্তের অভিধান, iptables অনুবাদ |
+| 16 | [nftables দিয়ে পূর্ণ Server Firewall](16-nftables-server-firewall.md) | পূর্ণ config file লাইন ধরে, set, vmap, SSH পাহারা |
+| 17 | [nftables Advanced: Map, Trap, NAT, Synproxy ও Trace](17-nftables-advanced.md) | Verdict map, port-scan ফাঁদ, NAT, synproxy, monitor trace |
+| 18 | [Install থেকে Uninstall: পাঁচ Tool-এর পূর্ণ জীবনচক্র](18-firewall-lifecycle.md) | পাঁচ tool-এর install, enable, persist, disable, uninstall; নিরাপদ বদল |
+| 19 | [তুলনা ও সিদ্ধান্ত: ipset, iptables, firewalld, nftables, ufw](19-firewall-comparison.md) | ভালো, মন্দ, কখন, কেন; সিদ্ধান্তের গাছ, ১০ পরিস্থিতি |
+| 20 | [firewalld, Docker, Cloud ও Troubleshooting](20-firewall-choice-docker-cloud.md) | firewalld zone, DOCKER-USER, cloud, ৫ প্রশ্নের debug |
 
 ### Level 3: Advanced (Host, app ও access শক্ত করা)
 
 | # | Module | যা শিখবেন |
 |---|---|---|
-| 17 | [fail2ban ও CrowdSec: বারবার ভুল চাবি ঘোরালে বিদায়](17-fail2ban-crowdsec.md) | Jail, নিজের filter, recidive, CrowdSec bouncer |
-| 18 | [Service কমানো ও systemd Sandbox](18-services-systemd-sandbox.md) | disable/mask, systemd খাঁচা (9.4 → 1.6), capability |
-| 19 | [Kernel Hardening: sysctl-এর প্রতিটা বোতাম](19-kernel-sysctl.md) | প্রতিটি sysctl-এর কারণ, module বন্ধ, lockdown |
-| 20 | [File, Permission, Mount ও Encryption](20-files-permissions-encryption.md) | SUID খোঁজা, mount option, secret, LUKS |
-| 21 | [SELinux ও AppArmor: ঘরের ভেতরের তালা](21-selinux-apparmor.md) | Profile বানানো, SELinux-এর ৪ সমস্যা ও ওষুধ |
-| 22 | [Web Server, TLS ও Database: খোলা দরজাগুলো শক্ত করা](22-web-tls-database.md) | nginx, TLS, WAF, rate limit, database লুকানো |
-| 23 | [VPN, Bastion ও Zero Trust: SSH-কে অদৃশ্য করা](23-vpn-bastion-zero-trust.md) | WireGuard, ProxyJump, SSH certificate, zero trust |
-| 24 | [Container Hardening: Docker ও Podman](24-container-hardening.md) | নিরাপদ docker run, compose, image, rootless |
+| 21 | [fail2ban ও CrowdSec: বারবার ভুল চাবি ঘোরালে বিদায়](21-fail2ban-crowdsec.md) | Jail, নিজের filter, recidive, CrowdSec bouncer |
+| 22 | [Service কমানো ও systemd Sandbox](22-services-systemd-sandbox.md) | disable/mask, systemd খাঁচা (9.4 → 1.6), capability |
+| 23 | [Kernel Hardening: sysctl-এর প্রতিটা বোতাম](23-kernel-sysctl.md) | প্রতিটি sysctl-এর কারণ, module বন্ধ, lockdown |
+| 24 | [File, Permission, Mount ও Encryption](24-files-permissions-encryption.md) | SUID খোঁজা, mount option, secret, LUKS |
+| 25 | [SELinux ও AppArmor: ঘরের ভেতরের তালা](25-selinux-apparmor.md) | Profile বানানো, SELinux-এর ৪ সমস্যা ও ওষুধ |
+| 26 | [Web Server, TLS ও Database: খোলা দরজাগুলো শক্ত করা](26-web-tls-database.md) | nginx, TLS, WAF, rate limit, database লুকানো |
+| 27 | [VPN, Bastion ও Zero Trust: SSH-কে অদৃশ্য করা](27-vpn-bastion-zero-trust.md) | WireGuard, ProxyJump, SSH certificate, zero trust |
+| 28 | [Container Hardening: Docker ও Podman](28-container-hardening.md) | নিরাপদ docker run, compose, image, rootless |
 
 ### Level 4: Expert (ধরা, সামলানো, ফেরা)
 
 | # | Module | যা শিখবেন |
 |---|---|---|
-| 25 | [Logging ও auditd: CCTV বসানো](25-logging-auditd.md) | journald, auditd নিয়ম, remote log, login alert |
-| 26 | [File Integrity, Rootkit ও Wazuh: কে কী বদলাল?](26-integrity-malware-wazuh.md) | AIDE, rootkit, Wazuh 5, canary ফাঁদ |
-| 27 | [DDoS ও IDS: ভিড়ের হামলা ও গোয়েন্দা](27-ddos-and-ids.md) | DDoS-এর প্রথম ১০ মিনিট, nft সীমা, Suricata |
-| 28 | [Backup ও Ransomware: শেষ ভরসা](28-backup-ransomware.md) | 3-2-1-1-0, restic, immutable কপি, restore মহড়া |
-| 29 | [CIS Benchmark, OpenSCAP ও Ansible: ১০০ server এক নিয়মে](29-compliance-ansible.md) | CIS, OpenSCAP, Ansible playbook, drift, CI |
-| 30 | [Incident Response: "Hack হয়েছে!" এখন কী?](30-incident-response.md) | প্রমাণ সংগ্রহ, quarantine, নতুন করে বানানো |
+| 29 | [Logging ও auditd: CCTV বসানো](29-logging-auditd.md) | journald, auditd নিয়ম, remote log, login alert |
+| 30 | [File Integrity, Rootkit ও Wazuh: কে কী বদলাল?](30-integrity-malware-wazuh.md) | AIDE, rootkit, Wazuh 5, canary ফাঁদ |
+| 31 | [DDoS ও IDS: ভিড়ের হামলা ও গোয়েন্দা](31-ddos-and-ids.md) | DDoS-এর প্রথম ১০ মিনিট, nft সীমা, Suricata |
+| 32 | [Backup ও Ransomware: শেষ ভরসা](32-backup-ransomware.md) | 3-2-1-1-0, restic, immutable কপি, restore মহড়া |
+| 33 | [CIS Benchmark, OpenSCAP ও Ansible: ১০০ server এক নিয়মে](33-compliance-ansible.md) | CIS, OpenSCAP, Ansible playbook, drift, CI |
+| 34 | [Incident Response: "Hack হয়েছে!" এখন কী?](34-incident-response.md) | প্রমাণ সংগ্রহ, quarantine, নতুন করে বানানো |
 
 ### Level 5: Mastery (Checklist, Cheatsheet, Capstone)
 
 | # | Module | যা শিখবেন |
 |---|---|---|
-| 31 | [Master Checklist: নতুন Server, শূন্য থেকে শক্ত](31-step-by-step-checklist.md) | নতুন server-এর ধাপ ০–১২: দেখুন → প্রয়োগ → প্রমাণ |
-| 32 | [Troubleshooting Playbook ও Cheatsheet](32-troubleshooting-cheatsheet.md) | উদ্ধার, লক্ষণ → ওষুধ, ufw/iptables/nft পাশাপাশি |
-| 33 | [Capstone, Interview ও Expert Roadmap](33-capstone-interview-roadmap.md) | তিন VM-এর project, ২০ প্রশ্ন, ৯০ দিন |
+| 35 | [Master Checklist: নতুন Server, শূন্য থেকে শক্ত](35-step-by-step-checklist.md) | নতুন server-এর ধাপ ০–১২: দেখুন → প্রয়োগ → প্রমাণ |
+| 36 | [Troubleshooting Playbook ও Cheatsheet](36-troubleshooting-cheatsheet.md) | উদ্ধার, লক্ষণ → ওষুধ, ufw/iptables/nft পাশাপাশি |
+| 37 | [Capstone, Interview ও Expert Roadmap](37-capstone-interview-roadmap.md) | তিন VM-এর project, ২৭ প্রশ্ন, ৯০ দিন |
 
 ---
 
@@ -98,6 +102,8 @@
 |---|---|
 | [`netlab.sh`](labs/netlab.sh) | hacker, office, server, db: এক Linux-এর ভেতরে (`up`, `test`, `reset`, `down`) |
 | [`audit.sh`](labs/audit.sh) | Server-এর স্বাস্থ্য পরীক্ষা, PASS/WARN/FAIL ও score; কিছু বদলায় না |
+| [`packet-tour.sh`](labs/packet-tour.sh) | একটা packet কোন কোন table ও chain পার হয়, নিজের চোখে |
+| [`ipset-refresh.sh`](labs/ipset-refresh.sh) | Blocklist এক মুহূর্তে (swap) বদলায়, খালি file এলে বদলায় না |
 | [`safe-apply.sh`](labs/safe-apply.sh) | Firewall বদলে "yes" না পেলে নিজে থেকে আগেরটা ফেরায় |
 | [`conf/nftables.conf`](labs/conf/nftables.conf) | পূর্ণ nftables firewall |
 | [`conf/nftables-advanced.nft`](labs/conf/nftables-advanced.nft) | Map, port-scan ফাঁদ, NAT (শুধু lab-এ) |
@@ -113,6 +119,6 @@
 
 ## কী পরীক্ষা করা, কী নয়
 
-ডিসেম্বর ২০২৬-এ Ubuntu 24.04-এ (kernel 6.18, nftables 1.0.9, iptables 1.8.10, ufw 0.36.2) চালিয়ে দেখা: netlab, ufw, iptables ও nftables firewall-এর **IPv4** অংশ, NAT, port-scan ফাঁদ, synproxy, trace, `safe-apply.sh`-এর ফেরত আসা ও `audit.sh`। sshd, fail2ban, auditd, nginx config-এর syntax যাচাই করা, আর Ansible playbook-এর syntax ও lint। IPv6 নিয়মগুলো load হয়, কিন্তু আসল IPv6 traffic দিয়ে পরীক্ষা করা হয়নি। RHEL, WireGuard, Wazuh, Suricata, SELinux ও Docker-এর ধাপ official documentation ও প্রচলিত ব্যবহার থেকে লেখা; আগে VM-এ চালিয়ে নিন।
+ডিসেম্বর ২০২৬-এ Ubuntu 24.04-এ (kernel 6.18, nftables 1.0.9, iptables 1.8.10, ufw 0.36.2) চালিয়ে দেখা: netlab, ufw, iptables ও nftables firewall-এর **IPv4** অংশ, NAT, port-scan ফাঁদ, synproxy, trace, iptables-এর table-এর ক্রম, mangle (MARK, CONNMARK, TCPMSS, DSCP, TTL), notrack, ipset (auto-ban, swap, save/restore, ufw-র সাথে), ১০,০০০ নিয়ম বনাম ipset-এর গতি, firewalld-এর মূল command, `safe-apply.sh`-এর ফেরত আসা ও `audit.sh`। sshd, fail2ban, auditd, nginx config-এর syntax যাচাই করা, আর Ansible playbook-এর syntax ও lint। IPv6 নিয়মগুলো load হয়, কিন্তু আসল IPv6 traffic দিয়ে পরীক্ষা করা হয়নি। ipset-এর `mac`, `mark`, `net,net` ও `net,port,net` ধরন এই kernel-এ ছিল না, আর TPROXY, CLASSIFY, SECMARK ও reboot-এর পর persist চালিয়ে দেখা হয়নি। RHEL, WireGuard, Wazuh, Suricata, SELinux ও Docker-এর ধাপ official documentation ও প্রচলিত ব্যবহার থেকে লেখা; আগে VM-এ চালিয়ে নিন।
 
 শুরু করুন: **[Module 01: নিরাপত্তার মূল ধারণা: আক্রমণকারীর চোখে আপনার Server](01-security-basics.md)** 🚀

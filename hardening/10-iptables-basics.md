@@ -1,6 +1,6 @@
 # Module 10: iptables Basics: প্রতিটি অক্ষর ভেঙে ভেঙে
 
-[⬅ পূর্ববর্তী: UFW in Depth](09-ufw-in-depth.md) | [Course home](README.md) | [পরবর্তী: iptables দিয়ে পূর্ণ Server Firewall ➡](11-iptables-server-firewall.md)
+[⬅ পূর্ববর্তী: UFW in Depth](09-ufw-in-depth.md) | [Course home](README.md) | [পরবর্তী: iptables-এর ৫ Table ও ৫ Chain ➡](11-iptables-tables-and-chains.md)
 
 **Level:** Intermediate · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ (netlab-এ)
 
@@ -36,7 +36,7 @@ sudo ip netns exec hl-server bash      # এখন থেকে আপনি ser
 
 | শব্দ | স্কুলে | iptables-এ |
 |---|---|---|
-| **Table** | বিভাগ: নিরাপত্তা বিভাগ, ঠিকানা-বদল বিভাগ | `filter`, `nat`, `mangle`, `raw` |
+| **Table** | বিভাগ: নিরাপত্তা বিভাগ, ঠিকানা-বদল বিভাগ | `filter`, `nat`, `mangle`, `raw`, `security` |
 | **Chain** | গেট: ঢোকার গেট, বের হওয়ার গেট | `INPUT`, `OUTPUT`, `FORWARD`... |
 | **Rule** | দারোয়ানের খাতার এক লাইন | "নীল পোশাক হলে ঢুকতে দাও" |
 | **Target** | সিদ্ধান্ত | `ACCEPT`, `DROP`, `REJECT`, `LOG` |
@@ -47,6 +47,9 @@ sudo ip netns exec hl-server bash      # এখন থেকে আপনি ser
 | **nat** | খামের ঠিকানা বদল | Router, port forward |
 | **mangle** | খামের অন্য লেখা বদল | QoS, mark |
 | **raw** | স্মৃতি (conntrack) এড়ানো | DDoS, উচ্চ গতি |
+| **security** | SELinux-এর label | খুব কম |
+
+এখানে শুধু `filter`-এ হাত পাকাই। পাঁচটা table ও পাঁচটা chain গভীরে, কারণসহ: **পরের module (11)**-এ।
 
 ---
 
@@ -246,4 +249,4 @@ iptables -X                   # নিজের বানানো chain মো�
 
 ---
 
-[⬅ পূর্ববর্তী: UFW in Depth](09-ufw-in-depth.md) | [Course home](README.md) | [পরবর্তী: iptables দিয়ে পূর্ণ Server Firewall ➡](11-iptables-server-firewall.md)
+[⬅ পূর্ববর্তী: UFW in Depth](09-ufw-in-depth.md) | [Course home](README.md) | [পরবর্তী: iptables-এর ৫ Table ও ৫ Chain ➡](11-iptables-tables-and-chains.md)

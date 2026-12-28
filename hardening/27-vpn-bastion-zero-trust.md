@@ -1,12 +1,12 @@
-# Module 23: VPN, Bastion ও Zero Trust: SSH-কে অদৃশ্য করা
+# Module 27: VPN, Bastion ও Zero Trust: SSH-কে অদৃশ্য করা
 
-[⬅ পূর্ববর্তী: Web Server, TLS ও Database](22-web-tls-database.md) | [Course home](README.md) | [পরবর্তী: Container Hardening ➡](24-container-hardening.md)
+[⬅ পূর্ববর্তী: Web Server, TLS ও Database](26-web-tls-database.md) | [Course home](README.md) | [পরবর্তী: Container Hardening ➡](28-container-hardening.md)
 
 **Level:** Advanced · **সময়:** ৩–৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 23.1 সবচেয়ে ভালো তালা: দরজাটাই না থাকা
+## 27.1 সবচেয়ে ভালো তালা: দরজাটাই না থাকা
 
 SSH-এর port internet-এ একদম না থাকলে password bot, SSH-এর নতুন bug, কিছুই পৌঁছায় না। কিন্তু আপনি ঢুকবেন কীভাবে? **গোপন সুড়ঙ্গ দিয়ে।**
 
@@ -19,7 +19,7 @@ SSH-এর port internet-এ একদম না থাকলে password bot, S
 
 ---
 
-## 23.2 WireGuard, ধাপে ধাপে ⭐
+## 27.2 WireGuard, ধাপে ধাপে ⭐
 
 WireGuard-এ দুই পক্ষের কাছে একটা করে চাবি-জোড়া, SSH-এর মতোই। ভুল চাবি নিয়ে এলে server **কোনো উত্তরই দেয় না**: port scan-এ বোঝাই যায় না এটা আছে।
 
@@ -78,7 +78,7 @@ ping 10.8.0.1                 # laptop থেকে
 
 ---
 
-## 23.3 এবার SSH-কে লুকান
+## 27.3 এবার SSH-কে লুকান
 
 ⚠️ ক্রম: আগে VPN দিয়ে SSH চালিয়ে দেখুন, তারপর বাইরের দরজা বন্ধ।
 
@@ -105,7 +105,7 @@ iifname "wg0" tcp dport 22 accept
 
 ---
 
-## 23.4 Bastion: এক গেট, অনেক বাড়ি
+## 27.4 Bastion: এক গেট, অনেক বাড়ি
 
 ```
 আপনি ─► bastion (একমাত্র public) ─► web1, db1, app1 (শুধু private IP)
@@ -129,7 +129,7 @@ Bastion-এ: আর কোনো কাজ নয়, 2FA, সব log বাই�
 
 ---
 
-## 23.5 SSH Certificate: ৫০ জন, ৫০০ server
+## 27.5 SSH Certificate: ৫০ জন, ৫০০ server
 
 প্রতিটা server-এর `authorized_keys`-এ ৫০টা চাবি সামলানো দুঃস্বপ্ন। **CA** (বিশ্বাসী মোহর) বানান: মোহর মারা চাবি হলেই ঢুকতে দাও, আর মোহরের **মেয়াদ** আছে।
 
@@ -149,7 +149,7 @@ ssh-keygen -s ssh_ca -I rahim -n rahim -V +8h id_ed25519.pub       # ৮ ঘণ�
 
 ---
 
-## 23.6 Zero Trust: "ভেতরে আছে মানেই ভালো" নয়
+## 27.6 Zero Trust: "ভেতরে আছে মানেই ভালো" নয়
 
 পুরনো চিন্তা: দুর্গের দেয়াল পার হলে সবাই বন্ধু। নতুন চিন্তা: **প্রতিবার, প্রত্যেককে যাচাই করো।**
 
@@ -161,7 +161,7 @@ ssh-keygen -s ssh_ca -I rahim -n rahim -V +8h id_ed25519.pub       # ৮ ঘণ�
 
 ---
 
-## 23.7 Port knocking?
+## 27.7 Port knocking?
 
 গোপন ক্রমে টোকা দিলে দরজা খোলে। মজার, কিন্তু তারে কান পাতলে ক্রমটা শোনা যায়। এর বদলে WireGuard নিন: একই "অদৃশ্য" সুবিধা, সত্যিকারের crypto সহ।
 
@@ -183,4 +183,4 @@ ssh-keygen -s ssh_ca -I rahim -n rahim -V +8h id_ed25519.pub       # ৮ ঘণ�
 
 ---
 
-[⬅ পূর্ববর্তী: Web Server, TLS ও Database](22-web-tls-database.md) | [Course home](README.md) | [পরবর্তী: Container Hardening ➡](24-container-hardening.md)
+[⬅ পূর্ববর্তী: Web Server, TLS ও Database](26-web-tls-database.md) | [Course home](README.md) | [পরবর্তী: Container Hardening ➡](28-container-hardening.md)

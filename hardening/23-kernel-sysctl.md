@@ -1,12 +1,12 @@
-# Module 19: Kernel Hardening: sysctl-এর প্রতিটা বোতাম
+# Module 23: Kernel Hardening: sysctl-এর প্রতিটা বোতাম
 
-[⬅ পূর্ববর্তী: Service কমানো ও systemd Sandbox](18-services-systemd-sandbox.md) | [Course home](README.md) | [পরবর্তী: File, Permission, Mount ও Encryption ➡](20-files-permissions-encryption.md)
+[⬅ পূর্ববর্তী: Service কমানো ও systemd Sandbox](22-services-systemd-sandbox.md) | [Course home](README.md) | [পরবর্তী: File, Permission, Mount ও Encryption ➡](24-files-permissions-encryption.md)
 
 **Level:** Advanced · **সময়:** ৩ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 19.1 sysctl কী?
+## 23.1 sysctl কী?
 
 Linux kernel একটা বিশাল machine, গায়ে হাজারখানেক বোতাম। **sysctl** দিয়ে চলন্ত অবস্থায় বোতাম ঘোরানো যায়।
 
@@ -27,7 +27,7 @@ File নাম-অনুসারে পড়া হয়, **শেষের�
 
 ---
 
-## 19.2 Network-এর বোতাম
+## 23.2 Network-এর বোতাম
 
 | বোতাম | মান | কেন |
 |---|---|---|
@@ -50,7 +50,7 @@ File নাম-অনুসারে পড়া হয়, **শেষের�
 
 ---
 
-## 19.3 Kernel-এর নিজের সুরক্ষা
+## 23.3 Kernel-এর নিজের সুরক্ষা
 
 | বোতাম | মান | কেন |
 |---|---|---|
@@ -71,7 +71,7 @@ File নাম-অনুসারে পড়া হয়, **শেষের�
 
 ---
 
-## 19.4 অপ্রয়োজনীয় kernel module বন্ধ
+## 23.4 অপ্রয়োজনীয় kernel module বন্ধ
 
 বিরল protocol-এর module-এ বারবার bug বেরোয়, অথচ আপনার লাগেই না:
 
@@ -96,7 +96,7 @@ lsmod | head                    # এখন কী কী ঢোকানো আ
 
 ---
 
-## 19.5 Lockdown ও Secure Boot
+## 23.5 Lockdown ও Secure Boot
 
 **Secure Boot** = boot-এর প্রতিটা ধাপে সিলমোহর পরীক্ষা। চালু থাকলে kernel **lockdown**-ও সাধারণত চালু হয়: root-ও চলন্ত kernel-এর গায়ে হাত দিতে পারে না।
 
@@ -109,7 +109,7 @@ cat /sys/kernel/security/lockdown        # none [integrity] confidentiality
 
 ---
 
-## 19.6 প্রয়োগের পর
+## 23.6 প্রয়োগের পর
 
 ```bash
 sudo sysctl --system 2>&1 | grep -iE 'error|cannot|invalid'
@@ -136,4 +136,4 @@ Website, VPN, Docker চলছে তো? তারপর একদিন সু
 
 ---
 
-[⬅ পূর্ববর্তী: Service কমানো ও systemd Sandbox](18-services-systemd-sandbox.md) | [Course home](README.md) | [পরবর্তী: File, Permission, Mount ও Encryption ➡](20-files-permissions-encryption.md)
+[⬅ পূর্ববর্তী: Service কমানো ও systemd Sandbox](22-services-systemd-sandbox.md) | [Course home](README.md) | [পরবর্তী: File, Permission, Mount ও Encryption ➡](24-files-permissions-encryption.md)

@@ -1,12 +1,12 @@
-# Module 17: fail2ban ও CrowdSec: বারবার ভুল চাবি ঘোরালে বিদায়
+# Module 21: fail2ban ও CrowdSec: বারবার ভুল চাবি ঘোরালে বিদায়
 
-[⬅ পূর্ববর্তী: Firewall বাছাই, Docker, Cloud ও Troubleshooting](16-firewall-choice-docker-cloud.md) | [Course home](README.md) | [পরবর্তী: Service কমানো ও systemd Sandbox ➡](18-services-systemd-sandbox.md)
+[⬅ পূর্ববর্তী: firewalld, Docker, Cloud ও Troubleshooting](20-firewall-choice-docker-cloud.md) | [Course home](README.md) | [পরবর্তী: Service কমানো ও systemd Sandbox ➡](22-services-systemd-sandbox.md)
 
 **Level:** Intermediate · **সময়:** ৩ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 17.1 Firewall-এর পরে কেন আরেকজন?
+## 21.1 Firewall-এর পরে কেন আরেকজন?
 
 Firewall দেখে **খামের উপর**। কিন্তু কেউ খোলা দরজা দিয়ে ঢুকে ১০০ বার ভুল password দিচ্ছে, সেটা জানে শুধু **log**।
 
@@ -22,7 +22,7 @@ sshd log: "Failed password from 203.0.113.9"  ×৪
 
 ---
 
-## 17.2 তিন শব্দ
+## 21.2 তিন শব্দ
 
 | শব্দ | মানে | উপমা |
 |---|---|---|
@@ -32,7 +32,7 @@ sshd log: "Failed password from 203.0.113.9"  ×৪
 
 ---
 
-## 17.3 Install ও config
+## 21.3 Install ও config
 
 ```bash
 sudo apt install fail2ban                                  # 🟠
@@ -86,7 +86,7 @@ sudo systemctl restart fail2ban            # বদলালে
 
 ---
 
-## 17.4 প্রতিদিনের command
+## 21.4 প্রতিদিনের command
 
 ```bash
 sudo fail2ban-client status
@@ -101,7 +101,7 @@ sudo nft list table inet f2b-table         # firewall-এ সত্যিই ব
 
 ---
 
-## 17.5 নিজের filter লেখা ⭐
+## 21.5 নিজের filter লেখা ⭐
 
 আপনার app log লেখে: `2026-12-28 10:00:01 LOGIN FAILED user=admin ip=203.0.113.9`
 
@@ -133,7 +133,7 @@ logpath = /var/log/myapp.log
 
 ---
 
-## 17.6 CrowdSec: পাড়ার সবাই মিলে পাহারা
+## 21.6 CrowdSec: পাড়ার সবাই মিলে পাহারা
 
 fail2ban একা দেখে। **CrowdSec**-এ হাজারো server খবর ভাগ করে: "এই IP আমাকে আক্রমণ করেছে", তখন আপনার কাছে আসার আগেই সে বন্ধ।
 
@@ -162,7 +162,7 @@ sudo cscli metrics
 
 ---
 
-## 17.7 এটা কি যথেষ্ট?
+## 21.7 এটা কি যথেষ্ট?
 
 না। হাজার IP থেকে প্রতিটা ২ বার করে চেষ্টা করলে কেউ ধরা পড়ে না। fail2ban হলো দ্বিতীয় স্তর; প্রথম স্তর **password login-ই বন্ধ** (Module 06)। OpenSSH 9.8+-এর নিজের `PerSourcePenalties`-ও একই কাজের একটা অংশ করে।
 
@@ -179,9 +179,9 @@ sudo cscli metrics
 ## 🧪 Practice
 
 1. দুই VM-এ: একটায় fail2ban, অন্যটা থেকে ভুল password ৫ বার। `nft list table inet f2b-table`-এ IP খুঁজুন, unban করুন।
-2. 17.5-এর নকল log file বানিয়ে `fail2ban-regex` চালান।
+2. 21.5-এর নকল log file বানিয়ে `fail2ban-regex` চালান।
 3. `recidive` কেন আলাদা jail, নিজের ভাষায় লিখুন।
 
 ---
 
-[⬅ পূর্ববর্তী: Firewall বাছাই, Docker, Cloud ও Troubleshooting](16-firewall-choice-docker-cloud.md) | [Course home](README.md) | [পরবর্তী: Service কমানো ও systemd Sandbox ➡](18-services-systemd-sandbox.md)
+[⬅ পূর্ববর্তী: firewalld, Docker, Cloud ও Troubleshooting](20-firewall-choice-docker-cloud.md) | [Course home](README.md) | [পরবর্তী: Service কমানো ও systemd Sandbox ➡](22-services-systemd-sandbox.md)

@@ -1,12 +1,12 @@
-# Module 18: Service কমানো ও systemd Sandbox
+# Module 22: Service কমানো ও systemd Sandbox
 
-[⬅ পূর্ববর্তী: fail2ban ও CrowdSec](17-fail2ban-crowdsec.md) | [Course home](README.md) | [পরবর্তী: Kernel Hardening ➡](19-kernel-sysctl.md)
+[⬅ পূর্ববর্তী: fail2ban ও CrowdSec](21-fail2ban-crowdsec.md) | [Course home](README.md) | [পরবর্তী: Kernel Hardening ➡](23-kernel-sysctl.md)
 
 **Level:** Intermediate → Advanced · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 18.1 যা নেই, তা ভাঙা যায় না
+## 22.1 যা নেই, তা ভাঙা যায় না
 
 প্রতিটা চলমান service একটা করে জানালা। প্রশ্ন একটাই: **"এটা না থাকলে কী ভাঙবে?"** উত্তর "কিছু না" হলে বন্ধ।
 
@@ -19,7 +19,7 @@ Server-এ সাধারণত লাগে না: `cups` (printer), `avahi-d
 
 ---
 
-## 18.2 বন্ধ করার তিন মাত্রা
+## 22.2 বন্ধ করার তিন মাত্রা
 
 ```bash
 sudo systemctl disable --now cups.service cups.socket
@@ -40,7 +40,7 @@ sudo apt purge cups                    # 🔴 dnf remove
 
 ---
 
-## 18.3 যা থাকবে, তা খাঁচায় ⭐⭐
+## 22.3 যা থাকবে, তা খাঁচায় ⭐⭐
 
 nginx hack হলেও hacker যেন শুধু nginx-এর ঘরেই আটকে থাকে। systemd-তে এই খাঁচা বানানো কয়েক লাইনের কাজ।
 
@@ -99,7 +99,7 @@ SystemCallFilter=@system-service
 
 ---
 
-## 18.4 ভাঙলে কী করব?
+## 22.4 ভাঙলে কী করব?
 
 সব app সব নিয়ম সহ্য করে না। তাই **একবারে ২–৩টা লাইন**:
 
@@ -122,7 +122,7 @@ journalctl -u myapp -n 50
 
 ---
 
-## 18.5 Network-ও খাঁচার ভেতর
+## 22.5 Network-ও খাঁচার ভেতর
 
 ```ini
 [Service]
@@ -134,7 +134,7 @@ IPAddressAllow=localhost 10.0.0.50
 
 ---
 
-## 18.6 সম্পদের সীমা
+## 22.6 সম্পদের সীমা
 
 ```ini
 MemoryMax=1G
@@ -146,7 +146,7 @@ TasksMax=200
 
 ---
 
-## 18.7 SUID বনাম capability
+## 22.7 SUID বনাম capability
 
 root মানে সব চাবির গোছা। **Capability** মানে একটা একটা চাবি:
 
@@ -181,4 +181,4 @@ sudo setcap cap_net_bind_service=+ep /usr/local/bin/myapp        # root ছা�
 
 ---
 
-[⬅ পূর্ববর্তী: fail2ban ও CrowdSec](17-fail2ban-crowdsec.md) | [Course home](README.md) | [পরবর্তী: Kernel Hardening ➡](19-kernel-sysctl.md)
+[⬅ পূর্ববর্তী: fail2ban ও CrowdSec](21-fail2ban-crowdsec.md) | [Course home](README.md) | [পরবর্তী: Kernel Hardening ➡](23-kernel-sysctl.md)

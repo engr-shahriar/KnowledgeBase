@@ -1,12 +1,12 @@
-# Module 13: nftables Basics: নতুন ভাষা, পরিষ্কার চিন্তা
+# Module 15: nftables Basics: নতুন ভাষা, পরিষ্কার চিন্তা
 
-[⬅ পূর্ববর্তী: iptables Advanced](12-iptables-advanced.md) | [Course home](README.md) | [পরবর্তী: nftables দিয়ে পূর্ণ Server Firewall ➡](14-nftables-server-firewall.md)
+[⬅ পূর্ববর্তী: ipset গভীরে](14-ipset.md) | [Course home](README.md) | [পরবর্তী: nftables দিয়ে পূর্ণ Server Firewall ➡](16-nftables-server-firewall.md)
 
 **Level:** Intermediate · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ (netlab-এ)
 
 ---
 
-## 13.1 কেন নতুন ভাষা?
+## 15.1 কেন নতুন ভাষা?
 
 | | iptables | nftables |
 |---|---|---|
@@ -21,7 +21,7 @@ Debian 10+ ও RHEL 8+ থেকে nftables-ই মূল ব্যবস্থ
 
 ---
 
-## 13.2 বাক্স, তাক, কাগজ
+## 15.2 বাক্স, তাক, কাগজ
 
 ```
 table  = বাক্স          (নাম আপনি দেবেন)
@@ -41,7 +41,7 @@ table  = বাক্স          (নাম আপনি দেবেন)
 
 ---
 
-## 13.3 প্রথম firewall, হাতে হাতে ⭐
+## 15.3 প্রথম firewall, হাতে হাতে ⭐
 
 ```bash
 sudo bash netlab.sh up
@@ -108,11 +108,11 @@ nft add chain inet fw input '{ policy drop; }'
 
 (একই chain আবার `add` করলে শুধু policy বদলায়, নিয়ম থাকে।)
 
-`sudo bash netlab.sh test` চালান: port-এর ফল Module 11-এর মতোই। শুধু `ping` এখন `no`, কারণ ICMP-র নিয়ম লিখিনি। আসল server-এ ICMP, বিশেষ করে IPv6-এর ICMPv6, খুলতেই হবে; পূর্ণ file Module 14-তে।
+`sudo bash netlab.sh test` চালান: port-এর ফল Module 12-এর মতোই। শুধু `ping` এখন `no`, কারণ ICMP-র নিয়ম লিখিনি। আসল server-এ ICMP, বিশেষ করে IPv6-এর ICMPv6, খুলতেই হবে; পূর্ণ file Module 16-তে।
 
 ---
 
-## 13.4 দেখা
+## 15.4 দেখা
 
 ```bash
 nft list ruleset                       # সব
@@ -125,7 +125,7 @@ nft -n list ruleset                    # নামের বদলে সংখ�
 
 ---
 
-## 13.5 যোগ, ঢোকানো, বদল, মোছা
+## 15.5 যোগ, ঢোকানো, বদল, মোছা
 
 nftables-এ প্রতিটা নিয়মের একটা **handle** (স্থায়ী roll নম্বর) আছে। iptables-এর লাইন নম্বরের মতো এটা বদলায় না।
 
@@ -150,7 +150,7 @@ nft -a list chain inet fw input
 
 ---
 
-## 13.6 শর্ত লেখার অভিধান ⭐
+## 15.6 শর্ত লেখার অভিধান ⭐
 
 | চাই | লিখি |
 |---|---|
@@ -176,7 +176,7 @@ nft -a list chain inet fw input
 
 ---
 
-## 13.7 একাধিক কাজ এক নিয়মে
+## 15.7 একাধিক কাজ এক নিয়মে
 
 ```bash
 nft add rule inet fw input tcp dport 3306 counter log prefix '"DB-KNOCK: "' drop
@@ -186,7 +186,7 @@ nft add rule inet fw input tcp dport 3306 counter log prefix '"DB-KNOCK: "' drop
 
 ---
 
-## 13.8 iptables জানা মানুষের অনুবাদ টেবিল
+## 15.8 iptables জানা মানুষের অনুবাদ টেবিল
 
 | iptables | nftables |
 |---|---|
@@ -217,11 +217,11 @@ nft add rule inet fw input tcp dport 3306 counter log prefix '"DB-KNOCK: "' drop
 
 ## 🧪 Practice (netlab)
 
-1. 13.3 হাতে টাইপ করে বানান, `test` মেলান।
+1. 15.3 হাতে টাইপ করে বানান, `test` মেলান।
 2. একটা `counter drop` নিয়ম 8080-র জন্য `insert` করুন, hacker দিয়ে টোকা দিয়ে counter দেখুন, handle দিয়ে মুছুন।
 3. chain-এর নাম `input` বদলে `bagan` দিয়ে (hook input রেখে) বানান। কাজ করে? কেন?
 4. Module 10-এর Practice ১-এর নিয়মটা nftables-এ লিখুন।
 
 ---
 
-[⬅ পূর্ববর্তী: iptables Advanced](12-iptables-advanced.md) | [Course home](README.md) | [পরবর্তী: nftables দিয়ে পূর্ণ Server Firewall ➡](14-nftables-server-firewall.md)
+[⬅ পূর্ববর্তী: ipset গভীরে](14-ipset.md) | [Course home](README.md) | [পরবর্তী: nftables দিয়ে পূর্ণ Server Firewall ➡](16-nftables-server-firewall.md)

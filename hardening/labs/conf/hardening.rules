@@ -1,4 +1,4 @@
-## /etc/audit/rules.d/hardening.rules   (ব্যাখ্যা: Module 25)
+## /etc/audit/rules.d/hardening.rules   (ব্যাখ্যা: Module 29)
 -D
 -b 8192
 -f 1

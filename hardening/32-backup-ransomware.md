@@ -1,12 +1,12 @@
-# Module 28: Backup ও Ransomware: শেষ ভরসা
+# Module 32: Backup ও Ransomware: শেষ ভরসা
 
-[⬅ পূর্ববর্তী: DDoS ও IDS](27-ddos-and-ids.md) | [Course home](README.md) | [পরবর্তী: CIS Benchmark, OpenSCAP ও Ansible ➡](29-compliance-ansible.md)
+[⬅ পূর্ববর্তী: DDoS ও IDS](31-ddos-and-ids.md) | [Course home](README.md) | [পরবর্তী: CIS Benchmark, OpenSCAP ও Ansible ➡](33-compliance-ansible.md)
 
 **Level:** Intermediate → Advanced · **সময়:** ৩ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 28.1 সব তালা ভাঙলেও
+## 32.1 সব তালা ভাঙলেও
 
 **Ransomware** আপনার সব file তালাবদ্ধ করে টাকা চায়। টাকা দিলেও ফেরত নিশ্চিত নয়। একমাত্র নিশ্চিত উত্তর: "আমার কাছে আরেক কপি আছে।"
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 28.2 3-2-1-1-0 নিয়ম ⭐
+## 32.2 3-2-1-1-0 নিয়ম ⭐
 
 | সংখ্যা | মানে |
 |---|---|
@@ -30,7 +30,7 @@
 
 ---
 
-## 28.3 restic: encrypted, ছোট, দ্রুত
+## 32.3 restic: encrypted, ছোট, দ্রুত
 
 ```bash
 sudo apt install restic
@@ -68,7 +68,7 @@ restic forget --keep-daily 7 --keep-weekly 4 --keep-monthly 12 --prune
 
 ---
 
-## 28.4 এমন backup যা hacker মুছতে পারে না ⭐⭐
+## 32.4 এমন backup যা hacker মুছতে পারে না ⭐⭐
 
 Server-এর কাছে যদি backup মোছার চাবি থাকে, hacker-এর কাছেও আছে।
 
@@ -83,7 +83,7 @@ Server-এর কাছে যদি backup মোছার চাবি থা�
 
 ---
 
-## 28.5 স্বয়ংক্রিয়: systemd timer
+## 32.5 স্বয়ংক্রিয়: systemd timer
 
 ```ini
 # /etc/systemd/system/backup.service
@@ -115,11 +115,11 @@ sudo systemctl enable --now backup.timer
 sudo systemctl start backup.service && journalctl -u backup -n 20
 ```
 
-`Persistent=true`: রাতে server বন্ধ থাকলে চালু হয়েই backup নেবে। `OnFailure`: ব্যর্থ হলে alert (Module 25-এর webhook দিয়ে নিজের `backup-alert.service` বানান)।
+`Persistent=true`: রাতে server বন্ধ থাকলে চালু হয়েই backup নেবে। `OnFailure`: ব্যর্থ হলে alert (Module 29-এর webhook দিয়ে নিজের `backup-alert.service` বানান)।
 
 ---
 
-## 28.6 Restore: আসল পরীক্ষা ⭐
+## 32.6 Restore: আসল পরীক্ষা ⭐
 
 > পরীক্ষা না করা backup মানে backup **নেই**, শুধু আশা আছে।
 
@@ -132,12 +132,12 @@ diff -r /etc /tmp/restore-test/etc | head
 
 ---
 
-## 28.7 Ransomware ধরলে
+## 32.7 Ransomware ধরলে
 
 1. **Network বিচ্ছিন্ন করুন**, power বন্ধ নয় (memory-র প্রমাণ থাকে)
 2. Backup machine-এর সাথে সংযোগ কাটুন
 3. কোন কোন machine আক্রান্ত, তালিকা
-4. Module 30-এর ধাপ
+4. Module 34-এর ধাপ
 5. পরিষ্কার **নতুন** OS, তারপর data restore (config চোখে দেখে; পুরনো cron/service চোখ বুজে ফেরাবেন না)
 6. ঢোকার পথটা বন্ধ না করে restore করলে কালই আবার হবে
 
@@ -159,4 +159,4 @@ diff -r /etc /tmp/restore-test/etc | head
 
 ---
 
-[⬅ পূর্ববর্তী: DDoS ও IDS](27-ddos-and-ids.md) | [Course home](README.md) | [পরবর্তী: CIS Benchmark, OpenSCAP ও Ansible ➡](29-compliance-ansible.md)
+[⬅ পূর্ববর্তী: DDoS ও IDS](31-ddos-and-ids.md) | [Course home](README.md) | [পরবর্তী: CIS Benchmark, OpenSCAP ও Ansible ➡](33-compliance-ansible.md)

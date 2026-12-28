@@ -1,12 +1,12 @@
-# Module 32: Troubleshooting Playbook ও Cheatsheet
+# Module 36: Troubleshooting Playbook ও Cheatsheet
 
-[⬅ পূর্ববর্তী: Master Checklist](31-step-by-step-checklist.md) | [Course home](README.md) | [পরবর্তী: Capstone, Interview ও Expert Roadmap ➡](33-capstone-interview-roadmap.md)
+[⬅ পূর্ববর্তী: Master Checklist](35-step-by-step-checklist.md) | [Course home](README.md) | [পরবর্তী: Capstone, Interview ও Expert Roadmap ➡](37-capstone-interview-roadmap.md)
 
 **Level:** সব level · **সময়:** দরকারমতো · **Hands-on:** হ্যাঁ
 
 ---
 
-## 32.1 🆘 জরুরি: নিজেকে আটকে ফেলেছি
+## 36.1 🆘 জরুরি: নিজেকে আটকে ফেলেছি
 
 Cloud web console / serial console / VNC / hypervisor দিয়ে ঢুকুন, তারপর:
 
@@ -26,7 +26,7 @@ Cloud web console / serial console / VNC / hypervisor দিয়ে ঢুক�
 
 ---
 
-## 32.2 লক্ষণ → কারণ → ওষুধ
+## 36.2 লক্ষণ → কারণ → ওষুধ
 
 | লক্ষণ | প্রথমে দেখুন | সাধারণ কারণ |
 |---|---|---|
@@ -39,6 +39,10 @@ Cloud web console / serial console / VNC / hypervisor দিয়ে ঢুক�
 | `apt update` ঝোলে | OUTPUT নিয়ম, DNS | `ESTABLISHED` নেই, egress বন্ধ |
 | Container-এর net নেই | `nft list ruleset \| grep -A3 'hook forward'` | নিজের forward `policy drop`; `iptables -F`-এর পর Docker restart করেননি |
 | Reboot-এ firewall নেই | `systemctl is-enabled nftables ufw` | save/enable হয়নি |
+| `iptables-restore`: `Set X doesn't exist` | `/etc/iptables/ipsets` | ipset load হয়নি; তালিকা আগে, নিয়ম পরে |
+| `iptables -F` দিয়েও নিয়মের প্রভাব আছে | `iptables-save` | nat, mangle বা raw-এ নিয়ম রয়ে গেছে |
+| VPN/PPPoE-তে ছোট পাতা খোলে, বড় file ঝোলে | `ping -M do -s 1372 HOST` | MTU; mangle-এ `TCPMSS --clamp-mss-to-pmtu` |
+| নিজের office থেকে নিজের public domain খোলে না | `iptables -t nat -S` | Hairpin NAT নেই (Module 11) |
 | IPv6 ঝোলে, IPv4 চলে | ICMPv6 নিয়ম | neighbor discovery বন্ধ |
 | `nf_conntrack: table full` | `sysctl net.netfilter.nf_conntrack_max` | হামলা বা ছোট সীমা |
 | nginx 403, permission ঠিক | `ausearch -m AVC -ts recent` | SELinux label |
@@ -47,7 +51,7 @@ Cloud web console / serial console / VNC / hypervisor দিয়ে ঢুক�
 
 ---
 
-## 32.3 ছয় ধাপের কঙ্কাল, তিন ভাষায় ⭐⭐
+## 36.3 ছয় ধাপের কঙ্কাল, তিন ভাষায় ⭐⭐
 
 | ধাপ | ufw | iptables | nftables |
 |---|---|---|---|
@@ -64,16 +68,39 @@ Cloud web console / serial console / VNC / hypervisor দিয়ে ঢুক�
 | দেখা | `ufw status numbered` | `iptables -L -n -v --line-numbers` | `nft -a list ruleset` |
 | IP block | `ufw prepend deny from X` | `iptables -I INPUT -s X -j DROP` | `nft insert rule inet fw input ip saddr X drop` |
 | মোছা | `ufw delete N` | `iptables -D INPUT N` | `nft delete rule inet fw input handle N` |
+| হাজার IP block | ipset + `before.rules` | `-m set --match-set bad src -j DROP` | `ip saddr @bad drop` |
+| সাময়িক বন্ধ | `ufw disable` | save, policy ACCEPT, `-F` | `add table inet fw { flags dormant; }` |
 | Backup | `cp -a /etc/ufw ...` | `iptables-save > f` | `nft list ruleset > f` |
 | ফেরত | `ufw reload` | `iptables-restore < f` | `nft flush ruleset; nft -f f` |
 | স্থায়ী | নিজে থেকেই | `netfilter-persistent save` | `/etc/nftables.conf` + enable |
 | Trace | | `-t raw ... -j TRACE` | `meta nftrace set 1` + `nft monitor trace` |
 
+### কোন table-এ কী (Module 11)
+
+| Table | কাজ | Target |
+|---|---|---|
+| filter | ঢুকতে দেব কি না | ACCEPT, DROP, REJECT |
+| nat | ঠিকানা বদল | DNAT, SNAT, MASQUERADE, REDIRECT |
+| mangle | stamp ও রঙ | MARK, CONNMARK, TCPMSS, DSCP, TTL |
+| raw | খাতায় ওঠার আগে | CT --notrack, TRACE, DROP |
+| security | SELinux label | SECMARK |
+
+### ipset ছোট তালিকা (Module 14)
+
+```bash
+ipset create bad hash:net timeout 3600     # বানাও
+ipset add bad 203.0.113.0/24 -exist         # যোগ
+ipset test bad 203.0.113.9                  # আছে?
+ipset list bad -t                           # সারাংশ
+ipset swap bad-new bad                      # এক মুহূর্তে বদল
+netfilter-persistent save                   # 🟠 স্থায়ী
+```
+
 ⚠️ `nft flush ruleset` আর `nft -f` আলাদা দুই command-এ চালালে মাঝে firewall খোলা থাকে। File-এর প্রথম লাইনে `flush ruleset` লিখে একবারে চালান (`safe-apply.sh` তা-ই করে)।
 
 ---
 
-## 32.4 এক নজরে command
+## 36.4 এক নজরে command
 
 ```bash
 # দেখা
@@ -103,7 +130,7 @@ whois 203.0.113.9 | grep -iE 'abuse|country|orgname'
 
 ---
 
-## 32.5 Port মুখস্থ
+## 36.5 Port মুখস্থ
 
 | Port | Service | Internet-এ? |
 |---|---|---|
@@ -123,14 +150,16 @@ whois 203.0.113.9 | grep -iE 'abuse|country|orgname'
 
 ---
 
-## 32.6 কোন file কোথায়
+## 36.6 কোন file কোথায়
 
 | কী | কোথায় |
 |---|---|
 | SSH | `/etc/ssh/sshd_config.d/00-hardening.conf` (প্রথমটা জেতে) |
 | sysctl | `/etc/sysctl.d/99-hardening.conf` (শেষেরটা জেতে) |
 | nftables | 🟠 `/etc/nftables.conf` · 🔴 `/etc/sysconfig/nftables.conf` |
-| iptables | 🟠 `/etc/iptables/rules.v4`, `v6` |
+| iptables | 🟠 `/etc/iptables/rules.v4`, `v6` · 🔴 `/etc/sysconfig/iptables` |
+| ipset | 🟠 `/etc/iptables/ipsets` · 🔴 `/etc/sysconfig/ipset` |
+| firewalld | `/etc/firewalld/` |
 | ufw | `/etc/ufw/`, `/etc/default/ufw` |
 | fail2ban | `/etc/fail2ban/jail.local` |
 | audit | `/etc/audit/rules.d/` |
@@ -140,4 +169,4 @@ whois 203.0.113.9 | grep -iE 'abuse|country|orgname'
 
 ---
 
-[⬅ পূর্ববর্তী: Master Checklist](31-step-by-step-checklist.md) | [Course home](README.md) | [পরবর্তী: Capstone, Interview ও Expert Roadmap ➡](33-capstone-interview-roadmap.md)
+[⬅ পূর্ববর্তী: Master Checklist](35-step-by-step-checklist.md) | [Course home](README.md) | [পরবর্তী: Capstone, Interview ও Expert Roadmap ➡](37-capstone-interview-roadmap.md)

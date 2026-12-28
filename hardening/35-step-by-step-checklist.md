@@ -1,12 +1,12 @@
-# Module 31: Master Checklist: নতুন Server, শূন্য থেকে শক্ত
+# Module 35: Master Checklist: নতুন Server, শূন্য থেকে শক্ত
 
-[⬅ পূর্ববর্তী: Incident Response](30-incident-response.md) | [Course home](README.md) | [পরবর্তী: Troubleshooting Playbook ও Cheatsheet ➡](32-troubleshooting-cheatsheet.md)
+[⬅ পূর্ববর্তী: Incident Response](34-incident-response.md) | [Course home](README.md) | [পরবর্তী: Troubleshooting Playbook ও Cheatsheet ➡](36-troubleshooting-cheatsheet.md)
 
 **Level:** সব level · **সময়:** ৩–৪ ঘণ্টা · **Hands-on:** হ্যাঁ ⭐
 
 ---
 
-## 31.1 কীভাবে ব্যবহার করবেন
+## 35.1 কীভাবে ব্যবহার করবেন
 
 এটা পুরো course-এর নির্যাস। প্রতিটা নতুন server-এ **উপর থেকে নিচে**: 🔍 আগে দেখুন → 🔧 প্রয়োগ → ✅ প্রমাণ। একটা ধাপের প্রমাণ না পেলে পরেরটায় যাবেন না।
 
@@ -14,14 +14,14 @@
 
 ---
 
-## 31.2 ধাপ ০: নিরাপত্তা জাল (১০ মিনিট)
+## 35.2 ধাপ ০: নিরাপত্তা জাল (১০ মিনিট)
 
 - [ ] Snapshot নেওয়া
 - [ ] Web console দিয়ে login পরীক্ষিত
 - [ ] `sudo bash audit.sh | tee before.txt`
 - [ ] এই server-এর কাজ ও দরকারি port লেখা (Module 01)
 
-## 31.3 ধাপ ১: Update (Module 04)
+## 35.3 ধাপ ১: Update (Module 04)
 
 ```bash
 apt list --upgradable                                            # 🔍
@@ -31,7 +31,7 @@ sudo apt install -y unattended-upgrades && sudo dpkg-reconfigure -plow unattende
 sudo unattended-upgrade --dry-run --debug | tail -3              # ✅
 ```
 
-## 31.4 ধাপ ২: নিজের user ও key (Module 05, 06)
+## 35.4 ধাপ ২: নিজের user ও key (Module 05, 06)
 
 ```bash
 sudo adduser rahim && sudo usermod -aG sudo rahim                # 🔧
@@ -41,7 +41,7 @@ ssh-copy-id -i ~/.ssh/id_ed25519.pub rahim@SERVER
 ssh -t rahim@SERVER 'id && sudo -v && echo OK'                   # ✅ (-t = sudo password লেখার জন্য terminal)
 ```
 
-## 31.5 ধাপ ৩: SSH (Module 06)
+## 35.5 ধাপ ৩: SSH (Module 06)
 
 ```bash
 sudo cp conf/00-hardening-sshd.conf /etc/ssh/sshd_config.d/00-hardening.conf   # 🔧
@@ -51,7 +51,7 @@ ssh rahim@SERVER                                                 # ✅ নতু
 ssh -o PubkeyAuthentication=no rahim@SERVER                      # ✅ Permission denied
 ```
 
-## 31.6 ধাপ ৪: Firewall (Module 08 বা 14)
+## 35.6 ধাপ ৪: Firewall (Module 08 বা 16)
 
 ```bash
 sudo ss -tulpn                                                   # 🔍
@@ -62,11 +62,13 @@ sudo ufw enable
 nmap -Pn -p- SERVER                                              # ✅ বাইরের machine থেকে
 ```
 
+- [ ] কোন firewall নেব ঠিক করেছি (Module 19), বাকিগুলো বন্ধ
+- [ ] Save/enable করা (Module 18): iptables বা ipset হলে `sudo netfilter-persistent save`
 - [ ] IPv6 থেকেও scan
 - [ ] Cloud security group-ও একই রকম
 - [ ] Docker থাকলে publish `127.0.0.1:`-এ
 
-## 31.7 ধাপ ৫: অপ্রয়োজনীয় সব বাদ (Module 18)
+## 35.7 ধাপ ৫: অপ্রয়োজনীয় সব বাদ (Module 22)
 
 ```bash
 systemctl list-unit-files --type=service --state=enabled         # 🔍
@@ -74,7 +76,7 @@ sudo systemctl disable --now NAME.service NAME.socket            # 🔧 এক�
 sudo ss -tulpn                                                   # ✅ প্রতিটা লাইনের কারণ জানি
 ```
 
-## 31.8 ধাপ ৬: Kernel (Module 19)
+## 35.8 ধাপ ৬: Kernel (Module 23)
 
 ```bash
 sudo cp conf/99-hardening-sysctl.conf /etc/sysctl.d/             # 🔧
@@ -82,7 +84,7 @@ sudo sysctl --system 2>&1 | grep -iE 'error|cannot'
 sysctl net.ipv4.conf.all.rp_filter kernel.kptr_restrict          # ✅
 ```
 
-## 31.9 ধাপ ৭: Brute-force পাহারা (Module 17)
+## 35.9 ধাপ ৭: Brute-force পাহারা (Module 21)
 
 ```bash
 sudo apt install -y fail2ban
@@ -91,7 +93,7 @@ sudo fail2ban-client -t && sudo systemctl restart fail2ban
 sudo fail2ban-client status sshd                                 # ✅
 ```
 
-## 31.10 ধাপ ৮: File ও mount (Module 20)
+## 35.10 ধাপ ৮: File ও mount (Module 24)
 
 ```bash
 sudo find / -xdev -type f -perm /6000 2>/dev/null | sort | sudo tee /root/suid-baseline.txt
@@ -101,7 +103,7 @@ findmnt -no OPTIONS /tmp                                         # ✅ nosuid,no
 
 - [ ] `.env` ও secret file 600
 
-## 31.11 ধাপ ৯: App ও ঘরের তালা (Module 18, 21, 22, 24)
+## 35.11 ধাপ ৯: App ও ঘরের তালা (Module 22, 25, 26, 28)
 
 - [ ] `aa-status` / `getenforce` চালু
 - [ ] App নিজের nologin user-এ, `systemd-analyze security` ৫-এর নিচে
@@ -109,7 +111,7 @@ findmnt -no OPTIONS /tmp                                         # ✅ nosuid,no
 - [ ] HTTPS, HSTS, login-এ rate limit, `.git`/`.env` বন্ধ
 - [ ] Admin panel VPN-এর পেছনে
 
-## 31.12 ধাপ ১০: CCTV (Module 25, 26)
+## 35.12 ধাপ ১০: CCTV (Module 29, 30)
 
 ```bash
 sudo apt install -y auditd aide chrony
@@ -121,12 +123,12 @@ sudo aideinit && sudo cp /var/lib/aide/aide.db.new /var/lib/aide/aide.db
 - [ ] Log অন্য machine-এ যাচ্ছে
 - [ ] Login alert আসে
 
-## 31.13 ধাপ ১১: Backup (Module 28)
+## 35.13 ধাপ ১১: Backup (Module 32)
 
 - [ ] Backup চলেছে, একটা কপি মোছা যায় না এমন জায়গায়
 - [ ] **Restore করে দেখা হয়েছে** ✅
 
-## 31.14 ধাপ ১২: শেষ প্রমাণ
+## 35.14 ধাপ ১২: শেষ প্রমাণ
 
 ```bash
 sudo reboot
@@ -143,7 +145,7 @@ sudo lynis audit system --quick
 
 ---
 
-## 31.15 নিয়মিত রুটিন ⭐
+## 35.15 নিয়মিত রুটিন ⭐
 
 | কখন | কাজ |
 |---|---|
@@ -155,7 +157,7 @@ sudo lynis audit system --quick
 
 ---
 
-## 31.16 সময় মাত্র ৩০ মিনিট?
+## 35.16 সময় মাত্র ৩০ মিনিট?
 
 তাহলে এই পাঁচটা, এই ক্রমে; এগুলোই বেশিরভাগ স্বয়ংক্রিয় হামলা থামায়:
 
@@ -175,8 +177,8 @@ sudo lynis audit system --quick
 ## 🧪 Practice
 
 1. নতুন VM-এ ঘড়ি ধরে পুরো checklist। পরের সপ্তাহে আবার, অর্ধেক সময়ে।
-2. তারপর একই কাজ Ansible দিয়ে (Module 29)।
+2. তারপর একই কাজ Ansible দিয়ে (Module 33)।
 
 ---
 
-[⬅ পূর্ববর্তী: Incident Response](30-incident-response.md) | [Course home](README.md) | [পরবর্তী: Troubleshooting Playbook ও Cheatsheet ➡](32-troubleshooting-cheatsheet.md)
+[⬅ পূর্ববর্তী: Incident Response](34-incident-response.md) | [Course home](README.md) | [পরবর্তী: Troubleshooting Playbook ও Cheatsheet ➡](36-troubleshooting-cheatsheet.md)

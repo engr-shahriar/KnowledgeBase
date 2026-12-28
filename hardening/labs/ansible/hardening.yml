@@ -1,6 +1,6 @@
 # ব্যবহার:  ansible-playbook -i inventory.ini hardening.yml --check --diff     (আগে শুধু দেখুন)
 #           ansible-playbook -i inventory.ini hardening.yml                    (তারপর প্রয়োগ)
-# ব্যাখ্যা: Module 29
+# ব্যাখ্যা: Module 33
 - name: Baseline hardening (Debian/Ubuntu)
   hosts: servers
   become: true

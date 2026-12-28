@@ -15,7 +15,7 @@ Firewall শেখার সময় প্রায় সবাই অন্�
 | Lab | কী | কোন module-এ |
 |---|---|---|
 | **ক. VM** | VirtualBox/VMware/Hyper-V-তে Ubuntu বা Debian server | সব module |
-| **খ. netlab** ⭐ | এক Linux-এর ভেতরে ৪টা ছোট "কম্পিউটার" (hacker, office, server, db) | firewall module 07–16 |
+| **খ. netlab** ⭐ | এক Linux-এর ভেতরে ৪টা ছোট "কম্পিউটার" (hacker, office, server, db) | firewall module 07–20 |
 
 VM বানাতে না জানলে আগে [Linux course](../linux/README.md)-এর Module 01 দেখুন। নেবেন: **Ubuntu Server 24.04/26.04** বা **Debian 13**, 2 GB RAM, 20 GB disk। Red Hat পরিবার শিখতে চাইলে সাথে একটা Rocky/Alma VM।
 

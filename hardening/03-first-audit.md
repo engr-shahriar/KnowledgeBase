@@ -85,7 +85,7 @@ systemctl list-unit-files --type=service --state=enabled # boot-এ চালু
 | `--type=service` | শুধু service |
 | `--state=running` / `enabled` | চলমান / boot-এ চালু |
 
-অচেনা নাম দেখলে: `systemctl status নাম` আর `systemctl cat নাম`। বন্ধ করা শিখব Module 18-তে।
+অচেনা নাম দেখলে: `systemctl status নাম` আর `systemctl cat নাম`। বন্ধ করা শিখব Module 22-তে।
 
 ---
 
@@ -115,7 +115,7 @@ sudo awk -F: '$2 == "" {print $1}' /etc/shadow
 | `!~ /(nologin\|false)$/` | শেষে nologin বা false **নেই** এমন |
 | `print $1, $3, $7` | নাম, UID, shell দেখাও |
 
-⚠️ root ছাড়া আর কারও UID 0 দেখলে ধরে নিন backdoor। সোজা Module 30।
+⚠️ root ছাড়া আর কারও UID 0 দেখলে ধরে নিন backdoor। সোজা Module 34।
 
 ---
 

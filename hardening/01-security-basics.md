@@ -23,7 +23,7 @@ Server-এ ঠিক এই কাজগুলোর নামই **hardening** 
 | অপ্রয়োজনীয় দরজা বন্ধ | অপ্রয়োজনীয় service ও port বন্ধ | 03, 18 |
 | ভালো তালা | SSH key, শক্ত password, 2FA | 05, 06 |
 | ভাঙা তালা সারানো | Security update | 04 |
-| গেটের দারোয়ান | Firewall: ufw, iptables, nftables | 07–16 |
+| গেটের দারোয়ান | Firewall: ufw, iptables, nftables | 07–20 |
 | বারবার ভুল চাবি ঘোরানো লোককে তাড়ানো | fail2ban, CrowdSec | 17 |
 | ঘরের ভেতরেও আলাদা তালা | SELinux/AppArmor, systemd sandbox | 18, 21 |
 | CCTV | Log, auditd, AIDE | 25, 26 |
@@ -64,7 +64,7 @@ Hacker আপনার server দিয়ে কী করে?
 (port scan)   (password, bug)   (kernel/sudo bug)   (cron, নতুন user)       (চুরি, mining)
     │              │                  │                    │                    │
  Firewall      SSH key, update    update, SELinux,     auditd, AIDE         backup, egress
- (07-16)       (04, 06, 17)       sandbox (18-21)      (25, 26)             firewall (12, 28)
+ (07-20)       (04, 06, 21)       sandbox (22-25)      (29, 30)             firewall (13, 32)
 ```
 
 ⭐ শেখার কথা: **প্রতিটি ধাপে আলাদা বাধা দিন।** একটা ভাঙলেও পরেরটা থামাবে। এর নাম **defense in depth**, যেমন পেঁয়াজের খোসা: একটা ছাড়ালে নিচে আরেকটা।
@@ -134,7 +134,7 @@ Hardening করতে গিয়ে নিজের service বন্ধ ক�
 | Port | 80, 443 সবার জন্য | বাকি সব DROP |
 | ফেরানো | ৪ ঘণ্টা | রাতে backup, মাসে restore পরীক্ষা |
 
-এই টেবিলটাই আপনার firewall-এর নকশা। Module 11 ও 14-এ হুবহু এটা বানাব।
+এই টেবিলটাই আপনার firewall-এর নকশা। Module 12 ও 16-এ হুবহু এটা বানাব।
 
 ---
 

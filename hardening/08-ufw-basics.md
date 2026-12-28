@@ -96,7 +96,7 @@ sudo ufw allow  from 198.51.100.10  to any     port 22   proto tcp
 sudo ufw delete allow 22/tcp
 ```
 
-⚠️ বাসার internet-এর IP প্রায়ই বদলায় (dynamic)। তখন VPN (Module 23) ভালো সমাধান।
+⚠️ বাসার internet-এর IP প্রায়ই বদলায় (dynamic)। তখন VPN (Module 27) ভালো সমাধান।
 
 ---
 

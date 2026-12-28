@@ -1,4 +1,4 @@
-# /etc/fail2ban/jail.local   (ব্যাখ্যা: Module 17)
+# /etc/fail2ban/jail.local   (ব্যাখ্যা: Module 21)
 [DEFAULT]
 # নিজের office IP এখানে বসান, নইলে নিজেই ban হতে পারেন
 ignoreip = 127.0.0.1/8 ::1 198.51.100.10

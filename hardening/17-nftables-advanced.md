@@ -1,12 +1,12 @@
-# Module 15: nftables Advanced: Map, Trap, NAT, Synproxy ও Trace
+# Module 17: nftables Advanced: Map, Trap, NAT, Synproxy ও Trace
 
-[⬅ পূর্ববর্তী: nftables দিয়ে পূর্ণ Server Firewall](14-nftables-server-firewall.md) | [Course home](README.md) | [পরবর্তী: Firewall বাছাই, Docker, Cloud ও Troubleshooting ➡](16-firewall-choice-docker-cloud.md)
+[⬅ পূর্ববর্তী: nftables দিয়ে পূর্ণ Server Firewall](16-nftables-server-firewall.md) | [Course home](README.md) | [পরবর্তী: Install থেকে Uninstall ➡](18-firewall-lifecycle.md)
 
 **Level:** Advanced → Expert · **সময়:** ৫ ঘণ্টা · **Hands-on:** হ্যাঁ (netlab-এ)
 
 ---
 
-## 15.1 একাধিক table: accept চূড়ান্ত নয়! ⭐⭐
+## 17.1 একাধিক table: accept চূড়ান্ত নয়! ⭐⭐
 
 nftables-এ একই চেকপোস্টে অনেক table বসতে পারে: আপনার, Docker-এর, fail2ban-এর। Packet-কে **সবার** কাছ থেকে ছাড় পেতে হয়।
 
@@ -21,7 +21,7 @@ nftables-এ একই চেকপোস্টে অনেক table বসত�
 
 ---
 
-## 15.2 Verdict map: লম্বা তালিকা এক লাইনে ⭐
+## 17.2 Verdict map: লম্বা তালিকা এক লাইনে ⭐
 
 ```nft
     map port_policy {
@@ -42,7 +42,7 @@ nft add element inet fw port_policy '{ 8443 : accept }'
 
 ---
 
-## 15.3 Concatenation: জোড়া শর্ত
+## 17.3 Concatenation: জোড়া শর্ত
 
 "office শুধু 3306 ও 8080-তে; app server শুধু 5432-তে", এমন জোড়ার তালিকা:
 
@@ -59,7 +59,7 @@ nft add element inet fw port_policy '{ 8443 : accept }'
 
 ---
 
-## 15.4 Port-scan ফাঁদ 🪤 ⭐
+## 17.4 Port-scan ফাঁদ 🪤 ⭐
 
 ভালো মানুষ কখনো বন্ধ দরজায় টোকা দেয় না। যে দেয়, তাকে ১০ মিনিটের জন্য পুরো বাদ:
 
@@ -94,7 +94,7 @@ elements = { 198.51.100.66 expires 9m57s992ms }
 
 ---
 
-## 15.5 আগেভাগে ছাঁকা (raw priority)
+## 17.5 আগেভাগে ছাঁকা (raw priority)
 
 ```nft
     chain early {
@@ -116,7 +116,7 @@ elements = { 198.51.100.66 expires 9m57s992ms }
 
 ---
 
-## 15.6 NAT
+## 17.6 NAT
 
 ```nft
 table inet nat {
@@ -149,7 +149,7 @@ sudo ip netns exec hl-office curl http://198.51.100.20:9000/
 
 ---
 
-## 15.7 Synproxy: SYN flood-এর ঢাল
+## 17.7 Synproxy: SYN flood-এর ঢাল
 
 SYN flood = লাখ লাখ "হ্যালো" বলে ফোন কেটে দেওয়া। Synproxy মানে রিসেপশনিস্ট: সে হ্যালোর উত্তর দেয়, ওপাশ সত্যিই কথা বললে তবেই ভেতরে লাইন দেয়।
 
@@ -176,7 +176,7 @@ sysctl -w net.ipv4.tcp_syncookies=1 net.ipv4.tcp_timestamps=1
 
 ---
 
-## 15.8 দেশ বা তালিকা ধরে block
+## 17.8 দেশ বা তালিকা ধরে block
 
 nftables নিজে দেশ চেনে না, IP-র তালিকা চেনে:
 
@@ -197,7 +197,7 @@ sudo nft -c -f /tmp/block.nft && sudo nft -f /tmp/block.nft
 
 ---
 
-## 15.9 Trace: packet-এর পায়ে GPS ⭐⭐
+## 17.9 Trace: packet-এর পায়ে GPS ⭐⭐
 
 "আমার packet কোন নিয়মে মরল?"
 
@@ -222,7 +222,7 @@ trace id 4615856f inet fw input policy drop
 
 ---
 
-## 15.10 আরও দ্রুত, আরও বড়
+## 17.10 আরও দ্রুত, আরও বড়
 
 | জিনিস | কী | কবে |
 |---|---|---|
@@ -251,4 +251,4 @@ trace id 4615856f inet fw input policy drop
 
 ---
 
-[⬅ পূর্ববর্তী: nftables দিয়ে পূর্ণ Server Firewall](14-nftables-server-firewall.md) | [Course home](README.md) | [পরবর্তী: Firewall বাছাই, Docker, Cloud ও Troubleshooting ➡](16-firewall-choice-docker-cloud.md)
+[⬅ পূর্ববর্তী: nftables দিয়ে পূর্ণ Server Firewall](16-nftables-server-firewall.md) | [Course home](README.md) | [পরবর্তী: Install থেকে Uninstall ➡](18-firewall-lifecycle.md)

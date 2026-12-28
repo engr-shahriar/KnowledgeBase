@@ -1,5 +1,5 @@
 #!/usr/sbin/nft -f
-# Advanced nftables উদাহরণ: verdict map, concatenation, port-scan ফাঁদ, NAT। ব্যাখ্যা: Module 15।
+# Advanced nftables উদাহরণ: verdict map, concatenation, port-scan ফাঁদ, NAT। ব্যাখ্যা: Module 17।
 # শুধু netlab-এ চালান: "flush ruleset" সব মুছে দেয়।
 flush ruleset
 table inet fw {

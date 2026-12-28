@@ -176,7 +176,7 @@ ssh -o PubkeyAuthentication=no rahim@198.51.100.20     # Permission denied (publ
 
 ## 06.6 Port বদলানো: লাভ কতটুকু?
 
-Port 22 থেকে 2222-এ নিলে bot-এর গোলমাল ও log অনেক কমে। কিন্তু `nmap` মিনিটে নতুন port খুঁজে পায়। তাই এটা **নিরাপত্তা নয়, শব্দ কমানো**। আসল নিরাপত্তা: key + firewall-এ office/VPN IP (Module 23)।
+Port 22 থেকে 2222-এ নিলে bot-এর গোলমাল ও log অনেক কমে। কিন্তু `nmap` মিনিটে নতুন port খুঁজে পায়। তাই এটা **নিরাপত্তা নয়, শব্দ কমানো**। আসল নিরাপত্তা: key + firewall-এ office/VPN IP (Module 27)।
 
 বদলাতে চাইলে:
 

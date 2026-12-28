@@ -1,12 +1,12 @@
-# Module 20: File, Permission, Mount ও Encryption
+# Module 24: File, Permission, Mount ও Encryption
 
-[⬅ পূর্ববর্তী: Kernel Hardening](19-kernel-sysctl.md) | [Course home](README.md) | [পরবর্তী: SELinux ও AppArmor ➡](21-selinux-apparmor.md)
+[⬅ পূর্ববর্তী: Kernel Hardening](23-kernel-sysctl.md) | [Course home](README.md) | [পরবর্তী: SELinux ও AppArmor ➡](25-selinux-apparmor.md)
 
 **Level:** Intermediate → Advanced · **সময়:** ৩–৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 20.1 Permission এক মিনিটে
+## 24.1 Permission এক মিনিটে
 
 ```
 -rw-r-----  1 root  shadow  1024  /etc/shadow
@@ -21,7 +21,7 @@ r=4, w=2, x=1। `640` = rw-, r--, ---। বিস্তারিত: [Linux co
 
 ---
 
-## 20.2 কার file কত হবে?
+## 24.2 কার file কত হবে?
 
 | File | Permission | কেন |
 |---|---|---|
@@ -37,7 +37,7 @@ r=4, w=2, x=1। `640` = rw-, r--, ---। বিস্তারিত: [Linux co
 
 ---
 
-## 20.3 বিপজ্জনক file খোঁজা ⭐
+## 24.3 বিপজ্জনক file খোঁজা ⭐
 
 ```bash
 # যে কেউ লিখতে পারে এমন file
@@ -69,7 +69,7 @@ sudo find / -xdev -type f -perm /6000 2>/dev/null | sort | diff /root/suid-basel
 
 ---
 
-## 20.4 `/tmp`-তে লাগাম: mount option
+## 24.4 `/tmp`-তে লাগাম: mount option
 
 | Option | মানে |
 |---|---|
@@ -100,7 +100,7 @@ sudo mount -o remount /dev/shm
 
 ---
 
-## 20.5 বদলানো যাবে না: chattr
+## 24.5 বদলানো যাবে না: chattr
 
 ```bash
 sudo chattr +i /etc/resolv.conf      # immutable: root-ও বদলাতে পারবে না (আগে -i দিতে হবে)
@@ -112,13 +112,13 @@ lsattr /etc/resolv.conf
 
 ---
 
-## 20.6 Default permission: umask
+## 24.6 Default permission: umask
 
 `umask 027` মানে নতুন file `640`, নতুন folder `750`: অন্য কেউ কিছু দেখবে না। `/etc/login.defs`-এ `UMASK 027`।
 
 ---
 
-## 20.7 Secret কোথায় রাখব?
+## 24.7 Secret কোথায় রাখব?
 
 | ❌ | ✅ |
 |---|---|
@@ -143,7 +143,7 @@ Git-এ ভুলে password গেলে: **password বদলান**। শ�
 
 ---
 
-## 20.8 Disk encryption (LUKS)
+## 24.8 Disk encryption (LUKS)
 
 কেউ disk খুলে নিয়ে গেলে, বা বাতিল disk বিক্রি হলে:
 
@@ -169,10 +169,10 @@ sudo cryptsetup luksHeaderBackup /dev/sdb --header-backup-file luks-header.img  
 
 ## 🧪 Practice
 
-1. 20.3-এর চার খোঁজ চালান; প্রতিটা অস্বাভাবিক ফলের ব্যাখ্যা লিখুন।
+1. 24.3-এর চার খোঁজ চালান; প্রতিটা অস্বাভাবিক ফলের ব্যাখ্যা লিখুন।
 2. VM-এ একটা ছোট extra disk যোগ করে LUKS বানান, reboot-এর পর হাতে খুলুন।
 3. `chattr +i` দিয়ে একটা file-এ root হয়েও লেখার চেষ্টা করুন।
 
 ---
 
-[⬅ পূর্ববর্তী: Kernel Hardening](19-kernel-sysctl.md) | [Course home](README.md) | [পরবর্তী: SELinux ও AppArmor ➡](21-selinux-apparmor.md)
+[⬅ পূর্ববর্তী: Kernel Hardening](23-kernel-sysctl.md) | [Course home](README.md) | [পরবর্তী: SELinux ও AppArmor ➡](25-selinux-apparmor.md)

@@ -1,12 +1,12 @@
-# Module 21: SELinux ও AppArmor: ঘরের ভেতরের তালা
+# Module 25: SELinux ও AppArmor: ঘরের ভেতরের তালা
 
-[⬅ পূর্ববর্তী: File, Permission, Mount ও Encryption](20-files-permissions-encryption.md) | [Course home](README.md) | [পরবর্তী: Web Server, TLS ও Database ➡](22-web-tls-database.md)
+[⬅ পূর্ববর্তী: File, Permission, Mount ও Encryption](24-files-permissions-encryption.md) | [Course home](README.md) | [পরবর্তী: Web Server, TLS ও Database ➡](26-web-tls-database.md)
 
 **Level:** Advanced · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 21.1 কেন আরেক তালা?
+## 25.1 কেন আরেক তালা?
 
 সাধারণ permission বলে: "মালিক ঠিক করবে কে ঢুকবে।" কিন্তু program hack হলে সে মালিকের পরিচয়েই চলে!
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 21.2 AppArmor
+## 25.2 AppArmor
 
 ```bash
 sudo aa-status
@@ -81,7 +81,7 @@ apparmor="DENIED" operation="open" profile="/usr/sbin/mysqld" name="/data/mysql/
 
 ---
 
-## 21.3 SELinux
+## 25.3 SELinux
 
 ```bash
 getenforce                     # Enforcing চাই
@@ -124,7 +124,7 @@ sudo semanage permissive -d httpd_t
 
 ---
 
-## 21.4 Container-এও কাজ করে
+## 25.4 Container-এও কাজ করে
 
 Docker/Podman নিজে থেকেই container-কে AppArmor (`docker-default`) বা SELinux (`container_t`) জামা পরায়। Podman/RHEL-এ volume পড়তে না পারলে `-v /data:/data:Z`: `Z` মানে "এই container-এর স্টিকার লাগাও"। ⚠️ `/home` বা `/etc`-তে `:Z` দেবেন না, পুরো host-এর স্টিকার বদলে যাবে।
 
@@ -146,4 +146,4 @@ Docker/Podman নিজে থেকেই container-কে AppArmor (`docker-de
 
 ---
 
-[⬅ পূর্ববর্তী: File, Permission, Mount ও Encryption](20-files-permissions-encryption.md) | [Course home](README.md) | [পরবর্তী: Web Server, TLS ও Database ➡](22-web-tls-database.md)
+[⬅ পূর্ববর্তী: File, Permission, Mount ও Encryption](24-files-permissions-encryption.md) | [Course home](README.md) | [পরবর্তী: Web Server, TLS ও Database ➡](26-web-tls-database.md)

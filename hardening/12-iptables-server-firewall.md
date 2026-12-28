@@ -1,12 +1,12 @@
-# Module 11: iptables দিয়ে পূর্ণ Server Firewall
+# Module 12: iptables দিয়ে পূর্ণ Server Firewall
 
-[⬅ পূর্ববর্তী: iptables Basics](10-iptables-basics.md) | [Course home](README.md) | [পরবর্তী: iptables Advanced ➡](12-iptables-advanced.md)
+[⬅ পূর্ববর্তী: iptables-এর ৫ Table ও ৫ Chain](11-iptables-tables-and-chains.md) | [Course home](README.md) | [পরবর্তী: iptables Advanced ➡](13-iptables-advanced.md)
 
 **Level:** Intermediate · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 11.1 লক্ষ্য
+## 12.1 লক্ষ্য
 
 Module 01-এর দোকানের website:
 
@@ -19,7 +19,7 @@ Module 01-এর দোকানের website:
 
 ---
 
-## 11.2 এক এক লাইন করে বানাই ⭐
+## 12.2 এক এক লাইন করে বানাই ⭐
 
 `hl-server`-এর ভেতরে, খালি firewall থেকে শুরু। **ক্রম লক্ষ্য করুন: policy সবার শেষে।**
 
@@ -58,7 +58,7 @@ iptables -A INPUT -p icmp --icmp-type echo-request -m limit --limit 5/second --l
 
 `limit` বোঝার উপমা, **টোকেনের বাক্স**: বাক্সে ১০টা টোকেন আছে (`--limit-burst 10`)। প্রতি ping একটা নেয়। প্রতি সেকেন্ডে ৫টা নতুন টোকেন ঢোকে (`--limit 5/second`)। টোকেন শেষ হলে নিয়মটা আর মেলে না, packet নিচে যায়।
 
-⚠️ `limit`-এর বাক্স **সবার জন্য একটাই**। একজন ping করে শেষ করলে অন্যরাও পাবে না। প্রতি IP-র আলাদা বাক্সের জন্য `hashlimit` (Module 12)।
+⚠️ `limit`-এর বাক্স **সবার জন্য একটাই**। একজন ping করে শেষ করলে অন্যরাও পাবে না। প্রতি IP-র আলাদা বাক্সের জন্য `hashlimit` (Module 13)।
 
 ### ⑤ SSH: নিজের chain বানিয়ে
 
@@ -116,7 +116,7 @@ SSH নিয়ম আগে, DROP policy পরে। উল্টো কর�
 
 ---
 
-## 11.3 ফল
+## 12.3 ফল
 
 ```
 from     to                22        80        443       3306      8080      ping
@@ -141,7 +141,7 @@ num   pkts bytes target     prot ... source       destination
 
 ---
 
-## 11.4 একবারে বসানো: iptables-restore ⭐
+## 12.4 একবারে বসানো: iptables-restore ⭐
 
 ২০টা `iptables` command পরপর চালালে মাঝখানে আধা-তৈরি firewall থাকে। পেশাদাররা পুরো খাতা **একবারে** (atomic) বসান:
 
@@ -177,7 +177,7 @@ sudo OFFICE4=আপনার.IP OFFICE6=আপনার:IPv6 bash safe-apply.sh 
 
 ---
 
-## 11.5 IPv6: ভুলে যাওয়া জানালা ⭐
+## 12.5 IPv6: ভুলে যাওয়া জানালা ⭐
 
 `iptables` শুধু IPv4! IPv6-এর জন্য আলাদা `ip6tables`। Server-এ IPv6 থাকলে আর `ip6tables` খালি থাকলে আপনার সব পরিশ্রম পাশের খোলা জানালা দিয়ে মিথ্যা হয়ে যায়।
 
@@ -194,7 +194,7 @@ ip6tables -A INPUT -p ipv6-icmp -j ACCEPT
 
 ---
 
-## 11.6 Reboot-এর পরেও থাকুক
+## 12.6 Reboot-এর পরেও থাকুক
 
 iptables নিয়ম শুধু RAM-এ। Reboot = সব শেষ!
 
@@ -205,10 +205,10 @@ sudo apt install iptables-persistent       # ⚠️ ufw সরে যাবে, 
 sudo netfilter-persistent save             # → /etc/iptables/rules.v4 ও rules.v6
 ```
 
-🔴 **RHEL 9** (নতুন কাজে firewalld/nftables ভালো)
+🔴 **RHEL 9/10** (নতুন কাজে firewalld/nftables ভালো; RHEL 7/8-এ package-এর নাম `iptables-services`)
 
 ```bash
-sudo dnf install iptables-services
+sudo dnf install iptables-nft-services
 sudo systemctl disable --now firewalld
 sudo iptables-save  | sudo tee /etc/sysconfig/iptables
 sudo ip6tables-save | sudo tee /etc/sysconfig/ip6tables
@@ -223,11 +223,13 @@ sudo iptables-restore -t < fw-2026-12-28.v4      # -t = শুধু পরী�
 sudo iptables-restore    < fw-2026-12-28.v4
 ```
 
+⚠️ **প্রতি বদলের পর আবার save।** চালু, বন্ধ, uninstall সহ পুরো জীবনচক্র Module 18-তে, আর ipset থাকলে তার আলাদা save Module 14-তে।
+
 ⭐ শেষ পরীক্ষা সবসময়: **সুবিধামতো সময়ে একবার reboot দিয়ে** দেখুন নিয়ম ফিরেছে।
 
 ---
 
-## 11.7 নিজের জন্য নিয়ম যোগ করার ছাঁচ
+## 12.7 নিজের জন্য নিয়ম যোগ করার ছাঁচ
 
 ```bash
 # Database শুধু app server থেকে
@@ -255,11 +257,11 @@ sudo iptables-restore    < fw-2026-12-28.v4
 
 ## 🧪 Practice
 
-1. 11.2 হাতে টাইপ করে বানান, `test` মেলান।
+1. 12.2 হাতে টাইপ করে বানান, `test` মেলান।
 2. office থেকে দ্রুত ৮ বার 22-তে connect করুন: `for i in $(seq 8); do timeout 1 bash -c 'exec 3<>/dev/tcp/198.51.100.20/22' && echo ok || echo blocked; done`। কয়টা `ok`?
 3. ② নম্বর নিয়ম মুছে `hl-server` থেকে `curl http://198.51.100.10` চেষ্টা করুন, কী হয় ব্যাখ্যা করুন। (office-এ service নেই; `refused` আর `timeout`-এর পার্থক্যটাই উত্তর।)
 4. VM-এ persist করে reboot দিন, `iptables -S` দেখুন।
 
 ---
 
-[⬅ পূর্ববর্তী: iptables Basics](10-iptables-basics.md) | [Course home](README.md) | [পরবর্তী: iptables Advanced ➡](12-iptables-advanced.md)
+[⬅ পূর্ববর্তী: iptables-এর ৫ Table ও ৫ Chain](11-iptables-tables-and-chains.md) | [Course home](README.md) | [পরবর্তী: iptables Advanced ➡](13-iptables-advanced.md)

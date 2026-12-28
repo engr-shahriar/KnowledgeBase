@@ -1,30 +1,30 @@
-# Module 24: Container Hardening: Docker ও Podman
+# Module 28: Container Hardening: Docker ও Podman
 
-[⬅ পূর্ববর্তী: VPN, Bastion ও Zero Trust](23-vpn-bastion-zero-trust.md) | [Course home](README.md) | [পরবর্তী: Logging ও auditd ➡](25-logging-auditd.md)
+[⬅ পূর্ববর্তী: VPN, Bastion ও Zero Trust](27-vpn-bastion-zero-trust.md) | [Course home](README.md) | [পরবর্তী: Logging ও auditd ➡](29-logging-auditd.md)
 
 **Level:** Advanced · **সময়:** ৩ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 24.1 Container মানে VM নয়
+## 28.1 Container মানে VM নয়
 
 VM = আলাদা বাড়ি। Container = একই বাড়ির আলাদা ঘর, **kernel একটাই**। ঘরের দেয়াল পাতলা; kernel-এ ফুটো থাকলে এক ঘর থেকে পুরো বাড়ি। তাই host-এর kernel update container-এর নিরাপত্তারও প্রথম শর্ত।
 
 ---
 
-## 24.2 তিন মারাত্মক ভুল ⚠️⭐
+## 28.2 তিন মারাত্মক ভুল ⚠️⭐
 
 | ভুল | কেন ভয়ংকর |
 |---|---|
 | `-v /var/run/docker.sock:/var/run/docker.sock` | এই socket = host-এর root। Container hack = server শেষ |
 | `--privileged` | ঘরের দেয়ালই তুলে দিলেন |
-| `-p 5432:5432` | পুরো দুনিয়ার জন্য খোলা, ufw-ও থামায় না (Module 16) |
+| `-p 5432:5432` | পুরো দুনিয়ার জন্য খোলা, ufw-ও থামায় না (Module 20) |
 
 আর: কাউকে `docker` group-এ দেওয়া মানে **root দেওয়া**। `docker run -v /:/host ...` দিয়ে সে সব পড়তে পারে।
 
 ---
 
-## 24.3 নিরাপদ docker run, এক এক option
+## 28.3 নিরাপদ docker run, এক এক option
 
 ```bash
 docker run -d --name web \
@@ -82,7 +82,7 @@ secrets:
 
 ---
 
-## 24.4 Image: ভেতরে কী আছে?
+## 28.4 Image: ভেতরে কী আছে?
 
 ```dockerfile
 FROM python:3.13-slim
@@ -112,7 +112,7 @@ docker scout quickview myapp:1.4.2      # বা grype / trivy
 
 ---
 
-## 24.5 Daemon-এর সেটিং
+## 28.5 Daemon-এর সেটিং
 
 `/etc/docker/daemon.json`:
 
@@ -140,7 +140,7 @@ sudo systemctl restart docker
 
 ---
 
-## 24.6 Rootless: সবচেয়ে বড় লাফ ⭐
+## 28.6 Rootless: সবচেয়ে বড় লাফ ⭐
 
 Docker daemon নিজেই root। **Podman** বা **rootless Docker** সাধারণ user হয়ে চলে: container ভেঙে বের হলেও hacker পায় এক সাধারণ user।
 
@@ -152,7 +152,7 @@ ps -eo user,cmd | grep conmon                        # বাইরে আপন
 
 ---
 
-## 24.7 Kubernetes হলে (সংক্ষেপে)
+## 28.7 Kubernetes হলে (সংক্ষেপে)
 
 Namespace-এ Pod Security `restricted`, NetworkPolicy দিয়ে default deny, RBAC-তে `cluster-admin` বিলাবেন না, API server ও etcd internet-এ নয়। বিস্তারিত [DevOps course](../devops/README.md)-এ।
 
@@ -173,4 +173,4 @@ Namespace-এ Pod Security `restricted`, NetworkPolicy দিয়ে default d
 
 ---
 
-[⬅ পূর্ববর্তী: VPN, Bastion ও Zero Trust](23-vpn-bastion-zero-trust.md) | [Course home](README.md) | [পরবর্তী: Logging ও auditd ➡](25-logging-auditd.md)
+[⬅ পূর্ববর্তী: VPN, Bastion ও Zero Trust](27-vpn-bastion-zero-trust.md) | [Course home](README.md) | [পরবর্তী: Logging ও auditd ➡](29-logging-auditd.md)

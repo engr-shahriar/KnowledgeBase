@@ -96,7 +96,7 @@ sudo ufw show listening               # কোন service শুনছে, ক�
 -A ufw-user-input -p tcp --dport 22 -j ufw-user-limit-accept
 ```
 
-পুরোটা বুঝবেন Module 12-তে।
+পুরোটা বুঝবেন Module 13-তে।
 
 ---
 
@@ -235,13 +235,15 @@ docker run -p 127.0.0.1:3306:3306 mysql
 
 **২. Port প্রকাশই করবেন না।** একই Docker network-এর container-রা port publish ছাড়াই কথা বলতে পারে।
 
-**৩. `DOCKER-USER` chain** (Module 16-এ বিস্তারিত)।
+**৩. `DOCKER-USER` chain** (Module 20-এ বিস্তারিত)।
 
 ---
 
 ## 09.10 UFW-এর সীমা
 
-UFW যথেষ্ট নয় যখন: হাজার IP-র blocklist, দেশভিত্তিক block, জটিল NAT, প্রতি-IP connection সীমা, বা অনেক server একসাথে। তখন nftables (Module 13–15)।
+শুধু হাজার IP-র blocklist লাগলে ufw রেখেই **ipset** জুড়ে দিন (Module 14)।
+
+UFW যথেষ্ট নয় যখন: দেশভিত্তিক block, জটিল NAT, প্রতি-IP connection সীমা, বা অনেক server একসাথে। তখন nftables (Module 15–17)।
 
 ⚠️ Debian/Ubuntu-তে `ufw` আর `iptables-persistent` package একসাথে থাকতে পারে না। একটা বসালে অন্যটা সরে যায়। এটা ইচ্ছাকৃত: এক বাড়িতে দুই দারোয়ান-প্রধান নয়।
 

@@ -1,12 +1,12 @@
-# Module 22: Web Server, TLS ও Database: খোলা দরজাগুলো শক্ত করা
+# Module 26: Web Server, TLS ও Database: খোলা দরজাগুলো শক্ত করা
 
-[⬅ পূর্ববর্তী: SELinux ও AppArmor](21-selinux-apparmor.md) | [Course home](README.md) | [পরবর্তী: VPN, Bastion ও Zero Trust ➡](23-vpn-bastion-zero-trust.md)
+[⬅ পূর্ববর্তী: SELinux ও AppArmor](25-selinux-apparmor.md) | [Course home](README.md) | [পরবর্তী: VPN, Bastion ও Zero Trust ➡](27-vpn-bastion-zero-trust.md)
 
 **Level:** Advanced · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 22.1 খোলা দরজাই সবচেয়ে বিপদের
+## 26.1 খোলা দরজাই সবচেয়ে বিপদের
 
 Firewall 80/443 খোলা রাখে, রাখতেই হবে। তাই আজকের বেশিরভাগ হামলা আসে **website দিয়েই**: পুরনো WordPress plugin, দুর্বল login, খোলা admin panel। Firewall এখানে সাহায্য করতে পারে না, খামের ভেতরের চিঠি সে পড়ে না।
 
@@ -17,7 +17,7 @@ Internet ─► nginx (443, TLS) ─► app (127.0.0.1:8000) ─► DB (127.0.0.
 
 ---
 
-## 22.2 nginx hardening
+## 26.2 nginx hardening
 
 ```nginx
 # /etc/nginx/conf.d/00-hardening.conf   (http অংশে)
@@ -105,7 +105,7 @@ curl -sI https://example.com | grep -iE 'server|strict|content'
 
 ---
 
-## 22.3 TLS certificate (Let's Encrypt)
+## 26.3 TLS certificate (Let's Encrypt)
 
 ```bash
 sudo apt install certbot python3-certbot-nginx
@@ -124,7 +124,7 @@ echo | openssl s_client -connect example.com:443 -servername example.com 2>/dev/
 
 ---
 
-## 22.4 WAF: চিঠিও পড়ে যে দারোয়ান
+## 26.4 WAF: চিঠিও পড়ে যে দারোয়ান
 
 **WAF** (Web Application Firewall) request-এর ভেতরটা দেখে: `' OR 1=1 --` (SQL injection) বা `<script>` থাকলে আটকায়।
 
@@ -140,7 +140,7 @@ echo | openssl s_client -connect example.com:443 -servername example.com 2>/dev/
 
 ---
 
-## 22.5 Database: কখনো রাস্তায় নয় ⭐⭐
+## 26.5 Database: কখনো রাস্তায় নয় ⭐⭐
 
 | Database | File | লাইন |
 |---|---|---|
@@ -177,7 +177,7 @@ ssh -L 15432:127.0.0.1:5432 rahim@web1     # laptop-এর 15432 → server-এ�
 
 ---
 
-## 22.6 ভুলে যাওয়া দরজা
+## 26.6 ভুলে যাওয়া দরজা
 
 - phpMyAdmin, Adminer, Jenkins, Grafana, Portainer, Webmin: VPN-এর পেছনে
 - `/server-status`, `/metrics`, `/debug`, `/actuator`: ভেতরের IP শুধু
@@ -202,4 +202,4 @@ ssh -L 15432:127.0.0.1:5432 rahim@web1     # laptop-এর 15432 → server-এ�
 
 ---
 
-[⬅ পূর্ববর্তী: SELinux ও AppArmor](21-selinux-apparmor.md) | [Course home](README.md) | [পরবর্তী: VPN, Bastion ও Zero Trust ➡](23-vpn-bastion-zero-trust.md)
+[⬅ পূর্ববর্তী: SELinux ও AppArmor](25-selinux-apparmor.md) | [Course home](README.md) | [পরবর্তী: VPN, Bastion ও Zero Trust ➡](27-vpn-bastion-zero-trust.md)

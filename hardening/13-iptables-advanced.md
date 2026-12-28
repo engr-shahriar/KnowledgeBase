@@ -1,12 +1,12 @@
-# Module 12: iptables Advanced: Rate limit, ipset, NAT ও Trace
+# Module 13: iptables Advanced: Rate limit, ipset, NAT ও Trace
 
-[⬅ পূর্ববর্তী: iptables দিয়ে পূর্ণ Server Firewall](11-iptables-server-firewall.md) | [Course home](README.md) | [পরবর্তী: nftables Basics ➡](13-nftables-basics.md)
+[⬅ পূর্ববর্তী: iptables দিয়ে পূর্ণ Server Firewall](12-iptables-server-firewall.md) | [Course home](README.md) | [পরবর্তী: ipset গভীরে ➡](14-ipset.md)
 
 **Level:** Advanced · **সময়:** ৫ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 12.1 তিন ধরনের "বেশি হয়ে যাচ্ছে"
+## 13.1 তিন ধরনের "বেশি হয়ে যাচ্ছে"
 
 | Module | প্রশ্ন | হিসাব |
 |---|---|---|
@@ -50,7 +50,7 @@ Lab-এ ৬টা খোলার চেষ্টা: ৩টা সফল, ৪�
 
 ---
 
-## 12.2 ipset: হাজার IP, এক নিয়ম ⭐
+## 13.2 ipset: হাজার IP, এক নিয়ম ⭐
 
 ১০,০০০ খারাপ IP-র জন্য ১০,০০০ নিয়ম লিখলে প্রতিটা packet ১০,০০০ লাইন পড়বে। ipset হলো অভিধানের মতো: এক ঝলকে "আছে/নেই"।
 
@@ -76,11 +76,13 @@ ipset save > /etc/ipset.conf          # reboot-এর জন্য রাখা
 ipset restore -! < /etc/ipset.conf    # -! = আগে থেকে থাকলে সমস্যা নেই
 ```
 
+এটা শুধু স্বাদ নেওয়া। সব ধরন, auto-ban, `swap`, ufw/Docker-এর সাথে জোড়া: **পরের module (14)** পুরোটাই ipset।
+
 ⚠️ Boot-এ iptables নিয়মের **আগে** ipset restore হতে হবে (🟠 package `ipset-persistent`)। nftables-এ এই ঝামেলাই নেই, set built-in।
 
 ---
 
-## 12.3 অদ্ভুত packet (scan-এর ছদ্মবেশ)
+## 13.3 অদ্ভুত packet (scan-এর ছদ্মবেশ)
 
 ```bash
 # কোনো flag নেই (NULL scan)
@@ -97,7 +99,7 @@ iptables -t raw -A PREROUTING -p tcp --tcp-flags SYN,FIN SYN,FIN -j DROP
 
 ---
 
-## 12.4 NAT: খামের ঠিকানা বদল
+## 13.4 NAT: খামের ঠিকানা বদল
 
 `hl-server`-এর পেছনে `db` (10.0.0.50) লুকানো। তার private IP internet-এ অচল।
 
@@ -138,7 +140,7 @@ iptables -A FORWARD -i wan0 -p tcp -d 10.0.0.50 --dport 80 -m conntrack --ctstat
 
 ---
 
-## 12.5 বের হওয়া নিয়ন্ত্রণ (egress)
+## 13.5 বের হওয়া নিয়ন্ত্রণ (egress)
 
 ```bash
 iptables -A OUTPUT -o lo -j ACCEPT
@@ -159,7 +161,7 @@ iptables -A OUTPUT -m owner --uid-owner www-data -p tcp --dport 25 -j REJECT
 
 ---
 
-## 12.6 Troubleshooting: packet হারাল কোথায়? ⭐
+## 13.6 Troubleshooting: packet হারাল কোথায়? ⭐
 
 **ধাপ ১: Counter।**
 
@@ -181,7 +183,7 @@ iptables -t raw -D PREROUTING -s 198.51.100.66 -p tcp --dport 3306 -j TRACE   # 
 
 ---
 
-## 12.7 conntrack-এর খাতা ভরে গেলে
+## 13.7 conntrack-এর খাতা ভরে গেলে
 
 `dmesg`-এ `nf_conntrack: table full, dropping packet` মানে স্মৃতির খাতা ভর্তি, নতুন অতিথি ফেরত যাচ্ছে।
 
@@ -190,11 +192,11 @@ sysctl net.netfilter.nf_conntrack_count net.netfilter.nf_conntrack_max
 sudo sysctl -w net.netfilter.nf_conntrack_max=262144       # স্থায়ী: /etc/sysctl.d/
 ```
 
-সাধারণ traffic বাড়লে বাড়ান; হামলা হলে আগে কারণ থামান (Module 27)।
+সাধারণ traffic বাড়লে বাড়ান; হামলা হলে আগে কারণ থামান (Module 31)।
 
 ---
 
-## 12.8 nftables-এ অনুবাদ
+## 13.8 nftables-এ অনুবাদ
 
 ```bash
 iptables-translate -A INPUT -p tcp --dport 22 -s 198.51.100.10 -m conntrack --ctstate NEW -j ACCEPT
@@ -204,7 +206,7 @@ iptables-translate -A INPUT -p tcp --dport 22 -s 198.51.100.10 -m conntrack --ct
 nft 'add rule ip filter INPUT ip saddr 198.51.100.10 tcp dport 22 ct state new counter accept'
 ```
 
-পুরো firewall: `iptables-save > fw.v4 && iptables-restore-translate -f fw.v4 > fw.nft`। ফলটা কাঁচা, set দিয়ে গুছিয়ে নিন। চলুন সেই নতুন ভাষায়।
+পুরো firewall: `iptables-save > fw.v4 && iptables-restore-translate -f fw.v4 > fw.nft`। ফলটা কাঁচা, set দিয়ে গুছিয়ে নিন। সেই নতুন ভাষা শুরু Module 15-তে; তার আগে ipset।
 
 ---
 
@@ -219,10 +221,10 @@ nft 'add rule ip filter INPUT ip saddr 198.51.100.10 tcp dport 22 ct state new c
 ## 🧪 Practice (netlab)
 
 1. ipset দিয়ে hacker block করে `test` চালান, তারপর `timeout 20` দিয়ে ২০ সেকেন্ড পর নিজে খুলে যাওয়া দেখুন।
-2. 12.4-এর port forward বানান, FORWARD নিয়মটা ইচ্ছা করে বাদ দিয়ে দেখুন কী হয়।
+2. 13.4-এর port forward বানান, FORWARD নিয়মটা ইচ্ছা করে বাদ দিয়ে দেখুন কী হয়।
 3. hacker থেকে `nmap -sX -p 80 198.51.100.20` (Xmas scan) চালিয়ে counter-এ ধরুন।
-4. আপনার Module 11-এর firewall `iptables-restore-translate` দিয়ে অনুবাদ করুন।
+4. আপনার Module 12-এর firewall `iptables-restore-translate` দিয়ে অনুবাদ করুন।
 
 ---
 
-[⬅ পূর্ববর্তী: iptables দিয়ে পূর্ণ Server Firewall](11-iptables-server-firewall.md) | [Course home](README.md) | [পরবর্তী: nftables Basics ➡](13-nftables-basics.md)
+[⬅ পূর্ববর্তী: iptables দিয়ে পূর্ণ Server Firewall](12-iptables-server-firewall.md) | [Course home](README.md) | [পরবর্তী: ipset গভীরে ➡](14-ipset.md)

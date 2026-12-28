@@ -1,12 +1,12 @@
-# Module 14: nftables দিয়ে পূর্ণ Server Firewall
+# Module 16: nftables দিয়ে পূর্ণ Server Firewall
 
-[⬅ পূর্ববর্তী: nftables Basics](13-nftables-basics.md) | [Course home](README.md) | [পরবর্তী: nftables Advanced ➡](15-nftables-advanced.md)
+[⬅ পূর্ববর্তী: nftables Basics](15-nftables-basics.md) | [Course home](README.md) | [পরবর্তী: nftables Advanced ➡](17-nftables-advanced.md)
 
 **Level:** Intermediate → Advanced · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 14.1 Command নয়, file ⭐
+## 16.1 Command নয়, file ⭐
 
 পেশাদাররা nftables হাতে command দিয়ে চালান না, পুরো firewall একটা **file**-এ লেখেন:
 
@@ -23,7 +23,7 @@
 
 ---
 
-## 14.2 শুরু: চলক ও পরিষ্কার
+## 16.2 শুরু: চলক ও পরিষ্কার
 
 ```nft
 #!/usr/sbin/nft -f
@@ -48,7 +48,7 @@ delete table inet fw
 
 ---
 
-## 14.3 Set: তালিকা
+## 16.3 Set: তালিকা
 
 ```nft
     set blocklist4 {
@@ -77,7 +77,7 @@ nft delete element inet fw blocklist4 '{ 198.51.100.66 }'
 
 ---
 
-## 14.4 input chain, লাইন ধরে ধরে ⭐
+## 16.4 input chain, লাইন ধরে ধরে ⭐
 
 ```nft
     chain input {
@@ -108,14 +108,14 @@ nft delete element inet fw blocklist4 '{ 198.51.100.66 }'
 | `iif "lo" accept` | নিজের সাথে কথা |
 | `ct state vmap { ... }` | **vmap** = "মান দেখে সিদ্ধান্ত"-র টেবিল। এক লাইনে তিন নিয়ম |
 | `ip saddr @blocklist4` | `@` মানে "এই set-এ আছে?" |
-| `limit rate 5/second burst 10 packets` | টোকেনের বাক্স (Module 11) |
+| `limit rate 5/second burst 10 packets` | টোকেনের বাক্স (Module 12) |
 | `icmpv6 type { nd-... }` | IPv6 বেঁচে থাকার জন্য জরুরি বার্তা |
 | `jump ssh_guard` | অন্য তাকে গিয়ে দেখো |
 | `counter` (শেষে) | কতগুলো কিছুতেই মেলেনি |
 
 ---
 
-## 14.5 SSH পাহারা: প্রতি IP-র আলাদা হিসাব
+## 16.5 SSH পাহারা: প্রতি IP-র আলাদা হিসাব
 
 ```nft
     set ssh_flood4 {
@@ -160,18 +160,18 @@ counter packets 2 bytes 120 drop
 
 ---
 
-## 14.6 বাকি দুই দরজা
+## 16.6 বাকি দুই দরজা
 
 ```nft
     chain forward { type filter hook forward priority filter; policy drop; }
     chain output  { type filter hook output  priority filter; policy accept; }
 ```
 
-⚠️ এই server-এ **Docker** থাকলে `forward`-এ `policy drop` দিলে container-এর network থেমে যাবে: nftables-এ এক table-এর `accept` অন্য table-এর `drop`-কে হারাতে পারে না। তখন এই `forward` chain-টা বাদ দিন আর Module 16-এর Docker অংশ দেখুন।
+⚠️ এই server-এ **Docker** থাকলে `forward`-এ `policy drop` দিলে container-এর network থেমে যাবে: nftables-এ এক table-এর `accept` অন্য table-এর `drop`-কে হারাতে পারে না। তখন এই `forward` chain-টা বাদ দিন আর Module 20-এর Docker অংশ দেখুন।
 
 ---
 
-## 14.7 প্রয়োগের ধাপ ⭐⭐
+## 16.7 প্রয়োগের ধাপ ⭐⭐
 
 ```bash
 # ০. OFFICE4 / OFFICE6 নিজের IP দিয়ে বদলান! (জানতে: echo $SSH_CLIENT)
@@ -204,7 +204,7 @@ office   198.51.100.20     open      open      open      timeout   timeout   yes
 
 ---
 
-## 14.8 Log পড়া
+## 16.8 Log পড়া
 
 ```bash
 sudo journalctl -k -g 'NFT-DROP' -n 20
@@ -218,7 +218,7 @@ NFT-DROP: IN=wan0 OUT= MAC=... SRC=198.51.100.66 DST=198.51.100.20 LEN=60 ... PR
 
 ---
 
-## 14.9 নিজের server-এর জন্য বদল
+## 16.9 নিজের server-এর জন্য বদল
 
 | Server | যোগ করুন (`tcp dport $WEB`-এর নিচে) |
 |---|---|
@@ -248,4 +248,4 @@ NFT-DROP: IN=wan0 OUT= MAC=... SRC=198.51.100.66 DST=198.51.100.20 LEN=60 ... PR
 
 ---
 
-[⬅ পূর্ববর্তী: nftables Basics](13-nftables-basics.md) | [Course home](README.md) | [পরবর্তী: nftables Advanced ➡](15-nftables-advanced.md)
+[⬅ পূর্ববর্তী: nftables Basics](15-nftables-basics.md) | [Course home](README.md) | [পরবর্তী: nftables Advanced ➡](17-nftables-advanced.md)

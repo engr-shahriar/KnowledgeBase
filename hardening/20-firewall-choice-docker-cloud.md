@@ -1,12 +1,12 @@
-# Module 16: Firewall বাছাই, Docker, Cloud ও Troubleshooting
+# Module 20: firewalld, Docker, Cloud ও Troubleshooting
 
-[⬅ পূর্ববর্তী: nftables Advanced](15-nftables-advanced.md) | [Course home](README.md) | [পরবর্তী: fail2ban ও CrowdSec ➡](17-fail2ban-crowdsec.md)
+[⬅ পূর্ববর্তী: তুলনা ও সিদ্ধান্ত](19-firewall-comparison.md) | [Course home](README.md) | [পরবর্তী: fail2ban ও CrowdSec ➡](21-fail2ban-crowdsec.md)
 
 **Level:** Advanced · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ
 
 ---
 
-## 16.1 কোনটা নেব? ⭐
+## 20.1 কোনটা নেব? ⭐
 
 | আপনি / আপনার server | বাছুন |
 |---|---|
@@ -14,6 +14,8 @@
 | RHEL/Rocky/Alma | **firewalld** |
 | বড় তালিকা, জটিল নিয়ম, automation | **nftables** |
 | পুরনো server, আগে থেকে iptables | iptables রাখুন, নতুন করে বানালে nftables |
+
+পাঁচ tool-এর পূর্ণ তুলনা, ভালো-মন্দ ও সিদ্ধান্তের গাছ: [Module 19](19-firewall-comparison.md)।
 
 **এক server, এক দারোয়ান-প্রধান।** কে এখন কাজ করছে:
 
@@ -25,7 +27,7 @@ sudo nft list ruleset | grep -E '^table'
 
 ---
 
-## 16.2 firewalld: Red Hat-এর দারোয়ান (সংক্ষেপে)
+## 20.2 firewalld: Red Hat-এর দারোয়ান (সংক্ষেপে)
 
 মূল ধারণা **zone** = বিশ্বাসের মাত্রা। বাসা, অফিস, রাস্তা: একেক জায়গায় একেক সতর্কতা।
 
@@ -58,7 +60,7 @@ sudo firewall-cmd --reload
 
 ---
 
-## 16.3 Docker ও firewall ⭐⭐
+## 20.3 Docker ও firewall ⭐⭐
 
 **সমস্যা:** `-p 3306:3306` দিলে Docker PREROUTING-এ DNAT করে, packet যায় FORWARD দিয়ে। আপনার INPUT নিয়ম তাকে দেখেই না।
 
@@ -106,13 +108,13 @@ table ip my-docker-guard {
 }
 ```
 
-`drop` চূড়ান্ত (Module 15), তাই Docker-এর accept একে হারাতে পারে না।
+`drop` চূড়ান্ত (Module 17), তাই Docker-এর accept একে হারাতে পারে না।
 
 **যাচাই সবসময় বাইরে থেকে:** অন্য machine-এ `nmap -Pn -p 3306,8080 server`।
 
 ---
 
-## 16.4 Cloud firewall: গেটের বাইরে আরেক গেট
+## 20.4 Cloud firewall: গেটের বাইরে আরেক গেট
 
 | Cloud | নাম |
 |---|---|
@@ -127,7 +129,7 @@ table ip my-docker-guard {
 
 ---
 
-## 16.5 Troubleshooting: পাঁচ প্রশ্ন ⭐⭐
+## 20.5 Troubleshooting: পাঁচ প্রশ্ন ⭐⭐
 
 "Site খুলছে না!" আন্দাজ নয়, ক্রমে:
 
@@ -156,7 +158,7 @@ table ip my-docker-guard {
 
 ---
 
-## 16.6 Firewall-এর নিয়মিত পরীক্ষা
+## 20.6 Firewall-এর নিয়মিত পরীক্ষা
 
 | কখন | কী |
 |---|---|
@@ -185,4 +187,4 @@ Config Git-এ রাখুন (password ছাড়া)। "কে, কবে,
 
 ---
 
-[⬅ পূর্ববর্তী: nftables Advanced](15-nftables-advanced.md) | [Course home](README.md) | [পরবর্তী: fail2ban ও CrowdSec ➡](17-fail2ban-crowdsec.md)
+[⬅ পূর্ববর্তী: তুলনা ও সিদ্ধান্ত](19-firewall-comparison.md) | [Course home](README.md) | [পরবর্তী: fail2ban ও CrowdSec ➡](21-fail2ban-crowdsec.md)
