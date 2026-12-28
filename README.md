@@ -141,7 +141,7 @@ Linux administration-এর সবকিছু, প্রতিটি command-�
 
 ### Asterisk Administrator: শূন্য থেকে Expert
 
-Folder: [`asterisk/`](asterisk/README.md) · ৩৯টি module · Beginner → Expert
+Folder: [`asterisk/`](asterisk/README.md) · ৪০টি module · Beginner → Expert
 
 Asterisk PBX-এর সবকিছু সহজ ভাষায়, প্রতিটি command ও option উদাহরণসহ: SIP/RTP, PJSIP ও chan_sip, dialplan, queue, recording ও retention, AstDB, external DB, CDR/CEL, AGI, AMI, ARI, AI voice, ACL ও fail2ban, SIPS/TLS, SRTP, WebRTC, logging ও remote log, SIP debugging, sngrep, Wireshark, SIPp, Homer, Grafana, FreePBX, Kamailio, troubleshooting playbook আর cheatsheet।
 
@@ -186,6 +186,7 @@ Asterisk PBX-এর সবকিছু সহজ ভাষায়, প্র�
 | Expert | 37 | [Troubleshooting Playbook: সমস্যা → ধাপে ধাপে সমাধান](asterisk/37-troubleshooting-playbook.md) |
 | Expert | 38 | [Cheatsheet: এক জায়গায় সব](asterisk/38-cheatsheet.md) |
 | Expert | 39 | [Expert হওয়ার পথ: Capstone, Interview, Roadmap](asterisk/39-expert-path.md) |
+| Expert | 40 | [Project: Asterisk + ARI + AI Agent, ধাপে ধাপে](asterisk/40-ari-ai-agent-step-by-step.md) |
 
 ### Agentic AI: শূন্য থেকে Expert
 

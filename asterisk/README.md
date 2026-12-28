@@ -99,6 +99,7 @@
 | 37 | [Troubleshooting Playbook: সমস্যা → ধাপে ধাপে সমাধান](37-troubleshooting-playbook.md) | লক্ষণ → কারণ → সমাধান: register, call, কণ্ঠ, কাটা, hack |
 | 38 | [Cheatsheet: এক জায়গায় সব](38-cheatsheet.md) | Command, option, code, port, config নমুনা, check script |
 | 39 | [Expert হওয়ার পথ: Capstone, Interview, Roadmap](39-expert-path.md) | Design, capstone project, ২০ interview প্রশ্ন, ৯০ দিনের roadmap |
+| 40 | [Project: Asterisk + ARI + AI Agent, ধাপে ধাপে](40-ari-ai-agent-step-by-step.md) | একটা call শুরু থেকে শেষ, `externalMedia` ভেঙে বোঝা, পূর্ণ Python agent, barge-in, tool, মানুষের কাছে transfer |
 
 ---
 
@@ -123,7 +124,7 @@
 | SIPS / SIP over TLS | [Module 23](23-tls-and-sips.md) |
 | SRTP | [Module 24](24-srtp.md) |
 | WebRTC, WebSocket (WSS) | [Module 25](25-webrtc-and-wss.md) |
-| AI voice bot | [Module 20](20-ai-voice-and-media-streaming.md) |
+| AI voice bot, ARI + AI agent | [Module 20](20-ai-voice-and-media-streaming.md), ⭐ [Module 40](40-ari-ai-agent-step-by-step.md) |
 | প্রতিদিনের tool | [Module 29](29-sngrep.md), [Module 30](30-tcpdump-wireshark-tshark.md), [Module 31](31-sipp-load-testing.md), [Module 32](32-homer-and-hep.md), [Module 33](33-prometheus-grafana-monitoring.md) |
 | সমস্যা → সমাধান | [Module 37](37-troubleshooting-playbook.md) |
 | Cheatsheet | [Module 38](38-cheatsheet.md) |

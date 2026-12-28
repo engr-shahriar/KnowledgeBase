@@ -1,6 +1,6 @@
 # Module 39: Expert হওয়ার পথ: Capstone, Interview, Roadmap
 
-[⬅ পূর্ববর্তী: Cheatsheet: এক জায়গায় সব](38-cheatsheet.md) | [Course home](README.md)
+[⬅ পূর্ববর্তী: Cheatsheet: এক জায়গায় সব](38-cheatsheet.md) | [Course home](README.md) | [পরবর্তী: Project: Asterisk + ARI + AI Agent, ধাপে ধাপে ➡](40-ari-ai-agent-step-by-step.md)
 
 **Level:** Expert · **সময়:** ২–৪ সপ্তাহ · **Hands-on:** হ্যাঁ
 
@@ -153,4 +153,4 @@ Linux গভীরভাবে ([course](../linux/README.md)), Git ([course](../
 
 ---
 
-[⬅ পূর্ববর্তী: Cheatsheet: এক জায়গায় সব](38-cheatsheet.md) | [Course home](README.md)
+[⬅ পূর্ববর্তী: Cheatsheet: এক জায়গায় সব](38-cheatsheet.md) | [Course home](README.md) | [পরবর্তী: Project: Asterisk + ARI + AI Agent, ধাপে ধাপে ➡](40-ari-ai-agent-step-by-step.md)

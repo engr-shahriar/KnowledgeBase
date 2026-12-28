@@ -153,6 +153,8 @@ curl -s -u myapp:MySecret -X POST \
 
 একটা নতুন channel তৈরি হয় যা RTP পাঠায় `10.0.0.20:4000`-এ। এটাকে caller-এর সাথে একই bridge-এ ঢোকান।
 
+⭐ RTP-র বদলে WebSocket দিয়ে একই কাজ, আর তার সাথে আসল AI জোড়া: **[Module 40](40-ari-ai-agent-step-by-step.md)**।
+
 ---
 
 ## 20.6 ভালো voice agent-এর নকশা

@@ -6,6 +6,8 @@
 
 ---
 
+> 💡 ARI দিয়ে পূর্ণ AI ফোন সহকারী বানাতে চাইলে এই module আর [Module 20](20-ai-voice-and-media-streaming.md) শেষ করে যান **[Module 40](40-ari-ai-agent-step-by-step.md)**-এ: প্রতিটা command ভেঙে বোঝানো, সাথে চালানোর মতো code।
+
 ## 19.1 ধারণা
 
 ARI (Asterisk REST Interface) = **REST** (আদেশ) + **WebSocket** (ঘটনা)।

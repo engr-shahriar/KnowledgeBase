@@ -1,0 +1,21 @@
+[Unit]
+Description=Asterisk ARI AI voice agent
+After=network-online.target asterisk.service
+Wants=network-online.target
+
+[Service]
+User=ai-agent
+WorkingDirectory=/opt/ai-agent
+EnvironmentFile=/etc/ai-agent.env
+ExecStart=/opt/ai-agent/venv/bin/python /opt/ai-agent/agent.py
+KillSignal=SIGINT
+TimeoutStopSec=15
+Restart=always
+RestartSec=2
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
