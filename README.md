@@ -263,6 +263,55 @@ Folder: [`hardening/`](hardening/README.md) · ৩৭টি module + lab · Begi
 | Mastery | 36 | [Troubleshooting Playbook ও Cheatsheet](hardening/36-troubleshooting-cheatsheet.md) |
 | Mastery | 37 | [Capstone, Interview ও Expert Roadmap](hardening/37-capstone-interview-roadmap.md) |
 
+### Ceph Storage: শূন্য থেকে Expert
+
+Folder: [`ceph/`](ceph/README.md) · ৪০টি module + lab · Beginner → Expert
+
+Ceph distributed storage একদম সহজ ভাষায়: ধারণা, hardware ও capacity হিসাব, **cephadm দিয়ে installation** (আর হাতে), OSD/BlueStore, CRUSH, erasure coding, RBD, CephFS, S3 (RGW), NFS/SMB/NVMe-oF, Proxmox/KVM/OpenStack, Kubernetes (Rook), monitoring, performance, security, upgrade, disaster recovery, আর গভীর **troubleshooting** (PG down/inconsistent/unfound, ভরা cluster, MON উদ্ধার)। সাথে laptop-এ চলা আসল ৪-node `mini-ceph` lab।
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 01 | [Storage ও Ceph পরিচিতি: একটা Disk থেকে হাজার Disk](ceph/01-storage-and-ceph-intro.md) |
+| Beginner | 02 | [Ceph-এর ভেতরের মানুষগুলো: MON, MGR, OSD, MDS, RGW](ceph/02-architecture.md) |
+| Beginner | 03 | [Data কোথায় যায়: Object → PG → CRUSH → OSD](ceph/03-objects-pg-crush.md) |
+| Beginner | 04 | [Lab: ৫ মিনিটে নিজের laptop-এ আসল Ceph](ceph/04-lab-mini-ceph.md) |
+| Beginner | 05 | [Hardware, Network ও Capacity: কেনার আগে হিসাব](ceph/05-hardware-and-capacity.md) |
+| Beginner | 06 | [Server প্রস্তুতি: Install-এর আগের তালিকা](ceph/06-server-preparation.md) |
+| Beginner | 07 | [Installation: cephadm দিয়ে পূর্ণ Cluster](ceph/07-installation-cephadm.md) |
+| Beginner | 08 | [CLI, `ceph -s` পড়া, Config ও Dashboard](ceph/08-cli-status-config-dashboard.md) |
+| Intermediate | 09 | [cephadm Orchestrator: Host, Label ও Service Spec](ceph/09-orchestrator-hosts-specs.md) |
+| Intermediate | 10 | [OSD ও BlueStore: Disk-এর ভেতরের জগৎ](ceph/10-osd-and-bluestore.md) |
+| Intermediate | 11 | [Pool ও Replication: নিয়মের বাক্স](ceph/11-pools-and-replication.md) |
+| Intermediate | 12 | [PG সংখ্যা, Autoscaler ও Balancer](ceph/12-pg-autoscaler-balancer.md) |
+| Intermediate | 13 | [CRUSH Map: Rack, Device Class ও নিজের নিয়ম](ceph/13-crush-map.md) |
+| Intermediate | 14 | [Erasure Coding: কম জায়গায় একই নিরাপত্তা](ceph/14-erasure-coding.md) |
+| Intermediate | 15 | [CephX: User, Key ও অনুমতি](ceph/15-cephx-users-and-keys.md) |
+| Services | 16 | [RBD: Network-এর ওপারে একটা Hard Disk](ceph/16-rbd-basics.md) |
+| Services | 17 | [RBD Advanced: Snapshot, Clone, Backup, Encryption](ceph/17-rbd-advanced.md) |
+| Services | 18 | [CephFS: সবাই মিলে একটা Folder](ceph/18-cephfs-basics.md) |
+| Services | 19 | [CephFS Advanced: Multi-MDS, Subvolume, Layout, Client নিয়ন্ত্রণ](ceph/19-cephfs-advanced.md) |
+| Services | 20 | [RGW: নিজের Amazon S3](ceph/20-rgw-s3-basics.md) |
+| Services | 21 | [RGW Advanced: Versioning, Policy, Lifecycle, Object Lock, Account](ceph/21-rgw-advanced.md) |
+| Services | 22 | [NFS, SMB ও NVMe-oF: যারা Ceph-এর ভাষা জানে না](ceph/22-nfs-smb-nvmeof.md) |
+| Services | 23 | [Proxmox, KVM/libvirt ও OpenStack-এর সাথে Ceph](ceph/23-proxmox-kvm-openstack.md) |
+| Services | 24 | [Kubernetes: Rook ও ceph-csi](ceph/24-kubernetes-rook-csi.md) |
+| Operations | 25 | [Monitoring: Prometheus, Grafana ও Alert](ceph/25-monitoring-and-alerting.md) |
+| Operations | 26 | [Log ও Debug: ভেতরের খবর বের করা](ceph/26-logs-and-debug-tools.md) |
+| Operations | 27 | [রোজকার কাজ: Reboot, Disk বদল, Server যোগ-বিয়োগ](ceph/27-day2-operations.md) |
+| Operations | 28 | [Recovery, Backfill, Scrub ও mClock](ceph/28-recovery-scrub-mclock.md) |
+| Operations | 29 | [Performance: মাপা, খোঁজা, বাড়ানো](ceph/29-performance.md) |
+| Operations | 30 | [Security: Ceph-কে তালা দেওয়া](ceph/30-security.md) |
+| Operations | 31 | [Upgrade: চলন্ত গাড়ির চাকা বদল](ceph/31-upgrade.md) |
+| Operations | 32 | [Backup ও Disaster Recovery: আগুন লাগলে কী হবে](ceph/32-backup-and-disaster-recovery.md) |
+| Operations | 33 | [হাতে বানানো Cluster: ভেতরের যন্ত্রাংশ চেনা](ceph/33-manual-deployment.md) |
+| Troubleshooting | 34 | [Troubleshooting-এর পদ্ধতি ও Health Code অভিধান](ceph/34-troubleshooting-method.md) |
+| Troubleshooting | 35 | [Troubleshooting: OSD, Disk ও ভরা Cluster](ceph/35-troubleshooting-osd-disk.md) |
+| Troubleshooting | 36 | [Troubleshooting: PG আটকে গেছে, নষ্ট বা হারানো Object](ceph/36-troubleshooting-pg.md) |
+| Troubleshooting | 37 | [Troubleshooting: MON, MGR ও পুরো Cluster উদ্ধার](ceph/37-troubleshooting-mon-mgr.md) |
+| Troubleshooting | 38 | [Troubleshooting: Client, CephFS, RBD, S3, Network ও cephadm](ceph/38-troubleshooting-clients-services.md) |
+| Mastery | 39 | [Cheatsheet: দেয়ালে টাঙানোর পাতা](ceph/39-cheatsheet.md) |
+| Mastery | 40 | [Capstone, Interview ও Roadmap](ceph/40-capstone-interview-roadmap.md) |
+
 ### Upwork Freelancing: শূন্য থেকে নিয়মিত আয়
 
 Folder: [`upwork/`](upwork/README.md) · ২৮টি module + template ও calculator · Beginner → Expert

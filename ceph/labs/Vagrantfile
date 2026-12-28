@@ -1,0 +1,22 @@
+# ৪টা VM, প্রতিটায় OS ছাড়া ২টা খালি 20 GB disk। VirtualBox provider।
+# RAM কম হলে NODES = 3 করুন।
+NODES = 4
+Vagrant.configure("2") do |c|
+  c.vm.box = "bento/ubuntu-24.04"
+  (1..NODES).each do |i|
+    c.vm.define "ceph#{i}" do |n|
+      n.vm.hostname = "ceph#{i}"
+      n.vm.network "private_network", ip: "192.168.50.1#{i}"
+      n.vm.disk :disk, name: "osd-a", size: "20GB"
+      n.vm.disk :disk, name: "osd-b", size: "20GB"
+      n.vm.provider("virtualbox") { |v| v.memory = 4096; v.cpus = 2 }
+      n.vm.provision "shell", inline: <<~SH
+        sed -i '/^127.0.[12].1.*ceph/d' /etc/hosts
+        for k in $(seq #{NODES}); do echo "192.168.50.1$k ceph$k" >> /etc/hosts; done
+        apt-get update -q
+        DEBIAN_FRONTEND=noninteractive apt-get install -yq podman lvm2 chrony python3 curl jq
+        systemctl enable --now chrony
+      SH
+    end
+  end
+end

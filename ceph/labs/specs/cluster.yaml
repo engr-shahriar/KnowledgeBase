@@ -1,0 +1,28 @@
+# পুরো cluster-এর hosts ও মূল service। চালান: ceph orch apply -i cluster.yaml --dry-run
+service_type: host
+hostname: ceph1
+addr: 192.168.50.11
+labels: [_admin, mon, mgr, osd]
+location: {root: default, rack: rack1}
+---
+service_type: host
+hostname: ceph2
+addr: 192.168.50.12
+labels: [_admin, mon, mgr, mds, osd, rgw]
+location: {root: default, rack: rack2}
+---
+service_type: host
+hostname: ceph3
+addr: 192.168.50.13
+labels: [mon, mds, osd, rgw]
+location: {root: default, rack: rack3}
+---
+service_type: mon
+placement: {label: mon, count: 3}
+---
+service_type: mgr
+placement: {label: mgr, count: 2}
+---
+service_type: mds
+service_id: cephfs
+placement: {label: mds, count: 2}

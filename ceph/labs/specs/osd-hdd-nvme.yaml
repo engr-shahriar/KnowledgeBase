@@ -1,0 +1,23 @@
+# HDD-তে data, NVMe-তে DB/WAL। আগে --dry-run!
+service_type: osd
+service_id: hdd-with-nvme-db
+placement: {label: osd}
+spec:
+  data_devices:
+    rotational: 1
+    size: '1T:'
+  db_devices:
+    rotational: 0
+    size: '400G:'
+  db_slots: 5
+  encrypted: false
+---
+# শুধু NVMe/SSD, বড়গুলো (4T+) আলাদা OSD হিসেবে
+service_type: osd
+service_id: flash
+placement: {label: osd-flash}
+spec:
+  data_devices:
+    rotational: 0
+    size: '3T:'
+  encrypted: true

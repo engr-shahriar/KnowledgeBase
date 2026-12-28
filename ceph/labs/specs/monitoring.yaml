@@ -1,0 +1,20 @@
+service_type: node-exporter
+placement: {host_pattern: '*'}
+---
+service_type: ceph-exporter
+placement: {host_pattern: '*'}
+---
+service_type: prometheus
+placement: {count: 1, label: mgr}
+spec:
+  retention_time: 30d
+  retention_size: 50GB
+---
+service_type: alertmanager
+placement: {count: 1, label: mgr}
+---
+service_type: grafana
+placement: {count: 1, label: mgr}
+spec:
+  anonymous_access: false
+  initial_admin_password: CHANGE-ME-FIRST     # admin user-এর প্রথম password
