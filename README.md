@@ -102,6 +102,8 @@ Linux, Bash, networking, Python, Nginx, Docker, GitHub Actions, Jenkins, GitLab 
 | Expert | 25 | [Capstone Project](devops/25-capstone-project.md) |
 | Expert | 26 | [Career Roadmap, Interview ও Cheat Sheet](devops/26-career-roadmap-cheatsheet.md) |
 
+বিস্তারিত guide: [Jenkins](devops/jenkins/README.md) · [Ansible](devops/ansible/README.md)
+
 ### Linux Administrator: শূন্য থেকে Expert
 
 Folder: [`linux/`](linux/README.md) · ২৫টি module · Beginner → Expert

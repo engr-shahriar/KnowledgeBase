@@ -1,5 +1,7 @@
 # Module 22: DevSecOps (নিরাপত্তা সবখানে)
 
+<!-- {% raw %} -->
+
 [⬅ পূর্ববর্তী: Logging ও Tracing](21-logging-tracing-opentelemetry.md) | [Course home](README.md) | [পরবর্তী: SRE Practices ➡](23-sre-practices.md)
 
 **Level:** Advanced → Expert · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ
@@ -307,3 +309,5 @@ kubectl run test --image=nginx:latest
 ---
 
 [⬅ পূর্ববর্তী: Logging ও Tracing](21-logging-tracing-opentelemetry.md) | [Course home](README.md) | [পরবর্তী: SRE Practices ➡](23-sre-practices.md)
+
+<!-- {% endraw %} -->

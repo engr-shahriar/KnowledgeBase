@@ -1,5 +1,7 @@
 # Module 11: CI/CD-এর ধারণা ও GitHub Actions
 
+<!-- {% raw %} -->
+
 [⬅ পূর্ববর্তী: Docker Advanced](10-docker-advanced-compose.md) | [Course home](README.md) | [পরবর্তী: Jenkins ও GitLab CI ➡](12-jenkins-gitlab-ci.md)
 
 **Level:** Intermediate · **সময়:** ৩.৫ ঘণ্টা · **Hands-on:** হ্যাঁ
@@ -306,3 +308,5 @@ on:
 ---
 
 [⬅ পূর্ববর্তী: Docker Advanced](10-docker-advanced-compose.md) | [Course home](README.md) | [পরবর্তী: Jenkins ও GitLab CI ➡](12-jenkins-gitlab-ci.md)
+
+<!-- {% endraw %} -->

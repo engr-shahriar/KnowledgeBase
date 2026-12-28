@@ -4,6 +4,8 @@
 
 **Level:** Intermediate · **সময়:** ৩ ঘণ্টা · **Hands-on:** হ্যাঁ
 
+> 📘 Jenkins আরও বিস্তারিত (প্রতিটি command ভেঙে ব্যাখ্যা সহ): [Jenkins guide](jenkins/README.md)
+
 ---
 
 ## 12.1 কেন আরও দুটো CI tool?

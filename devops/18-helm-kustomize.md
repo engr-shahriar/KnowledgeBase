@@ -1,5 +1,7 @@
 # Module 18: Helm ও Kustomize (Kubernetes YAML সামলানো)
 
+<!-- {% raw %} -->
+
 [⬅ পূর্ববর্তী: Kubernetes Advanced](17-kubernetes-advanced.md) | [Course home](README.md) | [পরবর্তী: GitOps ও Argo CD ➡](19-gitops-argocd.md)
 
 **Level:** Advanced · **সময়:** ৩ ঘণ্টা · **Hands-on:** হ্যাঁ
@@ -303,3 +305,5 @@ kustomize edit set image ghcr.io/myorg/shop-api=ghcr.io/myorg/shop-api:${GIT_SHA
 ---
 
 [⬅ পূর্ববর্তী: Kubernetes Advanced](17-kubernetes-advanced.md) | [Course home](README.md) | [পরবর্তী: GitOps ও Argo CD ➡](19-gitops-argocd.md)
+
+<!-- {% endraw %} -->

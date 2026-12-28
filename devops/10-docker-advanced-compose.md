@@ -1,5 +1,7 @@
 # Module 10: Dockerfile, Image তৈরি ও Docker Compose
 
+<!-- {% raw %} -->
+
 [⬅ পূর্ববর্তী: Docker Basics](09-docker-basics.md) | [Course home](README.md) | [পরবর্তী: CI/CD ও GitHub Actions ➡](11-cicd-github-actions.md)
 
 **Level:** Intermediate · **সময়:** ৩.৫ ঘণ্টা · **Hands-on:** হ্যাঁ
@@ -343,3 +345,5 @@ POSTGRES_PASSWORD=shoppass
 ---
 
 [⬅ পূর্ববর্তী: Docker Basics](09-docker-basics.md) | [Course home](README.md) | [পরবর্তী: CI/CD ও GitHub Actions ➡](11-cicd-github-actions.md)
+
+<!-- {% endraw %} -->

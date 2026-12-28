@@ -88,6 +88,15 @@
 
 ---
 
+## বিস্তারিত guide (Deep dive)
+
+| Tool | Guide |
+|---|---|
+| Jenkins | [৪ পর্বের বিস্তারিত guide](jenkins/README.md) |
+| Ansible | [৪ পর্বের বিস্তারিত guide](ansible/README.md) |
+
+---
+
 ## Tool মানচিত্র: কোন tool কোন module-এ
 
 | ক্ষেত্র | Tool (module) |

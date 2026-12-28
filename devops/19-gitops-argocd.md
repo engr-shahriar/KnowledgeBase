@@ -1,5 +1,7 @@
 # Module 19: GitOps ও Argo CD
 
+<!-- {% raw %} -->
+
 [⬅ পূর্ববর্তী: Helm ও Kustomize](18-helm-kustomize.md) | [Course home](README.md) | [পরবর্তী: Monitoring: Prometheus ও Grafana ➡](20-monitoring-prometheus-grafana.md)
 
 **Level:** Advanced · **সময়:** ৩ ঘণ্টা · **Hands-on:** হ্যাঁ
@@ -305,3 +307,5 @@ Secret YAML Git-এ রাখা যায় না। সমাধান (Modu
 ---
 
 [⬅ পূর্ববর্তী: Helm ও Kustomize](18-helm-kustomize.md) | [Course home](README.md) | [পরবর্তী: Monitoring: Prometheus ও Grafana ➡](20-monitoring-prometheus-grafana.md)
+
+<!-- {% endraw %} -->

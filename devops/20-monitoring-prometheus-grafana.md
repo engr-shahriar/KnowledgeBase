@@ -1,5 +1,7 @@
 # Module 20: Monitoring: Prometheus ও Grafana
 
+<!-- {% raw %} -->
+
 [⬅ পূর্ববর্তী: GitOps ও Argo CD](19-gitops-argocd.md) | [Course home](README.md) | [পরবর্তী: Logging ও Tracing ➡](21-logging-tracing-opentelemetry.md)
 
 **Level:** Advanced · **সময়:** ৪ ঘণ্টা · **Hands-on:** হ্যাঁ
@@ -367,3 +369,5 @@ Alert rule-ও Kubernetes resource হিসেবে: **PrometheusRule**। ত
 ---
 
 [⬅ পূর্ববর্তী: GitOps ও Argo CD](19-gitops-argocd.md) | [Course home](README.md) | [পরবর্তী: Logging ও Tracing ➡](21-logging-tracing-opentelemetry.md)
+
+<!-- {% endraw %} -->

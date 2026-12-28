@@ -1,8 +1,12 @@
 # Module 15: Ansible (Configuration Management)
 
+<!-- {% raw %} -->
+
 [⬅ পূর্ববর্তী: Terraform](14-terraform.md) | [Course home](README.md) | [পরবর্তী: Kubernetes Basics ➡](16-kubernetes-basics.md)
 
 **Level:** Intermediate · **সময়:** ৩.৫ ঘণ্টা · **Hands-on:** হ্যাঁ
+
+> 📘 Ansible আরও বিস্তারিত (প্রতিটি command ভেঙে ব্যাখ্যা সহ): [Ansible guide](ansible/README.md)
 
 ---
 
@@ -406,3 +410,5 @@ ansible-playbook deploy.yml -e app_version=v1.4.2    # -e = extra variable
 ---
 
 [⬅ পূর্ববর্তী: Terraform](14-terraform.md) | [Course home](README.md) | [পরবর্তী: Kubernetes Basics ➡](16-kubernetes-basics.md)
+
+<!-- {% endraw %} -->
