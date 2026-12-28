@@ -189,6 +189,33 @@ Asterisk PBX-এর সবকিছু সহজ ভাষায়, প্র�
 | Expert | 39 | [Expert হওয়ার পথ: Capstone, Interview, Roadmap](asterisk/39-expert-path.md) |
 | Expert | 40 | [Project: Asterisk + ARI + AI Agent, ধাপে ধাপে](asterisk/40-ari-ai-agent-step-by-step.md) |
 
+### Asterisk ও Voice Freelance Jobs: ১০০টা আসল কাজ, হাতে-কলমে সমাধান
+
+Folder: [`asterisk-jobs/`](asterisk-jobs/README.md) · ১৮টি module + পরীক্ষা করা labs · Beginner → Expert
+
+Upwork, Freelancer, PeoplePerHour ও Guru-র ১০০টা আসল job, একটা একটা করে: কোন server, কোন command, কী মানে, কীভাবে প্রমাণ ও জমা। সব job এক পাতায়: [১০০ job-এর তালিকা](asterisk-jobs/jobs-100.md)।
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 01 | [বাজারের ছবি: ১০০টা আসল job কী বলে](asterisk-jobs/01-voice-freelance-market.md) |
+| Beginner | 02 | [কাজ নেওয়ার আগে: প্রশ্ন, access, backup, আর যে কাজ নেবেন না](asterisk-jobs/02-before-you-start.md) |
+| Beginner | 03 | [যে server-এ শিখবেন ও কাজ করবেন](asterisk-jobs/03-servers-and-lab.md) |
+| Intermediate | 04 | [উদ্ধার ও মেরামত (Job 1-10)](asterisk-jobs/04-rescue-and-repair.md) |
+| Beginner | 05 | [SIP trunk, নম্বর ও ফোন জোড়া (Job 11-18)](asterisk-jobs/05-trunks-and-phones.md) |
+| Intermediate | 06 | [PBX বানানো ও দেখাশোনা (Job 19-26)](asterisk-jobs/06-pbx-build.md) |
+| Intermediate | 07 | [IVR ও inbound call (Job 27-34)](asterisk-jobs/07-ivr-and-inbound.md) |
+| Advanced | 08 | [Dialer ও voice broadcast (Job 35-42)](asterisk-jobs/08-dialers.md) |
+| Advanced | 09 | [VICIdial বসানো (Job 43-48)](asterisk-jobs/09-vicidial-setup.md) |
+| Advanced | 10 | [VICIdial-এর সমস্যা সারানো (Job 49-57)](asterisk-jobs/10-vicidial-repair.md) |
+| Expert | 11 | [VICIdial-এর উপর software (Job 58-63)](asterisk-jobs/11-vicidial-integration.md) |
+| Advanced | 12 | [GSM gateway: SIM দিয়ে call (Job 64-66)](asterisk-jobs/12-gsm-gateway.md) |
+| Expert | 13 | [Software জোড়া: CRM, webhook, app (Job 67-74)](asterisk-jobs/13-crm-and-software.md) |
+| Expert | 14 | [Asterisk-এ AI কণ্ঠ (Job 75-80)](asterisk-jobs/14-ai-on-asterisk.md) |
+| Intermediate | 15 | [তৈরি AI platform: Vapi, Retell, ElevenLabs (Job 81-85)](asterisk-jobs/15-hosted-ai.md) |
+| Beginner | 16 | [Cloud ফোন: Twilio, A2P, RingCentral, Teams (Job 86-90)](asterisk-jobs/16-cloud-phone.md) |
+| Expert | 17 | [SBC, Kamailio, FreeSWITCH, WebRTC (Job 91-100)](asterisk-jobs/17-sbc-freeswitch-webrtc.md) |
+| Beginner | 18 | [জমা দেওয়া, দাম, আর ১২ সপ্তাহের পরিকল্পনা](asterisk-jobs/18-delivery-and-practice.md) |
+
 ### Agentic AI: শূন্য থেকে Expert
 
 Folder: [`agentic-ai/`](agentic-ai/README.md) · ২১টি module · Beginner → Expert

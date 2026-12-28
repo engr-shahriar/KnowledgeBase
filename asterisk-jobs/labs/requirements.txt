@@ -1,0 +1,3 @@
+aiohttp>=3.9      # dialer, click2call, events_hub
+pymysql>=1.1      # vicidial_report
+tzdata            # Windows বা ছোট container-এ timezone

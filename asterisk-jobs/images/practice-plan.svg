@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="সপ্তাহ ধরে অনুশীলনের পথ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>১২ সপ্তাহে ৫টা portfolio</text>
+<rect x="22" y="75" width="155" height="75" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="99.5" y="109.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>সপ্তাহ ১-৩</text>
+<text x="99.5" y="131.0" font-size="13" fill="#212529" text-anchor="middle">PBX, মেরামত</text>
+<line x1="99" y1="152" x2="99" y2="188" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="22" y="190" width="155" height="62" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="99.5" y="217.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>⭐</text>
+<text x="99.5" y="239.5" font-size="13" fill="#212529" text-anchor="middle">১. Audit report</text>
+<line x1="179" y1="112" x2="200" y2="112" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="202" y="75" width="155" height="75" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="279.5" y="109.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>সপ্তাহ ৪</text>
+<text x="279.5" y="131.0" font-size="13" fill="#212529" text-anchor="middle">IVR</text>
+<line x1="279" y1="152" x2="279" y2="188" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="202" y="190" width="155" height="62" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="279.5" y="217.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>⭐</text>
+<text x="279.5" y="239.5" font-size="13" fill="#212529" text-anchor="middle">২. IVR</text>
+<line x1="359" y1="112" x2="380" y2="112" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="382" y="75" width="155" height="75" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="459.5" y="109.0" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>সপ্তাহ ৫-৭</text>
+<text x="459.5" y="131.0" font-size="13" fill="#212529" text-anchor="middle">CDR, alert, cloud</text>
+<line x1="459" y1="152" x2="459" y2="188" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="382" y="190" width="155" height="62" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="459.5" y="217.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>⭐</text>
+<text x="459.5" y="239.5" font-size="13" fill="#212529" text-anchor="middle">৩. Telegram alert</text>
+<line x1="539" y1="112" x2="560" y2="112" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="562" y="75" width="155" height="75" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="639.5" y="109.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>সপ্তাহ ৮-১০</text>
+<text x="639.5" y="131.0" font-size="13" fill="#212529" text-anchor="middle">VICIdial, AI</text>
+<line x1="639" y1="152" x2="639" y2="188" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="562" y="190" width="155" height="62" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="639.5" y="217.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>⭐</text>
+<text x="639.5" y="239.5" font-size="13" fill="#212529" text-anchor="middle">৪. AI agent</text>
+<line x1="719" y1="112" x2="740" y2="112" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="742" y="75" width="155" height="75" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="819.5" y="109.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>সপ্তাহ ১১-১২</text>
+<text x="819.5" y="131.0" font-size="13" fill="#212529" text-anchor="middle">WebRTC, SBC</text>
+<line x1="819" y1="152" x2="819" y2="188" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="742" y="190" width="155" height="62" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="819.5" y="217.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>⭐</text>
+<text x="819.5" y="239.5" font-size="13" fill="#212529" text-anchor="middle">৫. SBC, load test</text>
+<rect x="202" y="285" width="695" height="50" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="549.5" y="317.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>সপ্তাহ ৪ থেকে bid শুরু: আগে সহজ কাজ</text>
+</svg>

@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.db
+contacts.csv
+results.csv
+dnc.txt
+.env

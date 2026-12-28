@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 370" width="920" height="370" role="img" aria-label="মোবাইল network, gateway, VPN ও PBX" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="368" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>GSM gateway: দুই জগতের মাঝখানে</text>
+<rect x="30" y="90" width="170" height="100" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="115.0" y="136.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>মোবাইল network</text>
+<text x="115.0" y="158.5" font-size="14" fill="#212529" text-anchor="middle">নিজের SIM</text>
+<rect x="260" y="90" width="180" height="100" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="350.0" y="136.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>GSM gateway</text>
+<text x="350.0" y="158.5" font-size="14" fill="#212529" text-anchor="middle">৮ থেকে ৩২ SIM</text>
+<rect x="500" y="90" width="140" height="100" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="570.0" y="136.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>VPN</text>
+<text x="570.0" y="158.5" font-size="14" fill="#212529" text-anchor="middle">WireGuard</text>
+<rect x="700" y="90" width="190" height="100" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="795.0" y="136.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>PBX</text>
+<text x="795.0" y="158.5" font-size="14" fill="#212529" text-anchor="middle">FreePBX, VICIdial</text>
+<line x1="202" y1="140" x2="258" y2="140" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="442" y1="140" x2="498" y2="140" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="642" y1="140" x2="698" y2="140" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="230" width="410" height="105" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="235.0" y="279.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>✅ নিজের অফিস, নিজের কর্মী</text>
+<text x="235.0" y="301.0" font-size="14" fill="#212529" text-anchor="middle">operator-এর লিখিত অনুমতি নিয়ে</text>
+<rect x="480" y="230" width="410" height="105" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="685.0" y="268.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>❌ বিদেশি call SIM দিয়ে নামানো</text>
+<text x="685.0" y="290.5" font-size="14" fill="#212529" text-anchor="middle">SIM box, bypass: অপরাধ</text>
+<text x="685.0" y="311.5" font-size="14" fill="#212529" text-anchor="middle">এমন job কখনো নয়</text>
+</svg>

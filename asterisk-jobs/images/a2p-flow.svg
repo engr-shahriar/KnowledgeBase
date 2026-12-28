@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="Brand, campaign, যাচাই, approval" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>আমেরিকায় SMS পাঠানোর অনুমতি (A2P 10DLC)</text>
+<rect x="22" y="80" width="155" height="105" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="99.5" y="118.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>১. Website</text>
+<text x="99.5" y="140.5" font-size="14" fill="#212529" text-anchor="middle">খালি checkbox</text>
+<text x="99.5" y="161.5" font-size="14" fill="#212529" text-anchor="middle">STOP, HELP লেখা</text>
+<line x1="179" y1="132" x2="200" y2="132" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="202" y="80" width="155" height="105" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="279.5" y="118.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>২. Brand</text>
+<text x="279.5" y="140.5" font-size="14" fill="#212529" text-anchor="middle">ব্যবসার আসল</text>
+<text x="279.5" y="161.5" font-size="14" fill="#212529" text-anchor="middle">নাম ও কাগজ</text>
+<line x1="359" y1="132" x2="380" y2="132" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="382" y="80" width="155" height="105" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="459.5" y="118.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৩. Campaign</text>
+<text x="459.5" y="140.5" font-size="14" fill="#212529" text-anchor="middle">কী, কাকে, কেন</text>
+<text x="459.5" y="161.5" font-size="14" fill="#212529" text-anchor="middle">নমুনা SMS</text>
+<line x1="539" y1="132" x2="560" y2="132" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="562" y="80" width="155" height="105" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="639.5" y="118.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>৪. যাচাই</text>
+<text x="639.5" y="140.5" font-size="14" fill="#212529" text-anchor="middle">কয়েক দিন</text>
+<text x="639.5" y="161.5" font-size="14" fill="#212529" text-anchor="middle">code এলে ঠিক</text>
+<line x1="719" y1="132" x2="740" y2="132" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="742" y="80" width="155" height="105" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="819.5" y="129.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৫. Approved</text>
+<text x="819.5" y="151.0" font-size="14" fill="#212529" text-anchor="middle">SMS পৌঁছায়</text>
+<path d="M640 187 C640 245 460 245 460 190" fill="none" stroke="#b3291e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="550" y="262" font-size="14" fill="#b3291e" text-anchor="middle">ভুল ঠিক করে আবার জমা, যতবার লাগে</text>
+<text x="460" y="300" font-size="15" fill="#495057" text-anchor="middle">সবচেয়ে বেশি আটকায় ১ নম্বরে: মানুষ কীভাবে রাজি হলো দেখানো যায় না।</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-label="IVR-এর গাছ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>ভালো IVR: কম পছন্দ, সবসময় মানুষের পথ</text>
+<rect x="355" y="60" width="210" height="56" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="95.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Call এলো</text>
+<rect x="355" y="150" width="210" height="60" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460.0" y="176.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>এখন খোলা?</text>
+<text x="460.0" y="198.5" font-size="14" fill="#212529" text-anchor="middle">সময়, ছুটি</text>
+<line x1="460" y1="118" x2="460" y2="148" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="680" y="150" width="210" height="70" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="785.0" y="181.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>না: রাতের পথ</text>
+<text x="785.0" y="203.5" font-size="14" fill="#212529" text-anchor="middle">মোবাইল, voicemail</text>
+<line x1="567" y1="182" x2="678" y2="182" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="622.5" y="174.0" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<line x1="460" y1="212" x2="460" y2="248" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="480.0" y="235.0" font-size="13" fill="#495057" text-anchor="middle">হ্যাঁ</text>
+<rect x="300" y="250" width="320" height="56" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="460.0" y="285.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>&quot;Sales ১, Support ২, মানুষ ০&quot;</text>
+<rect x="30" y="345" width="195" height="64" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="127.5" y="373.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>১ → Sales</text>
+<text x="127.5" y="395.5" font-size="14" fill="#212529" text-anchor="middle">queue</text>
+<line x1="400" y1="308" x2="127" y2="343" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="252" y="345" width="195" height="64" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="349.5" y="373.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>২ → Support</text>
+<text x="349.5" y="395.5" font-size="14" fill="#212529" text-anchor="middle">queue</text>
+<line x1="440" y1="308" x2="349" y2="343" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="474" y="345" width="195" height="64" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="571.5" y="373.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>০ → মানুষ</text>
+<text x="571.5" y="395.5" font-size="14" fill="#212529" text-anchor="middle">সবসময়</text>
+<line x1="480" y1="308" x2="571" y2="343" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="696" y="345" width="195" height="64" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="793.5" y="373.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>ভুল / চুপ</text>
+<text x="793.5" y="395.5" font-size="14" fill="#212529" text-anchor="middle">৩ বার, তারপর মানুষ</text>
+<line x1="520" y1="308" x2="793" y2="343" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+</svg>

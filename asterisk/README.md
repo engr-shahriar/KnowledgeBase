@@ -13,6 +13,7 @@
 4. প্রতিটি module-এর শেষে **Checkpoint ও Practice** করুন।
 5. কাজের সময় **[Cheatsheet](38-cheatsheet.md)** আর সমস্যায় **[Troubleshooting Playbook](37-troubleshooting-playbook.md)** খোলা রাখুন।
 6. Linux নতুন হলে আগে [Linux course](../linux/README.md)-এর Beginner অংশ দেখে নিন।
+7. শেখা শেষে আসল কাজে হাত দিন: **[১০০টা freelance job, ধাপে ধাপে সমাধান](../asterisk-jobs/README.md)**।
 
 ### চিহ্নগুলোর মানে
 

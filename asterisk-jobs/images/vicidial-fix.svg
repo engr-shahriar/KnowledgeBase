@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" role="img" aria-label="VICIdial সমস্যার ক্রম" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>&quot;Campaign চালু, কিন্তু call নেই&quot;</text>
+<rect x="60" y="58" width="340" height="50" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="230.0" y="90.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Hopper-এ নম্বর আছে?</text>
+<rect x="540" y="58" width="340" height="50" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="710.0" y="90.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>List active? Dial status? সময়?</text>
+<line x1="402" y1="83" x2="538" y2="83" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="470.0" y="75.0" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<line x1="230" y1="110" x2="230" y2="131" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="262" y="127" font-size="12" fill="#1e7d3c" text-anchor="middle">হ্যাঁ</text>
+<rect x="60" y="133" width="340" height="50" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="230.0" y="165.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>screen -ls-এ ASTVDauto আছে?</text>
+<rect x="540" y="133" width="340" height="50" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="710.0" y="165.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>ADMIN_keepalive_ALL.pl --debug</text>
+<line x1="402" y1="158" x2="538" y2="158" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="470.0" y="150.0" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<line x1="230" y1="185" x2="230" y2="206" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="262" y="202" font-size="12" fill="#1e7d3c" text-anchor="middle">হ্যাঁ</text>
+<rect x="60" y="208" width="340" height="50" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="230.0" y="240.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Dial Level ০-র বেশি?</text>
+<rect x="540" y="208" width="340" height="50" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="710.0" y="240.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Campaign: RATIO, level ১</text>
+<line x1="402" y1="233" x2="538" y2="233" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="470.0" y="225.0" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<line x1="230" y1="260" x2="230" y2="281" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="262" y="277" font-size="12" fill="#1e7d3c" text-anchor="middle">হ্যাঁ</text>
+<rect x="60" y="283" width="340" height="50" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="230.0" y="315.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Carrier Log-এ ANSWER আসে?</text>
+<rect x="540" y="283" width="340" height="50" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="710.0" y="315.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Trunk: Module 05</text>
+<line x1="402" y1="308" x2="538" y2="308" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="470.0" y="300.0" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<line x1="230" y1="335" x2="230" y2="356" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="262" y="352" font-size="12" fill="#1e7d3c" text-anchor="middle">হ্যাঁ</text>
+<rect x="60" y="358" width="340" height="50" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="230.0" y="390.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Agent READY?</text>
+<rect x="540" y="358" width="340" height="50" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="710.0" y="390.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>PAUSED না LAGGED?</text>
+<line x1="402" y1="383" x2="538" y2="383" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="470.0" y="375.0" font-size="13" fill="#495057" text-anchor="middle">না</text>
+</svg>

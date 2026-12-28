@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 270" width="920" height="270" role="img" aria-label="ছয় ধাপ: বোঝা থেকে delivery" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="268" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>একটা job-এর পথ</text>
+<rect x="18" y="80" width="130" height="80" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="83.0" y="116.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>১. বোঝা</text>
+<text x="83.0" y="138.5" font-size="14" fill="#212529" text-anchor="middle">প্রশ্ন করুন</text>
+<line x1="149" y1="120" x2="167" y2="120" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="168" y="80" width="130" height="80" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="233.0" y="116.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>২. দেখা</text>
+<text x="233.0" y="138.5" font-size="14" fill="#212529" text-anchor="middle">শুধু পড়া</text>
+<line x1="299" y1="120" x2="317" y2="120" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="318" y="80" width="130" height="80" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="383.0" y="116.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৩. Backup</text>
+<text x="383.0" y="138.5" font-size="14" fill="#212529" text-anchor="middle">ফেরার পথ</text>
+<line x1="449" y1="120" x2="467" y2="120" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="468" y="80" width="130" height="80" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="533.0" y="116.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>৪. বদলানো</text>
+<text x="533.0" y="138.5" font-size="14" fill="#212529" text-anchor="middle">একটা একটা</text>
+<line x1="599" y1="120" x2="617" y2="120" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="618" y="80" width="130" height="80" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="683.0" y="116.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>৫. প্রমাণ</text>
+<text x="683.0" y="138.5" font-size="14" fill="#212529" text-anchor="middle">call, log</text>
+<line x1="749" y1="120" x2="767" y2="120" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="768" y="80" width="130" height="80" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="833.0" y="116.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৬. Delivery</text>
+<text x="833.0" y="138.5" font-size="14" fill="#212529" text-anchor="middle">report</text>
+<path d="M533 162 C533 215 383 215 383 165" fill="none" stroke="#b3291e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="458" y="235" font-size="15" fill="#b3291e" text-anchor="middle">কাজ না করলে সাথে সাথে backup-এ ফেরা, তারপর আবার দেখা</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" role="img" aria-label="সমস্যা খোঁজার সিদ্ধান্তের গাছ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>&quot;ফোন কাজ করছে না&quot;: কোথা থেকে শুরু</text>
+<rect x="335" y="60" width="250" height="56" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="95.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Server-এ ঢোকা যায়?</text>
+<rect x="30" y="160" width="240" height="80" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="150.0" y="186.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>না</text>
+<text x="150.0" y="208.0" font-size="14" fill="#212529" text-anchor="middle">Provider panel, console</text>
+<text x="150.0" y="229.0" font-size="14" fill="#212529" text-anchor="middle">disk, RAM: Job 1</text>
+<rect x="340" y="160" width="240" height="56" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="195.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>ফোন register হয়?</text>
+<line x1="335" y1="95" x2="200" y2="158" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="267.5" y="122.5" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<line x1="460" y1="118" x2="460" y2="158" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="480.0" y="143.0" font-size="13" fill="#495057" text-anchor="middle">হ্যাঁ</text>
+<rect x="30" y="270" width="240" height="80" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="150.0" y="296.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>না</text>
+<text x="150.0" y="318.0" font-size="14" fill="#212529" text-anchor="middle">Password, NAT, ban</text>
+<text x="150.0" y="339.0" font-size="14" fill="#212529" text-anchor="middle">Job 2, 7</text>
+<rect x="340" y="265" width="240" height="56" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="300.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>Call লাগে?</text>
+<line x1="340" y1="205" x2="245" y2="268" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="292.5" y="232.5" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<line x1="460" y1="218" x2="460" y2="263" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="480.0" y="245.5" font-size="13" fill="#495057" text-anchor="middle">হ্যাঁ</text>
+<rect x="650" y="160" width="240" height="80" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="770.0" y="186.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>না: code দেখুন</text>
+<text x="770.0" y="208.0" font-size="14" fill="#212529" text-anchor="middle">403, 404, 488: sngrep</text>
+<text x="770.0" y="229.0" font-size="14" fill="#212529" text-anchor="middle">Job 6</text>
+<line x1="582" y1="275" x2="690" y2="242" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="636.0" y="252.5" font-size="13" fill="#495057" text-anchor="middle">না</text>
+<rect x="340" y="355" width="240" height="66" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="460.0" y="384.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>হ্যাঁ, কিন্তু শব্দ?</text>
+<text x="460.0" y="406.5" font-size="14" fill="#212529" text-anchor="middle">নেই না খারাপ?</text>
+<line x1="460" y1="323" x2="460" y2="353" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="480.0" y="343.0" font-size="13" fill="#495057" text-anchor="middle">হ্যাঁ</text>
+<rect x="650" y="290" width="240" height="130" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="770.0" y="330.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>RTP-র সমস্যা</text>
+<text x="770.0" y="352.5" font-size="14" fill="#212529" text-anchor="middle">NAT, firewall</text>
+<text x="770.0" y="373.5" font-size="14" fill="#212529" text-anchor="middle">নেই বা এক দিকে: Job 3-5</text>
+<text x="770.0" y="394.5" font-size="14" fill="#212529" text-anchor="middle">শোঁ শোঁ, noise: Job 9, 10</text>
+<line x1="582" y1="388" x2="648" y2="370" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+</svg>
