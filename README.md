@@ -348,3 +348,22 @@ Folder: [`upwork/`](upwork/README.md) · ২৮টি module + template ও calc
 | Growth | 26 | [বড় হওয়া: পুরনো Client, Rate, Retainer ও Agency](upwork/26-grow-retain-agency.md) |
 | Growth | 27 | [আটকে গেছেন? সমস্যা ও সমাধান](upwork/27-troubleshooting-faq.md) |
 | Growth | 28 | [Cheatsheet, শব্দকোষ ও শেষ পরীক্ষা](upwork/28-cheatsheet-capstone.md) |
+
+### KVM ও libvirt: শূন্য থেকে Expert
+
+Folder: [`kvm/`](kvm/README.md) · 12 module · Beginner থেকে Expert
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 01 | [Virtualization, KVM, QEMU ও libvirt: আগে ধারণা](kvm/01-virtualization-and-kvm-concepts.md) |
+| Beginner | 02 | [Host যাচাই ও Install (Ubuntu/Debian ও RHEL)](kvm/02-install-and-host-check.md) |
+| Beginner | 03 | [প্রথম VM: virt-install-এর প্রতিটি অংশ](kvm/03-first-vm-virt-install.md) |
+| Beginner | 04 | [virsh দিয়ে দৈনিক পরিচালনা ও Domain XML](kvm/04-virsh-and-domain-xml.md) |
+| Intermediate | 05 | [Storage: qcow2, qemu-img, pool ও volume](kvm/05-storage.md) |
+| Intermediate | 06 | [Snapshot, Clone ও Backup](kvm/06-snapshots-clone-backup.md) |
+| Intermediate | 07 | [Networking: NAT, Bridge, Isolated](kvm/07-networking.md) |
+| Intermediate | 08 | [Cloud image, cloud-init ও Template](kvm/08-cloud-init-templates.md) |
+| Advanced | 09 | [Performance tuning ও Monitoring](kvm/09-performance-monitoring.md) |
+| Expert | 10 | [Live migration, PCI passthrough ও Automation](kvm/10-migration-passthrough-automation.md) |
+| Advanced | 11 | [Security ও Troubleshooting](kvm/11-security-troubleshooting.md) |
+| সব স্তর | 12 | [Capstone project, Cheat sheet ও Interview](kvm/12-project-and-cheatsheet.md) |
