@@ -1,0 +1,15 @@
+<!-- Provider 1। Copy: /etc/freeswitch/sip_profiles/external/   তারপর: sofia profile external rescan -->
+<include>
+  <gateway name="provider1">
+    <param name="proxy" value="sip1.provider.example"/>
+    <param name="username" value="CHANGE_ME"/>
+    <param name="password" value="CHANGE_ME"/>
+    <param name="register" value="true"/>
+    <param name="expire-seconds" value="600"/>
+    <param name="retry-seconds" value="30"/>
+    <param name="caller-id-in-from" value="true"/>
+    <param name="ping" value="30"/>
+    <param name="extension" value="09610000001"/>
+    <param name="context" value="public"/>
+  </gateway>
+</include>

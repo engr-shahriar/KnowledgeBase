@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FreeSWITCH webphone</title>
+<style>
+ body{font:16px system-ui,"Hind Siliguri",sans-serif;background:#eef3fb;margin:0;display:grid;place-items:center;min-height:100vh}
+ main{background:#fff;padding:24px;border-radius:16px;box-shadow:0 6px 24px #0002;width:300px}
+ input,button{font:inherit;width:100%;box-sizing:border-box;padding:10px;margin:4px 0;border-radius:8px;border:1px solid #bcc7d6}
+ button{border:0;color:#fff;background:#1f5fae;cursor:pointer} #hang{background:#b3291e} #answer{background:#1e7d3c}
+ #keys{display:grid;grid-template-columns:repeat(3,1fr);gap:6px} #keys button{background:#495057;margin:0}
+ #st{padding:8px;border-radius:8px;background:#f1f3f5;text-align:center}
+</style>
+</head>
+<body><main>
+ <p id="st">login করুন</p>
+ <form id="login"><input id="ext" placeholder="extension (1001)" autocomplete="username"><input id="pw" type="password" placeholder="password" autocomplete="current-password"><button>Login</button></form>
+ <section id="phone" hidden>
+  <input id="num" placeholder="নম্বর" inputmode="tel">
+  <button id="call">Call</button><button id="answer" hidden>ধরুন</button><button id="hang">রাখুন</button>
+  <div id="keys"></div>
+ </section>
+ <audio id="audio" autoplay></audio>
+</main>
+<script src="jssip.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const DOMAIN = window.SIP_DOMAIN || location.hostname;           // FreeSWITCH-এর domain
+const WSS = window.SIP_WSS || `wss://${location.host}/ws`;       // nginx → 127.0.0.1-এর ws
+let ua, call;
+const say = t => $("st").textContent = t;
+
+$("login").onsubmit = e => {
+  e.preventDefault();
+  ua = new JsSIP.UA({
+    sockets: [new JsSIP.WebSocketInterface(WSS)],
+    uri: `sip:${$("ext").value}@${DOMAIN}`, password: $("pw").value, session_timers: false,
+  });
+  ua.on("registered", () => { say("তৈরি: " + $("ext").value); $("login").hidden = true; $("phone").hidden = false; });
+  ua.on("registrationFailed", e => say("login হয়নি: " + e.cause));
+  ua.on("disconnected", () => say("server-এর সাথে সংযোগ নেই"));
+  ua.on("newRTCSession", ({ session }) => {
+    if (call) return session.terminate({ status_code: 486 });    // একসাথে এক call
+    call = session;
+    const incoming = session.direction === "incoming";
+    $("answer").hidden = !incoming;
+    say((incoming ? "call আসছে: " : "call হচ্ছে: ") + session.remote_identity.uri.user);
+    session.on("confirmed", () => { say("কথা চলছে"); $("answer").hidden = true; });
+    const end = e => { say("শেষ: " + (e.cause || "")); call = null; $("answer").hidden = true; };
+    session.on("ended", end); session.on("failed", end);
+    if (session.connection) hook(session.connection);
+    session.on("peerconnection", e => hook(e.peerconnection));
+  });
+  ua.start();
+};
+const hook = pc => pc.addEventListener("track", e => $("audio").srcObject = e.streams[0]);
+const opts = { mediaConstraints: { audio: true, video: false } };
+$("call").onclick = () => ua.call(`sip:${$("num").value}@${DOMAIN}`, opts);
+$("answer").onclick = () => call && call.answer(opts);
+$("hang").onclick = () => call && call.terminate();
+for (const k of "123456789*0#") {
+  const b = document.createElement("button"); b.textContent = k;
+  b.onclick = () => { if (call) call.sendDTMF(k, { transportType: "RFC2833" }); else $("num").value += k; };
+  $("keys").append(b);
+}
+</script></body></html>

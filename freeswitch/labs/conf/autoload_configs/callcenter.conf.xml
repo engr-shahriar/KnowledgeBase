@@ -1,0 +1,28 @@
+<configuration name="callcenter.conf" description="CallCenter">
+  <settings/>
+  <queues>
+    <queue name="support@lab">
+      <param name="strategy" value="longest-idle-agent"/>
+      <param name="moh-sound" value="$${hold_music}"/>
+      <param name="record-template" value="$${recordings_dir}/queue/${strftime(%Y-%m-%d)}/${uuid}.wav"/>
+      <param name="time-base-score" value="queue"/>
+      <param name="max-wait-time" value="120"/>
+      <param name="max-wait-time-with-no-agent" value="30"/>
+      <param name="max-wait-time-with-no-agent-time-reached" value="5"/>
+      <param name="tier-rules-apply" value="false"/>
+      <param name="tier-rule-wait-second" value="30"/>
+      <param name="tier-rule-wait-multiply-level" value="true"/>
+      <param name="tier-rule-no-agent-no-wait" value="false"/>
+      <param name="discard-abandoned-after" value="60"/>
+      <param name="abandoned-resume-allowed" value="false"/>
+    </queue>
+  </queues>
+  <agents>
+    <agent name="1001@lab" type="callback" contact="[leg_timeout=12]user/1001@$${domain}" status="Logged Out" max-no-answer="3" wrap-up-time="5" reject-delay-time="10" busy-delay-time="30"/>
+    <agent name="1002@lab" type="callback" contact="[leg_timeout=12]user/1002@$${domain}" status="Logged Out" max-no-answer="3" wrap-up-time="5" reject-delay-time="10" busy-delay-time="30"/>
+  </agents>
+  <tiers>
+    <tier agent="1001@lab" queue="support@lab" level="1" position="1"/>
+    <tier agent="1002@lab" queue="support@lab" level="1" position="2"/>
+  </tiers>
+</configuration>

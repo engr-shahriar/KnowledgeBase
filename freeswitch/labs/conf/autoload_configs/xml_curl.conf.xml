@@ -1,0 +1,9 @@
+<!-- mod_xml_curl load না করা পর্যন্ত এটা কিছুই করে না (Module 20) -->
+<configuration name="xml_curl.conf" description="cURL XML Gateway">
+  <bindings>
+    <binding name="users">
+      <param name="gateway-url" value="http://127.0.0.1:8090/" bindings="directory"/>
+      <param name="timeout" value="3"/>
+    </binding>
+  </bindings>
+</configuration>

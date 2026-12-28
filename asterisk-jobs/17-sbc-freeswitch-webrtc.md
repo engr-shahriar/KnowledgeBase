@@ -267,6 +267,8 @@ fs_cli -x 'sofia status gateway signalwire'
 
 FusionPBX = FreeSWITCH + web panel।
 
+⭐ FreeSWITCH শুরু থেকে শিখতে: [FreeSWITCH course](../freeswitch/README.md) (আসল call দিয়ে পরীক্ষা করা labs সহ)।
+
 **ধাপ ১:** Accounts → Gateways → Add: Gateway (নাম), Username, Password, Proxy, Register: True/False, Context `public`, Profile `external`।
 
 **ধাপ ২:** Dialplan → **Outbound Routes** → Gateway বাছুন, pattern `11d` (আমেরিকা), CallerID।

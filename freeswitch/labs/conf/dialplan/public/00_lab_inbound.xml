@@ -1,0 +1,10 @@
+<!-- বাইরের call (public context)। Copy: /etc/freeswitch/dialplan/public/ -->
+<include>
+  <extension name="lab_did_main">
+    <condition field="destination_number" expression="^\+?(?:88)?(09610000001)$">
+      <action application="set" data="domain_name=$${domain}"/>
+      <action application="set" data="accountcode=inbound"/>
+      <action application="transfer" data="7010 XML default"/>
+    </condition>
+  </extension>
+</include>

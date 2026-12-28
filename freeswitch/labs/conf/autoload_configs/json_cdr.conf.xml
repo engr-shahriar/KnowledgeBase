@@ -1,0 +1,17 @@
+<!-- mod_json_cdr load না করা পর্যন্ত এটা কিছুই করে না (Module 15) -->
+<configuration name="json_cdr.conf" description="JSON CDR">
+  <settings>
+    <param name="url" value="http://127.0.0.1:8091/cdr"/>
+    <param name="log-b-leg" value="true"/>
+    <param name="prefix-a-leg" value="true"/>
+    <param name="encode" value="false"/>
+    <param name="encode-values" value="false"/>
+    <param name="retries" value="2"/>
+    <param name="delay" value="1"/>
+    <param name="timeout" value="5"/>
+    <param name="log-dir" value="$${log_dir}/json_cdr"/>
+    <param name="err-log-dir" value="$${log_dir}/json_cdr_failed"/>
+    <param name="log-http-and-disk" value="false"/>
+    <param name="log-errors-to-disk" value="true"/>
+  </settings>
+</configuration>

@@ -1,0 +1,167 @@
+<!-- FreeSWITCH course: ভেতরের (default context) lab নম্বরগুলো।
+     Copy: /etc/freeswitch/dialplan/default/00_lab.xml   তারপর: fs_cli -x reloadxml -->
+<include>
+
+  <!-- 7000: প্রথম extension -->
+  <extension name="lab_hello">
+    <condition field="destination_number" expression="^7000$">
+      <action application="answer"/>
+      <action application="sleep" data="500"/>
+      <action application="playback" data="ivr/ivr-hello.wav"/>
+      <action application="hangup"/>
+    </condition>
+  </extension>
+
+  <!-- 7001: নিজের কথা নিজে শোনা -->
+  <extension name="lab_echo">
+    <condition field="destination_number" expression="^7001$">
+      <action application="answer"/>
+      <action application="echo"/>
+    </condition>
+  </extension>
+
+  <!-- 7002: সব variable log-এ -->
+  <extension name="lab_info">
+    <condition field="destination_number" expression="^7002$">
+      <action application="answer"/>
+      <action application="info"/>
+      <action application="hangup"/>
+    </condition>
+  </extension>
+
+  <!-- 7010: অফিসের সময়। রবি-বৃহস্পতি (1-5), সকাল ৯টা থেকে বিকেল ৫:৫৯ (hour 9-17) -->
+  <extension name="lab_hours">
+    <condition field="destination_number" expression="^7010$"/>
+    <condition wday="1-5" hour="9-17">
+      <action application="transfer" data="7100 XML default"/>
+      <anti-action application="answer"/>
+      <anti-action application="sleep" data="500"/>
+      <anti-action application="playback" data="ivr/ivr-night_mode.wav"/>
+      <anti-action application="voicemail" data="default ${domain_name} 1001"/>
+    </condition>
+  </extension>
+
+  <!-- 7020: আগে 1001 (৮ সেকেন্ড), না ধরলে 1002, তারপর voicemail -->
+  <extension name="lab_failover">
+    <condition field="destination_number" expression="^7020$">
+      <action application="set" data="hangup_after_bridge=true"/>
+      <action application="set" data="continue_on_fail=true"/>
+      <action application="set" data="ringback=${us-ring}"/>
+      <action application="bridge" data="{originate_timeout=8}user/1001@${domain_name}"/>
+      <action application="bridge" data="{originate_timeout=8}user/1002@${domain_name}"/>
+      <action application="log" data="NOTICE কেউ ধরেনি: ${originate_disposition}"/>
+      <action application="answer"/>
+      <action application="sleep" data="500"/>
+      <action application="voicemail" data="default ${domain_name} 1001"/>
+    </condition>
+  </extension>
+
+  <!-- 7021: 1001 আর 1002 একসাথে বাজে। :_: দিলে প্রত্যেকের সব ফোন বাজে (Module 07) -->
+  <extension name="lab_ringall">
+    <condition field="destination_number" expression="^7021$">
+      <action application="set" data="hangup_after_bridge=true"/>
+      <action application="set" data="call_timeout=20"/>
+      <action application="bridge" data="user/1001@${domain_name}:_:user/1002@${domain_name}"/>
+    </condition>
+  </extension>
+
+  <!-- 7100: IVR (ivr_menus/lab_ivr.xml) -->
+  <extension name="lab_ivr">
+    <condition field="destination_number" expression="^7100$">
+      <action application="answer"/>
+      <action application="sleep" data="500"/>
+      <action application="ivr" data="lab_main"/>
+    </condition>
+  </extension>
+
+  <!-- 7200: queue; 7210 agent login; 7211 logout -->
+  <extension name="lab_queue">
+    <condition field="destination_number" expression="^7200$">
+      <action application="answer"/>
+      <action application="sleep" data="300"/>
+      <action application="callcenter" data="support@lab"/>
+      <action application="playback" data="voicemail/vm-goodbye.wav"/>
+    </condition>
+  </extension>
+  <extension name="lab_agent_login">
+    <condition field="destination_number" expression="^7210$">
+      <action application="answer"/>
+      <action application="set" data="res=${callcenter_config(agent set status ${sip_auth_username}@lab Available)}"/>
+      <action application="log" data="NOTICE agent login ${sip_auth_username}: ${res}"/>
+      <action application="playback" data="tone_stream://%(200,100,600);%(200,0,900)"/>
+      <action application="hangup"/>
+    </condition>
+  </extension>
+  <extension name="lab_agent_logout">
+    <condition field="destination_number" expression="^7211$">
+      <action application="answer"/>
+      <action application="set" data="res=${callcenter_config(agent set status ${sip_auth_username}@lab 'Logged Out')}"/>
+      <action application="log" data="NOTICE agent logout ${sip_auth_username}: ${res}"/>
+      <action application="playback" data="tone_stream://%(200,100,900);%(200,0,600)"/>
+      <action application="hangup"/>
+    </condition>
+  </extension>
+
+  <!-- 7300: 1001-কে call, দুই দিক আলাদা channel-এ (stereo) recording -->
+  <extension name="lab_record">
+    <condition field="destination_number" expression="^7300$">
+      <action application="set" data="RECORD_STEREO=true"/>
+      <action application="set" data="RECORD_ANSWER_REQ=true"/>
+      <action application="set" data="rec=$${recordings_dir}/${strftime(%Y/%m/%d)}/${uuid}.wav"/>
+      <action application="set" data="hangup_after_bridge=true"/>
+      <action application="record_session" data="${rec}"/>
+      <action application="bridge" data="user/1001@${domain_name}"/>
+    </condition>
+  </extension>
+
+  <!-- 7400: Lua: PIN যাচাই করে নম্বর call -->
+  <extension name="lab_lua">
+    <condition field="destination_number" expression="^7400$">
+      <action application="lua" data="pin.lua"/>
+    </condition>
+  </extension>
+
+  <!-- 7500: Python program call চালায় (esl/outbound_ivr.py) -->
+  <extension name="lab_socket">
+    <condition field="destination_number" expression="^7500$">
+      <action application="set" data="hangup_after_bridge=true"/>
+      <action application="socket" data="127.0.0.1:8084 async full"/>
+      <action application="log" data="ERR outbound_ivr.py চলছে না"/>
+      <action application="answer"/>
+      <action application="playback" data="ivr/ivr-call_cannot_be_completed_as_dialed.wav"/>
+    </condition>
+  </extension>
+
+  <!-- 7600: PIN সহ meeting (PIN 4321) -->
+  <extension name="lab_conf">
+    <condition field="destination_number" expression="^7600$">
+      <action application="answer"/>
+      <action application="conference" data="lab7600@wideband+4321"/>
+    </condition>
+  </extension>
+
+  <!-- 7700: AI bridge (esl/ai_bridge.py) -->
+  <extension name="lab_ai">
+    <condition field="destination_number" expression="^7700$">
+      <action application="socket" data="127.0.0.1:8085 async full"/>
+      <action application="answer"/>
+      <action application="playback" data="ivr/ivr-call_cannot_be_completed_as_dialed.wav"/>
+    </condition>
+  </extension>
+
+  <!-- বাংলাদেশের মোবাইল: 01XXXXXXXXX. আগে provider1, না হলে provider2। একজন একসাথে ২টা call -->
+  <extension name="lab_outbound_bd">
+    <condition field="${toll_allow}" expression="domestic"/>
+    <condition field="destination_number" expression="^(?:\+?88)?(01[3-9]\d{8})$">
+      <action application="limit" data="hash outbound ${sip_auth_username} 2 !USER_BUSY"/>
+      <action application="set" data="effective_caller_id_number=09610000001"/>
+      <action application="set" data="hangup_after_bridge=true"/>
+      <action application="set" data="continue_on_fail=NETWORK_OUT_OF_ORDER,NORMAL_TEMPORARY_FAILURE,GATEWAY_DOWN,RECOVERY_ON_TIMER_EXPIRE,NO_ROUTE_DESTINATION"/>
+      <action application="bridge" data="{progress_timeout=6}sofia/gateway/provider1/88$1|sofia/gateway/provider2/88$1"/>
+      <action application="answer"/>
+      <action application="playback" data="ivr/ivr-call_cannot_be_completed_as_dialed.wav"/>
+      <action application="hangup" data="${originate_disposition}"/>
+    </condition>
+  </extension>
+
+</include>

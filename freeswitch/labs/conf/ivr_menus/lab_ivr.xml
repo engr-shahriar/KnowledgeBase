@@ -1,0 +1,25 @@
+<!-- Copy: /etc/freeswitch/ivr_menus/lab_ivr.xml -->
+<include>
+  <menu name="lab_main"
+        greet-long="phrase:lab_menu"
+        greet-short="phrase:lab_menu"
+        invalid-sound="ivr/ivr-that_was_an_invalid_entry.wav"
+        exit-sound="voicemail/vm-goodbye.wav"
+        timeout="5000" inter-digit-timeout="2000"
+        max-failures="3" max-timeouts="2" digit-len="4">
+    <entry action="menu-exec-app" digits="1" param="transfer 7021 XML default"/>
+    <entry action="menu-exec-app" digits="2" param="transfer 7200 XML default"/>
+    <entry action="menu-sub"      digits="3" param="lab_info"/>
+    <entry action="menu-exec-app" digits="0" param="transfer 1001 XML default"/>
+    <entry action="menu-exec-app" digits="/^(10[01][0-9])$/" param="transfer $1 XML default"/>
+    <entry action="menu-top"      digits="9"/>
+  </menu>
+  <menu name="lab_info"
+        greet-long="ivr/ivr-hear_usage_stats.wav"
+        invalid-sound="ivr/ivr-that_was_an_invalid_entry.wav"
+        exit-sound="voicemail/vm-goodbye.wav"
+        timeout="5000" max-failures="2" max-timeouts="1">
+    <entry action="menu-exec-app"   digits="1" param="transfer 7000 XML default"/>
+    <entry action="menu-top"        digits="*"/>
+  </menu>
+</include>

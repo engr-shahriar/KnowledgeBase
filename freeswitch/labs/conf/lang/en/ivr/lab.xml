@@ -1,0 +1,19 @@
+<!-- Copy: /etc/freeswitch/lang/en/ivr/lab.xml   (কয়েকটা ছোট শব্দ জোড়া দিয়ে একটা menu) -->
+<include>
+  <macro name="lab_menu" pause="100">
+    <input pattern="(.*)">
+      <match>
+        <action function="play-file" data="ivr/ivr-thank_you_for_calling.wav"/>
+        <action function="play-file" data="ivr/ivr-sales.wav"/>
+        <action function="play-file" data="voicemail/vm-press.wav"/>
+        <action function="play-file" data="digits/1.wav"/>
+        <action function="play-file" data="ivr/ivr-technical_support.wav"/>
+        <action function="play-file" data="voicemail/vm-press.wav"/>
+        <action function="play-file" data="digits/2.wav"/>
+        <action function="play-file" data="ivr/ivr-to_speak_with_an_operator.wav"/>
+        <action function="play-file" data="voicemail/vm-press.wav"/>
+        <action function="play-file" data="digits/0.wav"/>
+      </match>
+    </input>
+  </macro>
+</include>

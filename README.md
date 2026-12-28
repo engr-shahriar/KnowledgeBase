@@ -314,6 +314,47 @@ Kamailio-র সব: প্রথম config, NAT ও কণ্ঠ, load balancer
 | সবার জন্য | 34 | [Cheatsheet: এক পাতায় সব](kamailio/34-cheatsheet.md) |
 | Expert | 35 | [Expert হওয়ার পথ: practice, interview, কাজ](kamailio/35-expert-path.md) |
 
+### FreeSWITCH: শূন্য থেকে Expert
+
+Folder: [`freeswitch/`](freeswitch/README.md) · ৩২টি module + আসল call দিয়ে পরীক্ষা করা labs · Beginner → Expert
+
+FreeSWITCH 1.11.5: install, dialplan, IVR, queue, trunk, Lua, Event Socket, WebRTC, AI agent, ২০২৬-এর security, HA। প্রতিটা module-এ রঙিন ছবি আর copy করার মতো code।
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 01 | [FreeSWITCH কী, আর কেন শিখবেন](freeswitch/01-what-is-freeswitch.md) |
+| Beginner | 02 | [Lab তৈরি ও Install](freeswitch/02-lab-and-install.md) |
+| Beginner | 03 | [Folder, XML config ও fs_cli](freeswitch/03-folders-xml-fs-cli.md) |
+| Beginner | 04 | [প্রথম call: দুই ফোন জোড়া](freeswitch/04-first-call.md) |
+| Beginner | 05 | [SIP, RTP ও Sofia Profile](freeswitch/05-sip-rtp-sofia.md) |
+| Beginner | 06 | [Dialplan-এর ভিত্তি](freeswitch/06-dialplan-basics.md) |
+| Intermediate | 07 | [Dialplan গভীরে: শর্ত, সময়, failover](freeswitch/07-dialplan-advanced.md) |
+| Intermediate | 08 | [Directory: user, group, domain](freeswitch/08-directory-users.md) |
+| Intermediate | 09 | [Gateway: provider-এর সাথে বাইরের call](freeswitch/09-gateways-trunks.md) |
+| Intermediate | 10 | [IVR: "Sales-এর জন্য ১ চাপুন"](freeswitch/10-ivr.md) |
+| Intermediate | 11 | [Voicemail, transfer, park, pickup](freeswitch/11-office-features.md) |
+| Intermediate | 12 | [Conference: অনেকজনের meeting](freeswitch/12-conference.md) |
+| Intermediate | 13 | [Call center: queue ও agent](freeswitch/13-call-center.md) |
+| Intermediate | 14 | [Recording, শব্দের file ও TTS](freeswitch/14-recording-sounds-tts.md) |
+| Intermediate | 15 | [CDR: call-এর হিসাব ও report](freeswitch/15-cdr-reports.md) |
+| Intermediate | 16 | [NAT, codec ও media-র পথ](freeswitch/16-nat-codec-media.md) |
+| Advanced | 17 | [Lua দিয়ে call চালানো](freeswitch/17-lua.md) |
+| Advanced | 18 | [Event Socket (১): বাইরে থেকে FreeSWITCH চালানো](freeswitch/18-event-socket-inbound.md) |
+| Advanced | 19 | [Event Socket (২): Python-এ IVR ও dialer](freeswitch/19-event-socket-outbound-dialer.md) |
+| Advanced | 20 | [Database: user ও config বাইরে রাখা](freeswitch/20-xml-curl-database.md) |
+| Advanced | 21 | [TLS ও SRTP: call গোপন রাখা](freeswitch/21-tls-srtp.md) |
+| Advanced | 22 | [WebRTC: browser থেকেই ফোন](freeswitch/22-webrtc.md) |
+| Expert | 23 | [AI কণ্ঠ agent জোড়া](freeswitch/23-ai-voice-agent.md) |
+| Expert | 24 | [Security: hacker, toll fraud, ২০২৬-এর গর্ত](freeswitch/24-security.md) |
+| Expert | 25 | [Log, SIP trace ও debug](freeswitch/25-logs-and-debugging.md) |
+| Expert | 26 | [সমস্যা সমাধানের খাতা: ২৫টা আসল সমস্যা](freeswitch/26-troubleshooting-playbook.md) |
+| Expert | 27 | [Performance ও load test](freeswitch/27-performance-load-test.md) |
+| Expert | 28 | [High Availability: একটা পড়লেও call চলুক](freeswitch/28-high-availability.md) |
+| Expert | 29 | [Monitoring, backup, upgrade, Docker](freeswitch/29-operations.md) |
+| Expert | 30 | [FusionPBX, multi-tenant ও বাকি module](freeswitch/30-fusionpbx-multitenant-modules.md) |
+| Expert | 31 | [Capstone, interview ও পেশার পথ](freeswitch/31-capstone-and-career.md) |
+| সবাই | 32 | [Cheatsheet: এক পাতায় সব](freeswitch/32-cheatsheet.md) |
+
 ### Agentic AI: শূন্য থেকে Expert
 
 Folder: [`agentic-ai/`](agentic-ai/README.md) · ২১টি module · Beginner → Expert
