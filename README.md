@@ -378,3 +378,24 @@ Folder: [`kvm/`](kvm/README.md) · 12 module · Beginner থেকে Expert
 | Expert | 10 | [Live migration, PCI passthrough ও Automation](kvm/10-migration-passthrough-automation.md) |
 | Advanced | 11 | [Security ও Troubleshooting](kvm/11-security-troubleshooting.md) |
 | সব স্তর | 12 | [Capstone project, Cheat sheet ও Interview](kvm/12-project-and-cheatsheet.md) |
+
+### Containers: Networking ও VM → Container Migration
+
+Folder: [`containers/`](containers/README.md) · 14 module + lab · Beginner থেকে Expert
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 01 | [Container আসলে কী: VM, namespace, cgroup](containers/01-concepts.md) |
+| Beginner | 02 | [Install ও প্রথম Container](containers/02-install-first-container.md) |
+| Beginner → Intermediate | 03 | [Image ও Dockerfile](containers/03-images-dockerfile.md) |
+| Beginner → Intermediate | 04 | [Data: Volume ও Bind mount](containers/04-volumes-data.md) |
+| Beginner → Intermediate | 05 | [Container Networking: শুরু](containers/05-networking-basics.md) |
+| Intermediate | 06 | [Container-এর মধ্যে যোগাযোগ](containers/06-container-communication.md) |
+| Advanced | 07 | [Networking গভীরে ও Troubleshooting](containers/07-networking-deep.md) |
+| Intermediate | 08 | [Docker Compose দিয়ে Deploy](containers/08-compose-deploy.md) |
+| Advanced | 09 | [Production: Security, সীমা, Log, Monitoring](containers/09-production-ops.md) |
+| Expert | 10 | [অনেক Host: Swarm ও Kubernetes](containers/10-swarm-kubernetes.md) |
+| Intermediate → Expert | 11 | [VM থেকে Container: পরিকল্পনা](containers/11-migration-planning.md) |
+| Advanced | 12 | [Web, App ও Database সরানো](containers/12-migrate-web-db.md) |
+| Expert | 13 | [Asterisk (VoIP) সরানো](containers/13-migrate-asterisk.md) |
+| Expert | 14 | [Cutover, Rollback ও Capstone](containers/14-cutover-capstone.md) |
