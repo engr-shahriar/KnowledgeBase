@@ -1,0 +1,129 @@
+# Module 33: Capstone, Interview ও Expert Roadmap
+
+[⬅ পূর্ববর্তী: Troubleshooting Playbook ও Cheatsheet](32-troubleshooting-cheatsheet.md) | [Course home](README.md)
+
+**Level:** Expert · **সময়:** ১–২ সপ্তাহ · **Hands-on:** হ্যাঁ
+
+---
+
+## 33.1 Capstone: "দোকান" রক্ষা করুন
+
+তিনটা VM:
+
+```
+Internet ─► [edge] nginx + WireGuard ─► [app] web app + Docker ─► [db] PostgreSQL
+             public IP                    private                  private
+```
+
+**কাজ:**
+
+1. তিনটাতেই Module 31-এর checklist
+2. `edge`: nftables, 80/443 সবার, 51820/udp, SSH শুধু `wg0`
+3. `app`: শুধু `edge` থেকে 8080; container rootless বা `cap_drop: ALL`
+4. `db`: শুধু `app` থেকে 5432; internet-এ বের হওয়ার পথ নেই
+5. সব log একটা জায়গায়, ৫টা alert
+6. Encrypted backup, একটা কপি মোছা যায় না এমন
+7. সবটা Ansible-এ, Git-এ
+8. **হামলা:** বন্ধু (বা আপনি) বাইরের VM থেকে `nmap`, brute-force, `.env` খোঁজা, port-scan। কোনটা ধরা পড়ল, কত মিনিটে?
+9. **দুর্যোগ:** `db` মুছে ফেলুন। কত মিনিটে ফিরল?
+10. ৫ পাতার report: নকশা, প্রমাণ, exception, শেখা
+
+| নম্বর | |
+|---|---|
+| Firewall ও network ভাগ | ২৫ |
+| Access (SSH, sudo, VPN) | ২০ |
+| App ও container | ১৫ |
+| Detection | ১৫ |
+| Backup ও restore | ১৫ |
+| Automation ও report | ১০ |
+
+৮০+ পেলে আপনি চাকরির জন্য প্রস্তুত।
+
+---
+
+## 33.2 ২০টা interview প্রশ্ন
+
+1. **নতুন Linux server-এ প্রথম ৫ কাজ?** Update, নিজের user + key, SSH hardening, firewall default deny, monitoring/backup।
+2. **DROP বনাম REJECT?** চুপ বনাম জানানো; বাইরে DROP, ভেতরে REJECT সুবিধাজনক।
+3. **Stateful firewall কী?** conntrack দিয়ে চেনা connection-এর উত্তর নিজে থেকে চেনে।
+4. **iptables-এর table ও chain?** filter, nat, mangle, raw; PREROUTING, INPUT, FORWARD, OUTPUT, POSTROUTING।
+5. **iptables ও nftables-এর পার্থক্য?** `inet` family, set/map, atomic, এক tool; একই kernel hook।
+6. **nftables-এ `accept` কি চূড়ান্ত?** না, একই hook-এর পরের base chain আবার drop করতে পারে। `drop` চূড়ান্ত।
+7. **`iptables -P INPUT DROP; iptables -F` চালালে?** নিয়ম যায়, policy থাকে: lockout।
+8. **Docker কেন ufw এড়ায়?** DNAT + FORWARD পথ; সমাধান 127.0.0.1-এ publish বা `DOCKER-USER`।
+9. **sshd_config-এ একই option দুবার?** প্রথমটা জেতে; `sshd -T` দিয়ে যাচাই।
+10. **Port 22 বদলানো কি security?** শব্দ কমায়; আসল সুরক্ষা key + source IP সীমা।
+11. **SYN flood ও প্রতিরোধ?** আধা-খোলা connection; syncookies, synproxy, upstream scrubbing।
+12. **SUID কী, ঝুঁকি?** মালিকের ক্ষমতায় চলে; baseline ও `nosuid`।
+13. **SELinux কিছু আটকালে?** AVC দেখা → restorecon/fcontext → boolean → port; বন্ধ নয়।
+14. **sudo-তে `vim` দেওয়ায় সমস্যা?** Shell escape; `sudoedit`।
+15. **`docker` group-এর ঝুঁকি?** কার্যত root।
+16. **fail2ban-এর সীমা?** হাজার IP-র ধীর হামলা, proxy-র পেছনের IP; key-only login আসল সমাধান।
+17. **Backport কী?** পুরনো version-এ patch; শুধু version নম্বর দেখে scanner ভুল বলতে পারে।
+18. **Hacked server দেখলে প্রথমে?** বিচ্ছিন্ন করা, প্রমাণ, reboot নয়; root গেলে নতুন করে বানানো।
+19. **Ransomware-এর বিরুদ্ধে সেরা প্রস্তুতি?** Immutable/offline backup + পরীক্ষিত restore।
+20. **Defense in depth উদাহরণ?** Cloud SG → host firewall → SSH key/VPN → least privilege → MAC → audit → backup।
+
+---
+
+## 33.3 ৯০ দিনের roadmap
+
+| সপ্তাহ | কাজ |
+|---|---|
+| ১–২ | Module 01–06, নিজের VM শক্ত করা |
+| ৩–৫ | Module 07–16, প্রতিদিন ৩০ মিনিট netlab |
+| ৬–৭ | Module 17–21 |
+| ৮–৯ | Module 22–24 |
+| ১০–১১ | Module 25–28, Wazuh |
+| ১২–১৩ | Module 29–33, capstone |
+
+---
+
+## 33.4 এর পর কোথায়?
+
+| দিক | অনুশীলন | Certificate (দরকার হলে) |
+|---|---|---|
+| Defensive / SOC | LetsDefend, Blue Team Labs Online | Security+, CySA+, BTL1 |
+| Linux security | SadServers, OverTheWire (Bandit) | RHCSA → RHCE, LFCS |
+| Offensive | TryHackMe → Hack The Box | eJPT → OSCP |
+| Cloud | নিজের free-tier lab | AWS Security Specialty, CKS |
+
+অনুমতি ছাড়া কোনো আসল server-এ কখনো নয়। ভুল পেলে company-র bug bounty বা `security.txt` দিয়ে জানান।
+
+---
+
+## 33.5 খবর রাখার জায়গা
+
+- নিজের distro-র security mailing list (Ubuntu USN, Debian DSA, RHEL errata) ⭐
+- [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog): যেগুলো সত্যিই ব্যবহার হচ্ছে, আগে এগুলো সারান
+- [oss-security](https://www.openwall.com/lists/oss-security/)
+- [nftables wiki](https://wiki.nftables.org/), [CIS Benchmarks](https://www.cisecurity.org/cis-benchmarks), [Mozilla SSL config generator](https://ssl-config.mozilla.org/)
+
+---
+
+## 33.6 ২০ বছরের অভিজ্ঞতা, ১০ লাইনে
+
+1. Update দিন। সত্যিই, শুধু এটা করলেই অর্ধেক জেতা।
+2. যা বোঝেন না তা production-এ copy-paste নয়।
+3. দ্বিতীয় দরজা খোলা না রেখে firewall ছোঁবেন না।
+4. সহজ firewall > চালাক firewall।
+5. যা মাপেন না, তা জানেন না: বাইরে থেকে scan করুন।
+6. SELinux/AppArmor বন্ধ করা সমাধান নয়।
+7. Restore না করা backup, backup নয়।
+8. Log এমন জায়গায় রাখুন যেখানে hacker পৌঁছায় না।
+9. প্রতিটা ব্যতিক্রমের কারণ ও মেয়াদ লিখুন।
+10. নিরাপত্তা একবারের কাজ নয়, অভ্যাস।
+
+---
+
+## ✅ শেষ Checkpoint
+
+- [ ] Capstone সম্পূর্ণ, report লেখা
+- [ ] একজন নতুন মানুষকে Module 07-এর দারোয়ানের গল্প শিখিয়েছি
+- [ ] নিজের সব server-এ Module 31 করা
+
+অভিনন্দন! 🎉 এখন আপনার server-এর দরজায় টোকা পড়লে আপনি জানবেন কে, কোথা থেকে, আর কেন সে ঢুকতে পারেনি।
+
+---
+
+[⬅ পূর্ববর্তী: Troubleshooting Playbook ও Cheatsheet](32-troubleshooting-cheatsheet.md) | [Course home](README.md)

@@ -1,0 +1,95 @@
+# ব্যবহার:  ansible-playbook -i inventory.ini hardening.yml --check --diff     (আগে শুধু দেখুন)
+#           ansible-playbook -i inventory.ini hardening.yml                    (তারপর প্রয়োগ)
+# ব্যাখ্যা: Module 29
+- name: Baseline hardening (Debian/Ubuntu)
+  hosts: servers
+  become: true
+  vars:
+    admin_user: deploy
+    # নিজের office IP, নইলে SSH আটকে যাবে
+    office_ip: 198.51.100.10
+  handlers:
+    - name: Restart ssh
+      ansible.builtin.service:
+        name: ssh
+        state: restarted
+    - name: Reload sysctl
+      ansible.builtin.command: sysctl --system
+      changed_when: true
+    - name: Restart fail2ban
+      ansible.builtin.service:
+        name: fail2ban
+        state: restarted
+  tasks:
+    - name: Refuse to lock ourselves out (admin must already have a key)
+      ansible.builtin.stat:
+        path: "/home/{{ admin_user }}/.ssh/authorized_keys"
+      register: admin_key
+      failed_when: not admin_key.stat.exists or admin_key.stat.size == 0
+
+    - name: Install security packages
+      ansible.builtin.apt:
+        name: [ufw, fail2ban, auditd, unattended-upgrades, aide]
+        state: present
+        update_cache: true
+
+    - name: Turn on automatic security updates
+      ansible.builtin.copy:
+        dest: /etc/apt/apt.conf.d/20auto-upgrades
+        content: |
+          APT::Periodic::Update-Package-Lists "1";
+          APT::Periodic::Unattended-Upgrade "1";
+        mode: "0644"
+
+    - name: Create the group that may use SSH
+      ansible.builtin.group:
+        name: sshusers
+
+    - name: Put the admin in that group
+      ansible.builtin.user:
+        name: "{{ admin_user }}"
+        groups: sshusers
+        append: true
+
+    - name: Harden sshd
+      ansible.builtin.copy:
+        src: ../conf/00-hardening-sshd.conf
+        dest: /etc/ssh/sshd_config.d/00-hardening.conf
+        mode: "0600"
+        validate: /usr/sbin/sshd -t -f %s
+      notify: Restart ssh
+
+    - name: Harden the kernel
+      ansible.builtin.copy:
+        src: ../conf/99-hardening-sysctl.conf
+        dest: /etc/sysctl.d/99-hardening.conf
+        mode: "0644"
+      notify: Reload sysctl
+
+    - name: Allow SSH from the office only
+      community.general.ufw:
+        rule: allow
+        port: "22"
+        proto: tcp
+        from_ip: "{{ office_ip }}"
+        comment: office ssh
+
+    - name: Allow web for everyone
+      community.general.ufw:
+        rule: allow
+        port: "{{ item }}"
+        proto: tcp
+      loop: ["80", "443"]
+
+    - name: Close everything else and enable the firewall
+      community.general.ufw:
+        state: enabled
+        direction: incoming
+        default: deny
+
+    - name: Configure fail2ban
+      ansible.builtin.copy:
+        src: ../conf/jail.local
+        dest: /etc/fail2ban/jail.local
+        mode: "0644"
+      notify: Restart fail2ban

@@ -215,3 +215,45 @@ ChatGPT, Claude, DeepSeek ও n8n দিয়ে নির্ভরযোগ্
 | Tool | 18 | [Langfuse ও promptfoo: দেখা আর মাপা](agentic-ai/18-langfuse-promptfoo.md) |
 | Tool | 19 | [Coding Agent: Claude Code, Codex, Gemini CLI, OpenCode](agentic-ai/19-coding-agents-cli.md) |
 | Expert | 20 | [Cheatsheet, Troubleshooting ও Expert Roadmap](agentic-ai/20-cheatsheet-troubleshooting-roadmap.md) |
+
+### Server Hardening: শূন্য থেকে Expert
+
+Folder: [`hardening/`](hardening/README.md) · ৩৩টি module + lab · Beginner → Expert
+
+বাইরের দুনিয়া থেকে Linux server রক্ষা, একদম সহজ ভাষায়: audit, update, SSH, **ufw, iptables ও nftables গভীরে** (প্রতিটি command ভেঙে), fail2ban, systemd sandbox, kernel, SELinux/AppArmor, TLS, WireGuard, container, auditd, Wazuh, DDoS, backup, CIS, Ansible, incident response, ধাপে ধাপে master checklist। সাথে নিরাপদ netlab, `audit.sh` ও তৈরি config।
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 01 | [নিরাপত্তার মূল ধারণা: আক্রমণকারীর চোখে আপনার Server](hardening/01-security-basics.md) |
+| Beginner | 02 | [নিরাপদ Lab ও "নিজেকে আটকে না ফেলার" কৌশল](hardening/02-lab-and-safety.md) |
+| Beginner | 03 | [প্রথম স্বাস্থ্য পরীক্ষা: Server-এ আসলে কী চলছে?](hardening/03-first-audit.md) |
+| Beginner | 04 | [Update ও Package নিরাপত্তা: সবচেয়ে সস্তা, সবচেয়ে শক্তিশালী ঢাল](hardening/04-updates-and-packages.md) |
+| Beginner | 05 | [User, Password ও sudo: কার হাতে কোন চাবি](hardening/05-users-passwords-sudo.md) |
+| Beginner | 06 | [SSH Hardening: সদর দরজার তালা](hardening/06-ssh-hardening.md) |
+| Beginner | 07 | [Packet, Port ও Netfilter: Firewall-এর ভেতরের গল্প](hardening/07-packets-and-netfilter.md) |
+| Firewall | 08 | [UFW Basics: সহজ ভাষার দারোয়ান](hardening/08-ufw-basics.md) |
+| Firewall | 09 | [UFW in Depth: ভেতরের কলকব্জা](hardening/09-ufw-in-depth.md) |
+| Firewall | 10 | [iptables Basics: প্রতিটি অক্ষর ভেঙে ভেঙে](hardening/10-iptables-basics.md) |
+| Firewall | 11 | [iptables দিয়ে পূর্ণ Server Firewall](hardening/11-iptables-server-firewall.md) |
+| Firewall | 12 | [iptables Advanced: Rate limit, ipset, NAT ও Trace](hardening/12-iptables-advanced.md) |
+| Firewall | 13 | [nftables Basics: নতুন ভাষা, পরিষ্কার চিন্তা](hardening/13-nftables-basics.md) |
+| Firewall | 14 | [nftables দিয়ে পূর্ণ Server Firewall](hardening/14-nftables-server-firewall.md) |
+| Firewall | 15 | [nftables Advanced: Map, Trap, NAT, Synproxy ও Trace](hardening/15-nftables-advanced.md) |
+| Firewall | 16 | [Firewall বাছাই, Docker, Cloud ও Troubleshooting](hardening/16-firewall-choice-docker-cloud.md) |
+| Advanced | 17 | [fail2ban ও CrowdSec: বারবার ভুল চাবি ঘোরালে বিদায়](hardening/17-fail2ban-crowdsec.md) |
+| Advanced | 18 | [Service কমানো ও systemd Sandbox](hardening/18-services-systemd-sandbox.md) |
+| Advanced | 19 | [Kernel Hardening: sysctl-এর প্রতিটা বোতাম](hardening/19-kernel-sysctl.md) |
+| Advanced | 20 | [File, Permission, Mount ও Encryption](hardening/20-files-permissions-encryption.md) |
+| Advanced | 21 | [SELinux ও AppArmor: ঘরের ভেতরের তালা](hardening/21-selinux-apparmor.md) |
+| Advanced | 22 | [Web Server, TLS ও Database: খোলা দরজাগুলো শক্ত করা](hardening/22-web-tls-database.md) |
+| Advanced | 23 | [VPN, Bastion ও Zero Trust: SSH-কে অদৃশ্য করা](hardening/23-vpn-bastion-zero-trust.md) |
+| Advanced | 24 | [Container Hardening: Docker ও Podman](hardening/24-container-hardening.md) |
+| Expert | 25 | [Logging ও auditd: CCTV বসানো](hardening/25-logging-auditd.md) |
+| Expert | 26 | [File Integrity, Rootkit ও Wazuh: কে কী বদলাল?](hardening/26-integrity-malware-wazuh.md) |
+| Expert | 27 | [DDoS ও IDS: ভিড়ের হামলা ও গোয়েন্দা](hardening/27-ddos-and-ids.md) |
+| Expert | 28 | [Backup ও Ransomware: শেষ ভরসা](hardening/28-backup-ransomware.md) |
+| Expert | 29 | [CIS Benchmark, OpenSCAP ও Ansible: ১০০ server এক নিয়মে](hardening/29-compliance-ansible.md) |
+| Expert | 30 | [Incident Response: "Hack হয়েছে!" এখন কী?](hardening/30-incident-response.md) |
+| Mastery | 31 | [Master Checklist: নতুন Server, শূন্য থেকে শক্ত](hardening/31-step-by-step-checklist.md) |
+| Mastery | 32 | [Troubleshooting Playbook ও Cheatsheet](hardening/32-troubleshooting-cheatsheet.md) |
+| Mastery | 33 | [Capstone, Interview ও Expert Roadmap](hardening/33-capstone-interview-roadmap.md) |

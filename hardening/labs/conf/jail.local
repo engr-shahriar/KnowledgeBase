@@ -1,0 +1,23 @@
+# /etc/fail2ban/jail.local   (ব্যাখ্যা: Module 17)
+[DEFAULT]
+# নিজের office IP এখানে বসান, নইলে নিজেই ban হতে পারেন
+ignoreip = 127.0.0.1/8 ::1 198.51.100.10
+findtime = 10m
+maxretry = 4
+bantime = 1h
+bantime.increment = true
+bantime.maxtime = 1w
+backend = systemd
+banaction = nftables-multiport
+banaction_allports = nftables-allports
+
+[sshd]
+enabled = true
+
+[recidive]
+enabled = true
+backend = auto
+logpath = /var/log/fail2ban.log
+findtime = 1d
+maxretry = 3
+bantime = 1w

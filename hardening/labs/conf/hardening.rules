@@ -1,0 +1,25 @@
+## /etc/audit/rules.d/hardening.rules   (ব্যাখ্যা: Module 25)
+-D
+-b 8192
+-f 1
+
+## পরিচয় ও ক্ষমতা
+-a always,exit -F arch=b64 -F path=/etc/passwd -F perm=wa -F key=identity
+-a always,exit -F arch=b64 -F path=/etc/shadow -F perm=wa -F key=identity
+-a always,exit -F arch=b64 -F path=/etc/group -F perm=wa -F key=identity
+-a always,exit -F arch=b64 -F path=/etc/sudoers -F perm=wa -F key=sudoers
+-a always,exit -F arch=b64 -F dir=/etc/sudoers.d -F perm=wa -F key=sudoers
+
+## SSH ও firewall-এর config
+-a always,exit -F arch=b64 -F dir=/etc/ssh -F perm=wa -F key=sshd_config
+
+## স্থায়ী হওয়ার জায়গা (hacker যেখানে লুকায়)
+-a always,exit -F arch=b64 -F dir=/etc/cron.d -F perm=wa -F key=cron
+-a always,exit -F arch=b64 -F path=/etc/crontab -F perm=wa -F key=cron
+-a always,exit -F arch=b64 -F dir=/etc/systemd/system -F perm=wa -F key=systemd
+
+## সাধারণ user থেকে root হয়ে চালানো command
+-a always,exit -F arch=b64 -S execve -C uid!=euid -F euid=0 -F key=root_cmd
+
+## kernel module ঢোকানো/সরানো
+-a always,exit -F arch=b64 -S init_module,finit_module,delete_module -F key=modules
