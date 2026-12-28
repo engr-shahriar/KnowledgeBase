@@ -270,6 +270,50 @@ Upwork, Freelancer, PeoplePerHour ও Guru-র ১০০টা আসল job, �
 | Expert | 17 | [SBC, Kamailio, FreeSWITCH, WebRTC (Job 91-100)](asterisk-jobs/17-sbc-freeswitch-webrtc.md) |
 | Beginner | 18 | [জমা দেওয়া, দাম, আর ১২ সপ্তাহের পরিকল্পনা](asterisk-jobs/18-delivery-and-practice.md) |
 
+### Kamailio: শূন্য থেকে Expert (SIP server, SBC, WebRTC)
+
+Folder: [`kamailio/`](kamailio/README.md) · ৩৫টি module + পরীক্ষা করা labs · Beginner → Expert
+
+Kamailio-র সব: প্রথম config, NAT ও কণ্ঠ, load balancer, provider, আক্রমণ ঠেকানো, TLS, browser থেকে call, BLF, push, Lua/Python, HA, performance, পুরো SBC। প্রতিটা config Kamailio 6.1.6-এ আসল call দিয়ে চালিয়ে দেখা, সাথে রঙিন ছবি।
+
+| Level | # | Module |
+|---|---|---|
+| Beginner | 01 | [Kamailio কী, কোথায় বসে, কেন লাগে](kamailio/01-what-is-kamailio.md) |
+| Beginner | 02 | [SIP: যেটুকু না জানলে Kamailio শেখা যায় না](kamailio/02-sip-essentials.md) |
+| Beginner | 03 | [Lab বানানো ও Kamailio install](kamailio/03-lab-and-install.md) |
+| Beginner | 04 | [রোজকার চালানো: command, log, চোখে SIP দেখা](kamailio/04-daily-operations.md) |
+| Beginner | 05 | [প্রথম config: Kamailio-কে কথা বলানো](kamailio/05-first-config.md) |
+| Beginner | 06 | [Config-এর ভাষা: variable, শর্ত, লেখা কাটাছেঁড়া](kamailio/06-config-language.md) |
+| Intermediate | 07 | [Registrar: দুই ফোনের প্রথম call](kamailio/07-registrar-first-call.md) |
+| Intermediate | 08 | [Transaction ও routing: একসাথে বাজানো, একে একে, না ধরলে voicemail](kamailio/08-tm-routing.md) |
+| Intermediate | 09 | [Database ও password: আসল user](kamailio/09-database-auth.md) |
+| Intermediate | 10 | [সাথে আসা kamailio.cfg: ১১০০ line পড়তে শেখা](kamailio/10-default-config.md) |
+| Intermediate | 11 | [NAT: ঘরের router-এর পেছনের ফোন](kamailio/11-nat.md) |
+| Intermediate | 12 | [rtpengine: কণ্ঠের রাস্তা](kamailio/12-rtpengine.md) |
+| Intermediate | 13 | [Dispatcher: call ভাগ করা ও failover](kamailio/13-dispatcher.md) |
+| Intermediate | 14 | [Trunk ও LCR: দুনিয়ার সাথে জোড়া](kamailio/14-trunk-lcr.md) |
+| Advanced | 15 | [নিরাপত্তা: আক্রমণ ঠেকানো](kamailio/15-security.md) |
+| Advanced | 16 | [TLS: SIP-এর তালা](kamailio/16-tls.md) |
+| Advanced | 17 | [WebRTC: Browser থেকে call](kamailio/17-webrtc.md) |
+| Advanced | 18 | [Dialog: চলমান call গোনা, সীমা, কাটা](kamailio/18-dialog.md) |
+| Advanced | 19 | [CDR: কে কাকে কতক্ষণ, বিলের হিসাব](kamailio/19-acc-cdr.md) |
+| Advanced | 20 | [Presence ও BLF: সহকর্মী কথায় ব্যস্ত কি না](kamailio/20-presence-blf.md) |
+| Advanced | 21 | [Message ও Push: ঘুমন্ত mobile app-এ call](kamailio/21-message-push.md) |
+| Advanced | 22 | [SIP message বদলানো: header, caller ID, body](kamailio/22-header-manipulation.md) |
+| Advanced | 23 | [নিজের API: "এই call কোথায় যাবে?"](kamailio/23-http-api.md) |
+| Advanced | 24 | [নজরদারি: metrics, log, Homer](kamailio/24-monitoring.md) |
+| Expert | 25 | [KEMI: routing লিখুন Lua বা Python-এ](kamailio/25-kemi-lua-python.md) |
+| Expert | 26 | [High Availability: এক server মরলেও ফোন চলবে](kamailio/26-ha.md) |
+| Expert | 27 | [Performance: কত call নিতে পারে, মেপে দেখা](kamailio/27-performance.md) |
+| Expert | 28 | [গভীর debug: memory, crash, আটকে যাওয়া](kamailio/28-debug-memory.md) |
+| Expert | 29 | [প্রকল্প: পূর্ণ SBC](kamailio/29-sbc-project.md) |
+| Expert | 30 | [Multi-tenant: এক server-এ অনেক কোম্পানি](kamailio/30-multitenant.md) |
+| Expert | 31 | [IMS, VoLTE ও STIR/SHAKEN: operator-এর দুনিয়া](kamailio/31-ims-stir-shaken.md) |
+| Expert | 32 | [আসল server-এ বসানো, git, upgrade](kamailio/32-deploy-upgrade.md) |
+| Expert | 33 | [সমস্যা সমাধানের playbook](kamailio/33-troubleshooting.md) |
+| সবার জন্য | 34 | [Cheatsheet: এক পাতায় সব](kamailio/34-cheatsheet.md) |
+| Expert | 35 | [Expert হওয়ার পথ: practice, interview, কাজ](kamailio/35-expert-path.md) |
+
 ### Agentic AI: শূন্য থেকে Expert
 
 Folder: [`agentic-ai/`](agentic-ai/README.md) · ২১টি module · Beginner → Expert

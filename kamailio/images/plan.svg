@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="সপ্তাহ ধরে ছয় ভাগ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>১২ সপ্তাহের পরিকল্পনা</text>
+<rect x="30" y="90" width="133.0" height="120" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="96.5" y="136.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>সপ্তাহ ১-২</text>
+<text x="96.5" y="158.0" font-size="13" fill="#212529" text-anchor="middle">ভিত্তি</text>
+<text x="96.5" y="179.0" font-size="13" fill="#212529" text-anchor="middle">01-06</text>
+<rect x="171.0" y="90" width="133.0" height="120" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="237.5" y="136.0" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>৩-৪</text>
+<text x="237.5" y="158.0" font-size="13" fill="#212529" text-anchor="middle">আসল server</text>
+<text x="237.5" y="179.0" font-size="13" fill="#212529" text-anchor="middle">07-10</text>
+<rect x="312.0" y="90" width="203.5" height="120" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="413.75" y="136.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>৫-৭</text>
+<text x="413.75" y="158.0" font-size="13" fill="#212529" text-anchor="middle">NAT, PBX, নিরাপত্তা</text>
+<text x="413.75" y="179.0" font-size="13" fill="#212529" text-anchor="middle">11-16</text>
+<rect x="523.5" y="90" width="133.0" height="120" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="590.0" y="136.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৮-৯</text>
+<text x="590.0" y="158.0" font-size="13" fill="#212529" text-anchor="middle">Browser, BLF</text>
+<text x="590.0" y="179.0" font-size="13" fill="#212529" text-anchor="middle">17-22</text>
+<rect x="664.5" y="90" width="133.0" height="120" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="731.0" y="136.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>১০-১১</text>
+<text x="731.0" y="158.0" font-size="13" fill="#212529" text-anchor="middle">API, HA</text>
+<text x="731.0" y="179.0" font-size="13" fill="#212529" text-anchor="middle">23-28</text>
+<rect x="805.5" y="90" width="76.6" height="120" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="843.8" y="136.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>১২</text>
+<text x="843.8" y="158.0" font-size="13" fill="#212529" text-anchor="middle">SBC</text>
+<text x="843.8" y="179.0" font-size="13" fill="#212529" text-anchor="middle">29-30</text>
+<text x="460" y="250" font-size="15" fill="#495057" text-anchor="middle">প্রতি সপ্তাহে: ৩ দিন পড়া ও lab, ১ দিন ভাঙা ও সারানো, ১ দিন নিজে লেখা।</text>
+<text x="460" y="285" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>সপ্তাহ শেষে নিজেকে জিজ্ঞেস: না দেখে লিখতে পারি?</text>
+</svg>

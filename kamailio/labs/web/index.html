@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="bn">
+<meta charset="utf-8"><title>Kamailio browser phone</title>
+<style>body{font:16px system-ui;max-width:26rem;margin:2rem auto}input,button{font:inherit;padding:.5rem;margin:.2rem 0;width:100%;box-sizing:border-box}#log{white-space:pre-wrap;background:#f1f3f5;padding:.6rem;border-radius:8px}</style>
+<h2>Browser ফোন</h2>
+<input id="user" value="1001"><input id="pass" value="pass1001" type="password">
+<button id="reg">Register</button>
+<input id="to" value="1002"><button id="call">Call</button><button id="end">কাটো</button>
+<div id="log"></div><audio id="au" autoplay></audio>
+<script src="jssip.js"></script>
+<script>
+const $ = id => document.getElementById(id), log = t => { $('log').textContent += t + '\n'; window.last = t; };
+let ua, session;
+function hook(s) {                                   // call-এর ঘটনা, দুই দিকের জন্যই এক
+  session = s;
+  s.on('accepted', () => log('কথা শুরু'));
+  s.on('ended', () => log('শেষ'));
+  s.on('failed', e => log('হয়নি: ' + e.cause));
+  const pc = () => s.connection.addEventListener('track', e => $('au').srcObject = e.streams[0]);
+  s.connection ? pc() : s.on('peerconnection', pc);
+}
+$('reg').onclick = () => {
+  const host = new URLSearchParams(location.search).get('kam') || '172.30.0.5';
+  ua = new JsSIP.UA({
+    sockets: [new JsSIP.WebSocketInterface(`wss://${host}:8443`)],
+    uri: `sip:${$('user').value}@lab.test`, password: $('pass').value, session_timers: false });
+  ua.on('registered', () => log('registered'));
+  ua.on('registrationFailed', e => log('register হয়নি: ' + e.cause));
+  ua.on('newRTCSession', e => {
+    if (e.originator !== 'remote') return;
+    hook(e.session); log('call এলো: ' + e.request.from.uri.user);
+    e.session.answer({ mediaConstraints: { audio: true, video: false } });
+  });
+  ua.start();
+};
+$('call').onclick = () => hook(ua.call(`sip:${$('to').value}@lab.test`, { mediaConstraints: { audio: true, video: false } }));
+$('end').onclick = () => session.terminate();
+</script>
+</html>

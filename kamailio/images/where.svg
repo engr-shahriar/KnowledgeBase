@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-label="বামে ফোন, মাঝে Kamailio ও rtpengine, ডানে PBX ও provider" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Kamailio কোথায় বসে</text>
+<rect x="30" y="70" width="160" height="70" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="110.0" y="101.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Desk phone</text>
+<text x="110.0" y="123.5" font-size="14" fill="#212529" text-anchor="middle">UDP</text>
+<line x1="192" y1="105" x2="328" y2="165" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="158" width="160" height="70" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="110.0" y="189.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Mobile app</text>
+<text x="110.0" y="211.5" font-size="14" fill="#212529" text-anchor="middle">TLS, push</text>
+<line x1="192" y1="193" x2="328" y2="165" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="246" width="160" height="70" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="110.0" y="277.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Browser</text>
+<text x="110.0" y="299.5" font-size="14" fill="#212529" text-anchor="middle">WebSocket</text>
+<line x1="192" y1="281" x2="328" y2="165" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="330" y="90" width="240" height="140" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="450.0" y="135.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Kamailio</text>
+<text x="450.0" y="157.5" font-size="14" fill="#212529" text-anchor="middle">SIP: কে, কোথায়, কার কাছে</text>
+<text x="450.0" y="178.5" font-size="14" fill="#212529" text-anchor="middle">login, পাহারা, ভাগ করা</text>
+<text x="450.0" y="199.5" font-size="14" fill="#212529" text-anchor="middle">কণ্ঠ ছোঁয় না</text>
+<rect x="720" y="70" width="170" height="70" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="805.0" y="101.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Asterisk 1</text>
+<text x="805.0" y="123.5" font-size="14" fill="#212529" text-anchor="middle">IVR, voicemail</text>
+<line x1="572" y1="165" x2="718" y2="105" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="720" y="158" width="170" height="70" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="805.0" y="189.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Asterisk 2</text>
+<text x="805.0" y="211.5" font-size="14" fill="#212529" text-anchor="middle">queue</text>
+<line x1="572" y1="165" x2="718" y2="193" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="720" y="246" width="170" height="70" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="805.0" y="277.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Provider</text>
+<text x="805.0" y="299.5" font-size="14" fill="#212529" text-anchor="middle">বাইরের নম্বর</text>
+<line x1="572" y1="165" x2="718" y2="281" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="330" y="300" width="240" height="70" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="450.0" y="331.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>rtpengine</text>
+<text x="450.0" y="353.5" font-size="14" fill="#212529" text-anchor="middle">কণ্ঠ (RTP) এই পথে</text>
+<path d="M110 318 C110 350 200 345 326 340" fill="none" stroke="#6236a8" stroke-width="3" stroke-dasharray="8 5"/><path d="M574 340 C700 345 805 350 805 318" fill="none" stroke="#6236a8" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="450" y1="232" x2="450" y2="298" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460.0" y="270.0" font-size="13" fill="#495057" stroke="#fff" stroke-width="5" paint-order="stroke" text-anchor="start">আদেশ</text>
+<text x="460" y="405" font-size="15" fill="#495057" text-anchor="middle">সোজা তীর = SIP (কথা বলার ব্যবস্থা)। বেগুনি রেখা = আসল কণ্ঠ।</text>
+</svg>

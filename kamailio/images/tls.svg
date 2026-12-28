@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 350" width="920" height="350" role="img" aria-label="তিন অবস্থার তুলনা" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="348" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>TLS কী ঢাকে, SRTP কী ঢাকে</text>
+<rect x="30" y="60" width="265" height="240" rx="14" fill="#fafbfc" stroke="#adb5bd"/>
+<text x="162" y="90" font-size="17" fill="#212529" text-anchor="middle" font-weight='700'>কিছুই নেই</text>
+<rect x="55" y="105" width="215" height="58" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="162.5" y="141.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>SIP খোলা</text>
+<rect x="55" y="178" width="215" height="58" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="162.5" y="214.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>কণ্ঠ খোলা</text>
+<text x="162" y="272" font-size="15" fill="#495057" text-anchor="middle">সবাই শোনে</text>
+<rect x="330" y="60" width="265" height="240" rx="14" fill="#fafbfc" stroke="#adb5bd"/>
+<text x="462" y="90" font-size="17" fill="#212529" text-anchor="middle" font-weight='700'>শুধু TLS</text>
+<rect x="355" y="105" width="215" height="58" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="462.5" y="141.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>SIP ঢাকা</text>
+<rect x="355" y="178" width="215" height="58" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="462.5" y="214.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>কণ্ঠ খোলা</text>
+<text x="462" y="272" font-size="15" fill="#495057" text-anchor="middle">নম্বর লুকাল, কথা নয়</text>
+<rect x="630" y="60" width="265" height="240" rx="14" fill="#fafbfc" stroke="#adb5bd"/>
+<text x="762" y="90" font-size="17" fill="#212529" text-anchor="middle" font-weight='700'>TLS + SRTP</text>
+<rect x="655" y="105" width="215" height="58" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="762.5" y="141.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>SIP ঢাকা</text>
+<rect x="655" y="178" width="215" height="58" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="762.5" y="214.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>কণ্ঠ ঢাকা</text>
+<text x="762" y="272" font-size="15" fill="#495057" text-anchor="middle">⭐ এটা চাই</text>
+<text x="460" y="330" font-size="15" fill="#495057" text-anchor="middle">SRTP-র চাবি SDP-তে যায়, তাই TLS ছাড়া SRTP অর্থহীন।</text>
+</svg>

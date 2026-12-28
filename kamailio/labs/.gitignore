@@ -1,0 +1,6 @@
+.env
+etc/tls/lab.*
+web/jssip.js
+__pycache__/
+.kill
+.go

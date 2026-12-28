@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 474" width="920" height="474" role="img" aria-label="REGISTER, 401, আবার REGISTER, 200" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="472" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Digest login: password না পাঠিয়ে প্রমাণ</text>
+<line x1="153.33333333333334" y1="100" x2="153.33333333333334" y2="424" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="68.33333333333334" y="56" width="170" height="44" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="153.33333333333334" y="85.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>ফোন</text>
+<line x1="460.0" y1="100" x2="460.0" y2="424" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="375.0" y="56" width="170" height="44" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="85.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Kamailio</text>
+<line x1="766.6666666666666" y1="100" x2="766.6666666666666" y2="424" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="681.6666666666666" y="56" width="170" height="44" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="766.6666666666666" y="85.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Database</text>
+<line x1="159.33333333333334" y1="132" x2="454.0" y2="132" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="124" font-size="13.5" fill="#1f5fae" text-anchor="middle">REGISTER (password ছাড়া)</text>
+<line x1="454.0" y1="170" x2="159.33333333333334" y2="170" stroke="#b3291e" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="162" font-size="13.5" fill="#b3291e" text-anchor="middle">401: এই nonce দিয়ে প্রমাণ করো</text>
+<rect x="40" y="187" width="840" height="27" rx="8" fill="#fff4d6" stroke="#a06a00" stroke-width="1"/>
+<text x="460.0" y="206" font-size="14" fill="#a06a00" text-anchor="middle" font-weight='700'>ফোন হিসাব করে: MD5(HA1 : nonce : ...) = response</text>
+<line x1="159.33333333333334" y1="246" x2="454.0" y2="246" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="238" font-size="13.5" fill="#1f5fae" text-anchor="middle">REGISTER + response</text>
+<line x1="466.0" y1="284" x2="760.6666666666666" y2="284" stroke="#6236a8" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="613.3333333333333" y="276" font-size="13.5" fill="#6236a8" text-anchor="middle">1001-এর HA1 কী?</text>
+<line x1="760.6666666666666" y1="322" x2="466.0" y2="322" stroke="#6236a8" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="613.3333333333333" y="314" font-size="13.5" fill="#6236a8" text-anchor="middle">HA1</text>
+<rect x="40" y="339" width="840" height="27" rx="8" fill="#fff4d6" stroke="#a06a00" stroke-width="1"/>
+<text x="460.0" y="358" font-size="14" fill="#a06a00" text-anchor="middle" font-weight='700'>Kamailio একই হিসাব করে মেলায়</text>
+<line x1="454.0" y1="398" x2="159.33333333333334" y2="398" stroke="#1e7d3c" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="390" font-size="13.5" fill="#1e7d3c" text-anchor="middle">200 OK</text>
+<text x="460.0" y="458" font-size="15" fill="#495057" text-anchor="middle">Password কখনো তারে যায় না। তবু TLS লাগে, নইলে response ধরে অনুমান করা যায়।</text>
+</svg>

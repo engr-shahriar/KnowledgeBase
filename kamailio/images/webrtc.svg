@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="Kamailio SIP বদলায়, rtpengine কণ্ঠ বদলায়" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Browser থেকে সাধারণ ফোন: দুই দোভাষী</text>
+<rect x="30" y="130" width="170" height="100" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="115.0" y="176.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Browser</text>
+<text x="115.0" y="198.5" font-size="14" fill="#212529" text-anchor="middle">JsSIP, Chrome</text>
+<rect x="720" y="130" width="170" height="100" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="805.0" y="176.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>SIP ফোন</text>
+<text x="805.0" y="198.5" font-size="14" fill="#212529" text-anchor="middle">বা Asterisk</text>
+<rect x="340" y="65" width="240" height="84" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="103.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Kamailio</text>
+<text x="460.0" y="125.5" font-size="14" fill="#212529" text-anchor="middle">WSS ↔ UDP</text>
+<rect x="340" y="225" width="240" height="84" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="460.0" y="263.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>rtpengine</text>
+<text x="460.0" y="285.5" font-size="14" fill="#212529" text-anchor="middle">DTLS-SRTP ↔ RTP</text>
+<line x1="202" y1="155" x2="338" y2="110" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="270.0" y="116.5" font-size="13" fill="#495057" stroke="#fff" stroke-width="5" paint-order="stroke" text-anchor="middle">WSS 8443</text>
+<line x1="582" y1="110" x2="718" y2="155" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="650.0" y="116.5" font-size="13" fill="#495057" stroke="#fff" stroke-width="5" paint-order="stroke" text-anchor="middle">SIP / UDP</text>
+<line x1="202" y1="210" x2="338" y2="262" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="270.0" y="264.0" font-size="13" fill="#495057" stroke="#fff" stroke-width="5" paint-order="stroke" text-anchor="middle">ICE, DTLS</text>
+<line x1="582" y1="262" x2="718" y2="210" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="650.0" y="264.0" font-size="13" fill="#495057" stroke="#fff" stroke-width="5" paint-order="stroke" text-anchor="middle">RTP</text>
+<line x1="460" y1="151" x2="460" y2="223" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="340" font-size="15" fill="#495057" text-anchor="middle">Browser-এ এক port-এ সব, ফোনে দুই port। rtpengine দুই দিক মেলায়।</text>
+</svg>

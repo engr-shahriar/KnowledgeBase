@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="বামে message-এর অংশ, ডানে function" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>INVITE-এর কোন অংশ কী দিয়ে বদলায়</text>
+<rect x="40" y="62" width="400" height="38" rx="8" fill="#e5effb" stroke="#1f5fae" stroke-width="1.5"/>
+<text x="56" y="87" font-size="15" fill="#212529" text-anchor="start">INVITE sip:1002@lab.test</text>
+<line x1="444" y1="81" x2="518" y2="81" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="530" y="87" font-size="16" fill="#1f5fae" text-anchor="start" font-weight='700'>$ru, $rU, $rd</text>
+<rect x="40" y="110" width="400" height="38" rx="8" fill="#fff4d6" stroke="#a06a00" stroke-width="1.5"/>
+<text x="56" y="135" font-size="15" fill="#212529" text-anchor="start">From: &lt;sip:1001@lab.test&gt;</text>
+<line x1="444" y1="129" x2="518" y2="129" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="530" y="135" font-size="16" fill="#a06a00" text-anchor="start" font-weight='700'>uac_replace_from()</text>
+<rect x="40" y="158" width="400" height="38" rx="8" fill="#fde8e6" stroke="#b3291e" stroke-width="1.5"/>
+<text x="56" y="183" font-size="15" fill="#212529" text-anchor="start">P-Asserted-Identity: ...</text>
+<line x1="444" y1="177" x2="518" y2="177" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="530" y="183" font-size="16" fill="#b3291e" text-anchor="start" font-weight='700'>remove_hf() + append_hf()</text>
+<rect x="40" y="206" width="400" height="38" rx="8" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.5"/>
+<text x="56" y="231" font-size="15" fill="#212529" text-anchor="start">X-Lab-Customer: 1001</text>
+<line x1="444" y1="225" x2="518" y2="225" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="530" y="231" font-size="16" fill="#1e7d3c" text-anchor="start" font-weight='700'>append_hf()</text>
+<rect x="40" y="254" width="400" height="38" rx="8" fill="#efe8fb" stroke="#6236a8" stroke-width="1.5"/>
+<text x="56" y="279" font-size="15" fill="#212529" text-anchor="start">SDP: c=, m=</text>
+<line x1="444" y1="273" x2="518" y2="273" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="530" y="279" font-size="16" fill="#6236a8" text-anchor="start" font-weight='700'>rtpengine</text>
+<rect x="40" y="302" width="400" height="38" rx="8" fill="#dff5f3" stroke="#0b7269" stroke-width="1.5"/>
+<text x="56" y="327" font-size="15" fill="#212529" text-anchor="start">SDP: codec তালিকা</text>
+<line x1="444" y1="321" x2="518" y2="321" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="530" y="327" font-size="16" fill="#0b7269" text-anchor="start" font-weight='700'>sdpops</text>
+<text x="460" y="378" font-size="15" fill="#495057" text-anchor="middle">বদলগুলো তালিকায় জমে, পাঠানোর সময় লাগে। এখনই চাইলে: msg_apply_changes()</text>
+</svg>

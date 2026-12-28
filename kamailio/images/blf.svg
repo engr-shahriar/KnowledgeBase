@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 436" width="920" height="436" role="img" aria-label="SUBSCRIBE, NOTIFY early, confirmed, terminated" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="434" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>BLF: আলো কীভাবে জ্বলে</text>
+<line x1="153.33333333333334" y1="100" x2="153.33333333333334" y2="416" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="68.33333333333334" y="56" width="170" height="44" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="153.33333333333334" y="85.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Receptionist</text>
+<line x1="460.0" y1="100" x2="460.0" y2="416" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="375.0" y="56" width="170" height="44" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="85.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Kamailio</text>
+<line x1="766.6666666666666" y1="100" x2="766.6666666666666" y2="416" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="681.6666666666666" y="56" width="170" height="44" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="766.6666666666666" y="85.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>1002</text>
+<line x1="159.33333333333334" y1="132" x2="454.0" y2="132" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="124" font-size="13.5" fill="#1f5fae" text-anchor="middle">SUBSCRIBE: 1002-এর খবর চাই</text>
+<line x1="454.0" y1="169" x2="159.33333333333334" y2="169" stroke="#1e7d3c" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="161" font-size="13.5" fill="#1e7d3c" text-anchor="middle">NOTIFY: খালি  🟢</text>
+<line x1="466.0" y1="206" x2="760.6666666666666" y2="206" stroke="#495057" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="613.3333333333333" y="198" font-size="13.5" fill="#495057" text-anchor="middle">INVITE (কেউ 1002-কে call করল)</text>
+<line x1="454.0" y1="243" x2="159.33333333333334" y2="243" stroke="#a06a00" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="235" font-size="13.5" fill="#a06a00" text-anchor="middle">NOTIFY early: বাজছে  🟡</text>
+<line x1="760.6666666666666" y1="280" x2="466.0" y2="280" stroke="#1e7d3c" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="613.3333333333333" y="272" font-size="13.5" fill="#1e7d3c" text-anchor="middle">200 OK: ধরল</text>
+<line x1="454.0" y1="317" x2="159.33333333333334" y2="317" stroke="#b3291e" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="309" font-size="13.5" fill="#b3291e" text-anchor="middle">NOTIFY confirmed: ব্যস্ত  🔴</text>
+<line x1="760.6666666666666" y1="354" x2="466.0" y2="354" stroke="#495057" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="613.3333333333333" y="346" font-size="13.5" fill="#495057" text-anchor="middle">BYE</text>
+<line x1="454.0" y1="391" x2="159.33333333333334" y2="391" stroke="#1e7d3c" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="383" font-size="13.5" fill="#1e7d3c" text-anchor="middle">NOTIFY terminated: খালি  🟢</text>
+</svg>

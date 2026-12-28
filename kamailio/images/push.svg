@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 500" width="920" height="500" role="img" aria-label="INVITE থামিয়ে রেখে push, REGISTER এলে আবার চালানো" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="498" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>ঘুমন্ত app-কে জাগিয়ে call</text>
+<line x1="115.0" y1="100" x2="115.0" y2="480" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="30.0" y="56" width="170" height="44" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="115.0" y="85.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Caller</text>
+<line x1="345.0" y1="100" x2="345.0" y2="480" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="260.0" y="56" width="170" height="44" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="345.0" y="85.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Kamailio</text>
+<line x1="575.0" y1="100" x2="575.0" y2="480" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="490.0" y="56" width="170" height="44" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="575.0" y="85.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Push server</text>
+<line x1="805.0" y1="100" x2="805.0" y2="480" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="720.0" y="56" width="170" height="44" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="805.0" y="85.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Mobile app</text>
+<line x1="121.0" y1="132" x2="339.0" y2="132" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="230.0" y="124" font-size="13.5" fill="#1f5fae" text-anchor="middle">INVITE</text>
+<line x1="339.0" y1="168" x2="121.0" y2="168" stroke="#a06a00" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="230.0" y="160" font-size="13.5" fill="#a06a00" text-anchor="middle">180 Ringing</text>
+<line x1="351.0" y1="204" x2="569.0" y2="204" stroke="#6236a8" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="460.0" y="196" font-size="13.5" fill="#6236a8" text-anchor="middle">1002-কে জাগাও</text>
+<rect x="40" y="219" width="840" height="27" rx="8" fill="#dff5f3" stroke="#0b7269" stroke-width="1"/>
+<text x="460.0" y="238" font-size="14" fill="#0b7269" text-anchor="middle" font-weight='700'>t_suspend(): call ফ্রিজে, worker মুক্ত</text>
+<line x1="581.0" y1="276" x2="799.0" y2="276" stroke="#6236a8" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="690.0" y="268" font-size="13.5" fill="#6236a8" text-anchor="middle">Push (FCM / APNs)</text>
+<line x1="799.0" y1="312" x2="351.0" y2="312" stroke="#1e7d3c" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="575.0" y="304" font-size="13.5" fill="#1e7d3c" text-anchor="middle">REGISTER: জেগেছি</text>
+<rect x="40" y="327" width="840" height="27" rx="8" fill="#dff5f3" stroke="#0b7269" stroke-width="1"/>
+<text x="460.0" y="346" font-size="14" fill="#0b7269" text-anchor="middle" font-weight='700'>t_continue(): call আবার চলল</text>
+<line x1="351.0" y1="384" x2="799.0" y2="384" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="575.0" y="376" font-size="13.5" fill="#1f5fae" text-anchor="middle">INVITE</text>
+<line x1="799.0" y1="420" x2="351.0" y2="420" stroke="#1e7d3c" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="575.0" y="412" font-size="13.5" fill="#1e7d3c" text-anchor="middle">200 OK</text>
+<line x1="339.0" y1="456" x2="121.0" y2="456" stroke="#1e7d3c" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="230.0" y="448" font-size="13.5" fill="#1e7d3c" text-anchor="middle">200 OK</text>
+</svg>

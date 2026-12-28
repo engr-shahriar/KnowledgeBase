@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" role="img" aria-label="Docker-এর ভেতরে Kamailio, PBX, provider, database" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>আপনার lab: এক PC-তে পুরো টেলিফোন কোম্পানি</text>
+<rect x="20" y="58" width="880" height="330" rx="14" fill="#fafbfc" stroke="#adb5bd" stroke-dasharray="7 5"/>
+<text x="40" y="82" font-size="14" fill="#495057" text-anchor="start" font-weight='700'>Docker network 172.30.0.0/24</text>
+<rect x="40" y="100" width="170" height="80" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="125.0" y="136.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>ua .100</text>
+<text x="125.0" y="158.5" font-size="14" fill="#212529" text-anchor="middle">পরীক্ষার ফোন</text>
+<rect x="40" y="270" width="170" height="80" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="125.0" y="306.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>attacker .200</text>
+<text x="125.0" y="328.5" font-size="14" fill="#212529" text-anchor="middle">আক্রমণের অভিনয়</text>
+<rect x="340" y="130" width="220" height="110" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="450.0" y="171.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>kam1 .5</text>
+<text x="450.0" y="193.0" font-size="14" fill="#212529" text-anchor="middle">আপনার Kamailio 6.1.6</text>
+<text x="450.0" y="214.0" font-size="14" fill="#212529" text-anchor="middle">⭐ সব config এখানে</text>
+<rect x="340" y="290" width="220" height="70" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="450.0" y="321.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>kam2 .6</text>
+<text x="450.0" y="343.5" font-size="14" fill="#212529" text-anchor="middle">শুধু Module 26</text>
+<rect x="690" y="75" width="190" height="64" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="785.0" y="103.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>pbx1 .11</text>
+<text x="785.0" y="125.5" font-size="14" fill="#212529" text-anchor="middle">Asterisk</text>
+<rect x="690" y="150" width="190" height="64" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="785.0" y="178.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>pbx2 .12</text>
+<text x="785.0" y="200.5" font-size="14" fill="#212529" text-anchor="middle">Asterisk</text>
+<rect x="690" y="225" width="190" height="64" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="785.0" y="253.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>provider .50</text>
+<text x="785.0" y="275.5" font-size="14" fill="#212529" text-anchor="middle">নকল provider</text>
+<rect x="690" y="300" width="190" height="70" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="785.0" y="331.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>rtp .7, db .8, redis .9</text>
+<text x="785.0" y="353.5" font-size="14" fill="#212529" text-anchor="middle">কণ্ঠ, database, স্মৃতি</text>
+<line x1="212" y1="140" x2="338" y2="175" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="212" y1="305" x2="338" y2="215" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="562" y1="165" x2="688" y2="107" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="562" y1="180" x2="688" y2="182" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="562" y1="195" x2="688" y2="257" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="562" y1="215" x2="688" y2="330" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="450" y1="242" x2="450" y2="288" stroke="#495057" stroke-width="2" marker-end="url(#a)" stroke-dasharray='6 5'/>
+<text x="460" y="418" font-size="15" fill="#495057" text-anchor="middle">ভাঙলে ক্ষতি নেই: ./lab.sh down, তারপর ./lab.sh up</text>
+</svg>

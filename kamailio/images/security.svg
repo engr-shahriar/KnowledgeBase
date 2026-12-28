@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 410" width="920" height="410" role="img" aria-label="ফানেলের মতো ছয় স্তর" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="408" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>স্তরে স্তরে পাহারা: সস্তা আগে, দামি পরে</text>
+<rect x="50.0" y="62" width="820" height="42" rx="9" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460" y="89" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>১. ban তালিকা: memory-তে দেখা</text>
+<rect x="92.5" y="111" width="735" height="42" rx="9" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460" y="138" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>২. Scanner-এর নাম ও গতি (pike): বন্যা থামে</text>
+<rect x="135.0" y="160" width="650" height="42" rx="9" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460" y="187" font-size="15" fill="#a06a00" text-anchor="middle" font-weight='700'>৩. ভাঙা message (sanity): আবর্জনা বাদ</text>
+<rect x="177.5" y="209" width="565" height="42" rx="9" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460" y="236" font-size="15" fill="#a06a00" text-anchor="middle" font-weight='700'>৪. Password, ভুল গোনা: ৫ ভুলে ban</text>
+<rect x="220.0" y="258" width="480" height="42" rx="9" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="460" y="285" font-size="15" fill="#1f5fae" text-anchor="middle" font-weight='700'>৫. দামি নম্বর, CPS সীমা: টাকা বাঁচে</text>
+<rect x="262.5" y="307" width="395" height="42" rx="9" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="460" y="334" font-size="15" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৬. ঠিকানা লুকানো: topoh / topos</text>
+<text x="460" y="385" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>ভালো call নিচে পৌঁছায়</text>
+</svg>

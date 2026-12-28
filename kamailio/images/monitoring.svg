@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="Metric, log ও SIP capture" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>তিন ধরনের চোখ</text>
+<rect x="345" y="62" width="230" height="64" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="101.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Kamailio</text>
+<rect x="30" y="190" width="260" height="115" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="160.0" y="223.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Metric</text>
+<text x="160.0" y="245.0" font-size="14" fill="#212529" text-anchor="middle">xhttp_prom → Prometheus</text>
+<text x="160.0" y="266.0" font-size="14" fill="#212529" text-anchor="middle">&quot;এখন কেমন?&quot;</text>
+<text x="160.0" y="287.0" font-size="14" fill="#212529" text-anchor="middle">alarm এখান থেকে</text>
+<line x1="390" y1="128" x2="160" y2="188" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="330" y="190" width="260" height="115" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460.0" y="223.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Log</text>
+<text x="460.0" y="245.0" font-size="14" fill="#212529" text-anchor="middle">xlog → journald, Loki</text>
+<text x="460.0" y="266.0" font-size="14" fill="#212529" text-anchor="middle">&quot;ঠিক কী ঘটল?&quot;</text>
+<text x="460.0" y="287.0" font-size="14" fill="#212529" text-anchor="middle">Call-ID দিয়ে খোঁজা</text>
+<line x1="460" y1="128" x2="460" y2="188" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="630" y="190" width="260" height="115" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="760.0" y="223.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>SIP capture</text>
+<text x="760.0" y="245.0" font-size="14" fill="#212529" text-anchor="middle">siptrace → Homer</text>
+<text x="760.0" y="266.0" font-size="14" fill="#212529" text-anchor="middle">&quot;ওই call-টা দেখাও&quot;</text>
+<text x="760.0" y="287.0" font-size="14" fill="#212529" text-anchor="middle">TLS-এর ভেতরও</text>
+<line x1="530" y1="128" x2="760" y2="188" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="460" y="338" font-size="15" fill="#495057" text-anchor="middle">Metric বলে সমস্যা আছে, log বলে কোথায়, capture দেখায় কেন।</text>
+</svg>

@@ -6,6 +6,8 @@
 
 ---
 
+> ⭐ শুধু Kamailio নিয়ে আলাদা পুরো course: [Kamailio: শূন্য থেকে Expert](../kamailio/README.md)।
+
 ## 35.1 একটা Asterisk কখন যথেষ্ট নয়
 
 | | Asterisk (B2BUA) | Kamailio (SIP proxy) |

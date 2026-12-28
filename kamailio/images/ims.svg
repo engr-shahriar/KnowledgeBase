@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="UE, P-CSCF, I-CSCF, S-CSCF ও HSS" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>IMS: তিন ধরনের CSCF</text>
+<rect x="30" y="90" width="185" height="95" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="122.5" y="123.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>ফোন (UE)</text>
+<text x="122.5" y="145.5" font-size="14" fill="#212529" text-anchor="middle">SIM সহ</text>
+<text x="122.5" y="166.5" font-size="14" fill="#212529" text-anchor="middle">VoLTE</text>
+<line x1="217" y1="137" x2="253" y2="137" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="255" y="90" width="185" height="95" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="347.5" y="123.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>P-CSCF</text>
+<text x="347.5" y="145.5" font-size="14" fill="#212529" text-anchor="middle">বাড়ির গেট</text>
+<text x="347.5" y="166.5" font-size="14" fill="#212529" text-anchor="middle">IPsec</text>
+<line x1="442" y1="137" x2="478" y2="137" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="480" y="90" width="185" height="95" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="572.5" y="123.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>I-CSCF</text>
+<text x="572.5" y="145.5" font-size="14" fill="#212529" text-anchor="middle">Reception</text>
+<text x="572.5" y="166.5" font-size="14" fill="#212529" text-anchor="middle">কার কাছে?</text>
+<line x1="667" y1="137" x2="703" y2="137" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="705" y="90" width="185" height="95" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="797.5" y="123.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>S-CSCF</text>
+<text x="797.5" y="145.5" font-size="14" fill="#212529" text-anchor="middle">আসল অফিসার</text>
+<text x="797.5" y="166.5" font-size="14" fill="#212529" text-anchor="middle">login, routing</text>
+<rect x="480" y="250" width="410" height="70" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="685.0" y="281.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>HSS</text>
+<text x="685.0" y="303.5" font-size="14" fill="#212529" text-anchor="middle">SIM-এর তথ্য (Open5GS, PyHSS)</text>
+<line x1="570" y1="187" x2="600" y2="248" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="595.0" y="222.5" font-size="13" fill="#495057" stroke="#fff" stroke-width="5" paint-order="stroke" text-anchor="start">Diameter</text>
+<line x1="795" y1="187" x2="770" y2="248" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="792.5" y="222.5" font-size="13" fill="#495057" stroke="#fff" stroke-width="5" paint-order="stroke" text-anchor="start">Diameter</text>
+<text x="230" y="290" font-size="15" fill="#495057" text-anchor="middle">তিনটা CSCF-ই Kamailio হতে পারে।</text>
+</svg>

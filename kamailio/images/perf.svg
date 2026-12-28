@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="300 CPS-এ 48 MB, 1000-এ 153, 2000-এ 319, 3000-এ 455; 128 MB-র সীমারেখা" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="418" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>CPS বাড়লে shared memory কতটা লাগে (MB)</text>
+<line x1="110" y1="340.0" x2="880" y2="340.0" stroke="#e9ecef" stroke-width="1"/>
+<text x="98" y="345.0" font-size="13" fill="#495057" text-anchor="end">0</text>
+<line x1="110" y1="288.0" x2="880" y2="288.0" stroke="#e9ecef" stroke-width="1"/>
+<text x="98" y="293.0" font-size="13" fill="#495057" text-anchor="end">100</text>
+<line x1="110" y1="236.0" x2="880" y2="236.0" stroke="#e9ecef" stroke-width="1"/>
+<text x="98" y="241.0" font-size="13" fill="#495057" text-anchor="end">200</text>
+<line x1="110" y1="184.0" x2="880" y2="184.0" stroke="#e9ecef" stroke-width="1"/>
+<text x="98" y="189.0" font-size="13" fill="#495057" text-anchor="end">300</text>
+<line x1="110" y1="132.0" x2="880" y2="132.0" stroke="#e9ecef" stroke-width="1"/>
+<text x="98" y="137.0" font-size="13" fill="#495057" text-anchor="end">400</text>
+<line x1="110" y1="80.0" x2="880" y2="80.0" stroke="#e9ecef" stroke-width="1"/>
+<text x="98" y="85.0" font-size="13" fill="#495057" text-anchor="end">500</text>
+<path d="M180 340V319.04q0 -4 4 -4h52q4 0 4 4V340z" fill="#1f5fae"/>
+<text x="210" y="306.04" font-size="16" fill="#212529" text-anchor="middle" font-weight='700'>48</text>
+<text x="210" y="362" font-size="14" fill="#495057" text-anchor="middle">300 CPS</text>
+<path d="M355 340V264.44q0 -4 4 -4h52q4 0 4 4V340z" fill="#1f5fae"/>
+<text x="385" y="251.44" font-size="16" fill="#212529" text-anchor="middle" font-weight='700'>153</text>
+<text x="385" y="362" font-size="14" fill="#495057" text-anchor="middle">1000 CPS</text>
+<path d="M530 340V178.12q0 -4 4 -4h52q4 0 4 4V340z" fill="#1f5fae"/>
+<text x="560" y="165.12" font-size="16" fill="#212529" text-anchor="middle" font-weight='700'>319</text>
+<text x="560" y="362" font-size="14" fill="#495057" text-anchor="middle">2000 CPS</text>
+<path d="M705 340V107.4q0 -4 4 -4h52q4 0 4 4V340z" fill="#1f5fae"/>
+<text x="735" y="94.4" font-size="16" fill="#212529" text-anchor="middle" font-weight='700'>455</text>
+<text x="735" y="362" font-size="14" fill="#495057" text-anchor="middle">3000 CPS</text>
+<line x1="110" y1="273.44" x2="880" y2="273.44" stroke="#b3291e" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="878" y="265.44" font-size="14" fill="#b3291e" text-anchor="end" font-weight='700'>-m 128 এর সীমা</text>
+<text x="460" y="395" font-size="14" fill="#495057" text-anchor="middle">৪ CPU container, ৮ worker, সাথে সাথে কাটা call, password ও DB ছাড়া। -m 1024 দিয়ে মাপা সর্বোচ্চ।</text>
+</svg>

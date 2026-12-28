@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380" role="img" aria-label="dialplan, drouting, provider ও failover" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="378" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>নম্বর থেকে provider: চার ধাপ</text>
+<rect x="25" y="140" width="160" height="90" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="105.0" y="181.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>User লিখল</text>
+<text x="105.0" y="203.5" font-size="14" fill="#212529" text-anchor="middle">01712345678</text>
+<rect x="225" y="140" width="180" height="90" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="315.0" y="181.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>১. dialplan</text>
+<text x="315.0" y="203.5" font-size="15" fill="#212529" text-anchor="middle">8801712345678</text>
+<rect x="445" y="140" width="180" height="90" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="535.0" y="181.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>২. drouting</text>
+<text x="535.0" y="203.5" font-size="14" fill="#212529" text-anchor="middle">880 → gateway 1, 2</text>
+<line x1="187" y1="185" x2="223" y2="185" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="407" y1="185" x2="443" y2="185" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="690" y="70" width="205" height="80" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="792.5" y="106.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Provider 1</text>
+<text x="792.5" y="128.5" font-size="14" fill="#212529" text-anchor="middle">সস্তা, কিন্তু সাড়া নেই</text>
+<rect x="690" y="225" width="205" height="80" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="792.5" y="261.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Provider 2</text>
+<text x="792.5" y="283.5" font-size="14" fill="#212529" text-anchor="middle">একটু দামি, চলে</text>
+<line x1="627" y1="170" x2="688" y2="115" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="627" y1="205" x2="688" y2="260" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="790" y1="152" x2="790" y2="223" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="800.0" y="192.5" font-size="13" fill="#495057" stroke="#fff" stroke-width="5" paint-order="stroke" text-anchor="start">৩. failover</text>
+<text x="460" y="340" font-size="15" fill="#495057" text-anchor="middle">৪. Provider 401/407 দিলে uac_auth() password দেয়।</text>
+<text x="460" y="363" font-size="14" fill="#b3291e" text-anchor="middle">486 (ব্যস্ত) বা 603 এলে পরের provider-এ যাবেন না।</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="পাঁচ ধরনের variable-এর আয়ু, রেখার দৈর্ঘ্যে" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="398" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Variable কতক্ষণ বাঁচে</text>
+<rect x="180" y="78" width="120" height="36" rx="8" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="30" y="102" font-size="16" fill="#495057" text-anchor="start" font-weight='700'>$var(x)</text>
+<text x="312" y="102" font-size="14" fill="#212529" text-anchor="start">এক process, এই মুহূর্তের হিসাব</text>
+<rect x="180" y="132" width="290" height="36" rx="8" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="30" y="156" font-size="16" fill="#1f5fae" text-anchor="start" font-weight='700'>$avp(x)</text>
+<text x="192" y="156" font-size="14" fill="#212529" text-anchor="start">INVITE থেকে তার শেষ উত্তর পর্যন্ত</text>
+<rect x="180" y="186" width="500" height="36" rx="8" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="30" y="210" font-size="16" fill="#1e7d3c" text-anchor="start" font-weight='700'>$dlg_var(x)</text>
+<text x="192" y="210" font-size="14" fill="#212529" text-anchor="start">INVITE থেকে BYE: পুরো call</text>
+<rect x="180" y="240" width="620" height="36" rx="8" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="30" y="264" font-size="16" fill="#a06a00" text-anchor="start" font-weight='700'>$sht(t=&gt;k)</text>
+<text x="192" y="264" font-size="14" fill="#212529" text-anchor="start">অনেক call জুড়ে, মেয়াদ শেষ পর্যন্ত</text>
+<rect x="180" y="294" width="710" height="36" rx="8" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="30" y="318" font-size="16" fill="#b3291e" text-anchor="start" font-weight='700'>$shv(x)</text>
+<text x="192" y="318" font-size="14" fill="#212529" text-anchor="start">Server বন্ধ না হওয়া পর্যন্ত</text>
+<line x1="180" y1="360" x2="890" y2="360" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="200" y="385" font-size="14" fill="#495057" text-anchor="start">message এলো</text>
+<text x="880" y="385" font-size="14" fill="#495057" text-anchor="end">সময়</text>
+</svg>

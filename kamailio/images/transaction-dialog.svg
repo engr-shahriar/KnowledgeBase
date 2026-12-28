@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="একটা dialog-এর ভেতরে তিনটা transaction" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Transaction আর Dialog: ছোট কাজ, পুরো কথা</text>
+<rect x="30" y="65" width="860" height="180" rx="14" fill="#dff5f3" stroke="#0b7269" stroke-width="2"/>
+<text x="460" y="92" font-size="17" fill="#0b7269" text-anchor="middle" font-weight='700'>Dialog = পুরো call (একই Call-ID, From tag, To tag)</text>
+<rect x="55" y="112" width="250" height="110" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="180.0" y="153.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Transaction ১</text>
+<text x="180.0" y="175.0" font-size="14" fill="#212529" text-anchor="middle">INVITE → 200 OK</text>
+<text x="180.0" y="196.0" font-size="14" fill="#212529" text-anchor="middle">call শুরু</text>
+<rect x="335" y="112" width="250" height="110" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="460.0" y="153.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Transaction ২</text>
+<text x="460.0" y="175.0" font-size="14" fill="#212529" text-anchor="middle">re-INVITE → 200 OK</text>
+<text x="460.0" y="196.0" font-size="14" fill="#212529" text-anchor="middle">hold</text>
+<rect x="615" y="112" width="250" height="110" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="740.0" y="153.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Transaction ৩</text>
+<text x="740.0" y="175.0" font-size="14" fill="#212529" text-anchor="middle">BYE → 200 OK</text>
+<text x="740.0" y="196.0" font-size="14" fill="#212529" text-anchor="middle">call শেষ</text>
+<text x="460" y="280" font-size="15" fill="#495057" text-anchor="middle">tm module প্রতিটা ছোট বাক্স মনে রাখে। dialog module পুরো বড় বাক্সটা।</text>
+<text x="460" y="305" font-size="14" fill="#495057" text-anchor="middle">dialog module না দিলে Kamailio জানে না এখন কয়টা call চলছে।</text>
+</svg>

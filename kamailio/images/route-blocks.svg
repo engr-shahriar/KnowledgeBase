@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" role="img" aria-label="request_route থেকে branch, onreply, failure" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="438" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>এক call-এ কোন route block কখন</text>
+<rect x="25" y="150" width="170" height="90" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="110.0" y="181.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>request_route</text>
+<text x="110.0" y="203.0" font-size="14" fill="#212529" text-anchor="middle">INVITE এলো</text>
+<text x="110.0" y="224.0" font-size="14" fill="#212529" text-anchor="middle">সব সিদ্ধান্ত</text>
+<rect x="240" y="150" width="130" height="90" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="305.0" y="191.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>t_relay()</text>
+<text x="305.0" y="213.5" font-size="14" fill="#212529" text-anchor="middle">পাঠাও</text>
+<line x1="197" y1="195" x2="238" y2="195" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="430" y="70" width="165" height="80" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="512.5" y="106.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>branch_route</text>
+<text x="512.5" y="128.5" font-size="14" fill="#212529" text-anchor="middle">ফোন A-র জন্য বদল</text>
+<rect x="640" y="70" width="100" height="80" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="690.0" y="117.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>ফোন A</text>
+<line x1="372" y1="180" x2="428" y2="110" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="597" y1="110" x2="638" y2="110" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="430" y="240" width="165" height="80" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="512.5" y="276.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>branch_route</text>
+<text x="512.5" y="298.5" font-size="14" fill="#212529" text-anchor="middle">ফোন B-র জন্য বদল</text>
+<rect x="640" y="240" width="100" height="80" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="690.0" y="287.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>ফোন B</text>
+<line x1="372" y1="210" x2="428" y2="280" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="597" y1="280" x2="638" y2="280" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="775" y="150" width="125" height="90" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="837.5" y="191.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>onreply_route</text>
+<text x="837.5" y="213.5" font-size="13" fill="#212529" text-anchor="middle">180, 200 এলে</text>
+<line x1="742" y1="110" x2="800" y2="148" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="742" y1="280" x2="800" y2="242" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="200" y="345" width="250" height="70" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="325.0" y="376.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>failure_route</text>
+<text x="325.0" y="398.5" font-size="14" fill="#212529" text-anchor="middle">সবাই ব্যর্থ: পরের চেষ্টা</text>
+<path d="M860 242 V380 H455" fill="none" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="650" y="371" font-size="14" fill="#495057" text-anchor="middle">সব শাখা না বললে</text>
+<line x1="305" y1="343" x2="305" y2="243" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="315.0" y="298.0" font-size="13" fill="#495057" stroke="#fff" stroke-width="5" paint-order="stroke" text-anchor="start">আবার পাঠাও</text>
+</svg>

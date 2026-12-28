@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 392" width="920" height="392" role="img" aria-label="REGISTER, save, INVITE, lookup" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="390" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>খাতায় নাম লেখা, খাতা দেখে call</text>
+<line x1="153.33333333333334" y1="100" x2="153.33333333333334" y2="372" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="68.33333333333334" y="56" width="170" height="44" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="153.33333333333334" y="85.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>ফোন 1002</text>
+<line x1="460.0" y1="100" x2="460.0" y2="372" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="375.0" y="56" width="170" height="44" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="460.0" y="85.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Kamailio</text>
+<line x1="766.6666666666666" y1="100" x2="766.6666666666666" y2="372" stroke="#adb5bd" stroke-width="2" stroke-dasharray="4 5"/>
+<rect x="681.6666666666666" y="56" width="170" height="44" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="766.6666666666666" y="85.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>ফোন 1001</text>
+<line x1="159.33333333333334" y1="132" x2="454.0" y2="132" stroke="#1e7d3c" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="124" font-size="13.5" fill="#1e7d3c" text-anchor="middle">REGISTER: 1002 এখন 172.30.0.100:33977-এ</text>
+<rect x="40" y="153" width="840" height="27" rx="8" fill="#dff5f3" stroke="#0b7269" stroke-width="1"/>
+<text x="460.0" y="172" font-size="14" fill="#0b7269" text-anchor="middle" font-weight='700'>save(&quot;location&quot;): খাতায় লেখা হলো, ৩৬০০ সেকেন্ডের জন্য</text>
+<line x1="454.0" y1="216" x2="159.33333333333334" y2="216" stroke="#495057" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="208" font-size="13.5" fill="#495057" text-anchor="middle">200 OK</text>
+<line x1="760.6666666666666" y1="258" x2="466.0" y2="258" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="613.3333333333333" y="250" font-size="13.5" fill="#1f5fae" text-anchor="middle">INVITE sip:1002@lab.test</text>
+<rect x="40" y="279" width="840" height="27" rx="8" fill="#dff5f3" stroke="#0b7269" stroke-width="1"/>
+<text x="460.0" y="298" font-size="14" fill="#0b7269" text-anchor="middle" font-weight='700'>lookup(&quot;location&quot;): নাম থেকে আসল ঠিকানা বের হলো</text>
+<line x1="454.0" y1="342" x2="159.33333333333334" y2="342" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="306.6666666666667" y="334" font-size="13.5" fill="#1f5fae" text-anchor="middle">INVITE sip:1002@172.30.0.100:33977</text>
+</svg>

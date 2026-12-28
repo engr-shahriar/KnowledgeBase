@@ -1,0 +1,63 @@
+# Kamailio lab: সব container একটা network-এ, যেন সত্যিকারের কয়েকটা server
+x-lab: &lab
+  image: kamlab
+  cap_add: [NET_ADMIN, NET_RAW, SYS_NICE]
+  volumes: ["./:/lab"]
+  working_dir: /lab
+
+services:
+  kam1:                                   # যেটার config আপনি লিখবেন
+    <<: *lab
+    build: ./docker
+    container_name: kam1
+    command: kamailio -DD -E -m ${SHM:-128} -M 16 -A MY_IP="172.30.0.5" -f /lab/cfg/${CFG:-05-hello.cfg}
+    networks: {sip: {ipv4_address: 172.30.0.5}}
+  kam2:                                   # HA module-এর দ্বিতীয় Kamailio
+    <<: *lab
+    container_name: kam2
+    profiles: [ha]
+    command: kamailio -DD -E -m 128 -M 16 -A MY_IP="172.30.0.6" -f /lab/cfg/${CFG2:-26-ha.cfg}
+    networks: {sip: {ipv4_address: 172.30.0.6}}
+  rtp:                                    # কণ্ঠের relay
+    <<: *lab
+    container_name: rtp
+    command: rtpengine --config-file=none --foreground --log-stderr --log-level=5 --table=-1 --interface=172.30.0.7 --listen-ng=172.30.0.7:2223 --listen-cli=127.0.0.1:9900 --port-min=30000 --port-max=30400
+    networks: {sip: {ipv4_address: 172.30.0.7}}
+  db:
+    image: mariadb:11.4
+    container_name: db
+    environment: {MARIADB_ROOT_PASSWORD: rootpw}
+    networks: {sip: {ipv4_address: 172.30.0.8}}
+  redis:
+    image: redis:7-alpine
+    container_name: redis
+    networks: {sip: {ipv4_address: 172.30.0.9}}
+  pbx1:
+    <<: *lab
+    container_name: pbx1
+    command: sh /lab/pbx/start.sh pbx1
+    networks: {sip: {ipv4_address: 172.30.0.11}}
+  pbx2:
+    <<: *lab
+    container_name: pbx2
+    command: sh /lab/pbx/start.sh pbx2
+    networks: {sip: {ipv4_address: 172.30.0.12}}
+  provider:                               # নকল SIP provider
+    <<: *lab
+    container_name: provider
+    command: sh /lab/pbx/start.sh provider
+    networks: {sip: {ipv4_address: 172.30.0.50}}
+  ua:                                     # ফোন ও পরীক্ষার যন্ত্র এখানে চলে
+    <<: *lab
+    container_name: ua
+    command: sleep infinity
+    networks: {sip: {ipv4_address: 172.30.0.100}}
+  attacker:                               # আক্রমণের অভিনয়
+    <<: *lab
+    container_name: attacker
+    command: sleep infinity
+    networks: {sip: {ipv4_address: 172.30.0.200}}
+
+networks:
+  sip:
+    ipam: {config: [{subnet: 172.30.0.0/24}]}

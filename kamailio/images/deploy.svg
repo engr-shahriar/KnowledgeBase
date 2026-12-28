@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 215" width="920" height="215" role="img" aria-label="git, বানান, চালানো, call, standby, বাকি" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="213" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>পরীক্ষা থেকে আসল server</text>
+<rect x="25.0" y="65" width="123.33333333333333" height="100" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="86.66666666666666" y="111.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>git push</text>
+<text x="86.66666666666666" y="133.5" font-size="13" fill="#212529" text-anchor="middle">নতুন config</text>
+<line x1="150.33333333333331" y1="115.0" x2="172.33333333333331" y2="115.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="174.33333333333331" y="65" width="123.33333333333333" height="100" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="235.99999999999997" y="111.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>kamailio -c</text>
+<text x="235.99999999999997" y="133.5" font-size="13" fill="#212529" text-anchor="middle">বানান</text>
+<line x1="299.66666666666663" y1="115.0" x2="321.66666666666663" y2="115.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="323.66666666666663" y="65" width="123.33333333333333" height="100" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="385.3333333333333" y="111.5" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>সত্যি চালানো</text>
+<text x="385.3333333333333" y="133.5" font-size="13" fill="#212529" text-anchor="middle">container-এ</text>
+<line x1="448.99999999999994" y1="115.0" x2="470.99999999999994" y2="115.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="472.99999999999994" y="65" width="123.33333333333333" height="100" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="534.6666666666666" y="111.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Call পরীক্ষা</text>
+<text x="534.6666666666666" y="133.5" font-size="13" fill="#212529" text-anchor="middle">test.py</text>
+<line x1="598.3333333333333" y1="115.0" x2="620.3333333333333" y2="115.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="622.3333333333333" y="65" width="123.33333333333333" height="100" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="683.9999999999999" y="111.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Standby</text>
+<text x="683.9999999999999" y="133.5" font-size="13" fill="#212529" text-anchor="middle">আগে একটায়</text>
+<line x1="747.6666666666666" y1="115.0" x2="769.6666666666666" y2="115.0" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="771.6666666666665" y="65" width="123.33333333333333" height="100" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="833.3333333333331" y="111.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>বাকিটা</text>
+<text x="833.3333333333331" y="133.5" font-size="13" fill="#212529" text-anchor="middle">VIP সরিয়ে</text>
+<text x="460.0" y="197" font-size="15" fill="#495057" text-anchor="middle">যেকোনো ধাপে লাল হলে থামুন। ফেরার পথ সবসময় খোলা রাখুন।</text>
+</svg>

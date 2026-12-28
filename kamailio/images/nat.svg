@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430" role="img" aria-label="ফোন, router ও Kamailio, খামের ঠিকানা আর চিঠির ঠিকানা আলাদা" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="428" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>NAT কীভাবে SIP ভাঙে</text>
+<rect x="30" y="80" width="200" height="110" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="130.0" y="121.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>ফোন</text>
+<text x="130.0" y="143.0" font-size="14" fill="#212529" text-anchor="middle">192.168.1.7:5060</text>
+<text x="130.0" y="164.0" font-size="14" fill="#212529" text-anchor="middle">ভেতরের ঠিকানা</text>
+<rect x="350" y="80" width="200" height="110" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="450.0" y="121.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Router (NAT)</text>
+<text x="450.0" y="143.0" font-size="14" fill="#212529" text-anchor="middle">খামের ঠিকানা বদলায়</text>
+<text x="450.0" y="164.0" font-size="14" fill="#212529" text-anchor="middle">চিঠি পড়ে না</text>
+<rect x="690" y="80" width="200" height="110" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="790.0" y="131.5" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>Kamailio</text>
+<text x="790.0" y="153.5" font-size="14" fill="#212529" text-anchor="middle">203.0.113.20</text>
+<line x1="232" y1="135" x2="348" y2="135" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="552" y1="135" x2="688" y2="135" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="150" y="225" width="620" height="140" rx="12" fill="#f1f3f5" stroke="#495057" stroke-width="1.5"/>
+<text x="170" y="252" font-size="16" fill="#1e7d3c" text-anchor="start" font-weight='700'>খাম (IP): 203.0.113.9:40512</text>
+<text x="745" y="252" font-size="16" fill="#1e7d3c" text-anchor="end" font-weight='700'>ঠিক ✓</text>
+<text x="170" y="282" font-size="15" fill="#b3291e" text-anchor="start">Via: 192.168.1.7  ✗</text>
+<text x="745" y="282" font-size="15" fill="#1f5fae" text-anchor="end">সারায়: force_rport()</text>
+<text x="170" y="308" font-size="15" fill="#b3291e" text-anchor="start">Contact: 192.168.1.7  ✗</text>
+<text x="745" y="308" font-size="15" fill="#1f5fae" text-anchor="end">সারায়: set_contact_alias()</text>
+<text x="170" y="334" font-size="15" fill="#b3291e" text-anchor="start">SDP c= 192.168.1.7  ✗</text>
+<text x="745" y="334" font-size="15" fill="#1f5fae" text-anchor="end">সারায়: rtpengine</text>
+<text x="460" y="400" font-size="15" fill="#495057" text-anchor="middle">চিঠির ভেতরের ঠিকানায় বাইরে থেকে কেউ পৌঁছাতে পারে না।</text>
+</svg>
