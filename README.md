@@ -315,9 +315,9 @@ Ceph distributed storage একদম সহজ ভাষায়: ধারণ
 
 ### Upwork Freelancing: শূন্য থেকে নিয়মিত আয়
 
-Folder: [`upwork/`](upwork/README.md) · ২৮টি module + template ও calculator · Beginner → Expert
+Folder: [`upwork/`](upwork/README.md) · ৩৮টি module + template ও calculator · Beginner → Expert
 
-বাংলাদেশ থেকে Upwork-এ কাজ করার পুরো পথ, ছবি ও উদাহরণসহ: skill ও portfolio, account ও ID যাচাই, profile, job বাছাই, Connects, **proposal (bid)**, দাম, interview, প্রতারণা চেনা, hourly ও fixed-price delivery, dispute, JSS, আর **বৈধ পথে দেশে টাকা আনা** (local bank, Payoneer, ERQ, ২.৫% প্রণোদনা, আয়কর return)।
+বাংলাদেশ থেকে Upwork-এ কাজ করার পুরো পথ, ছবি ও উদাহরণসহ: skill ও portfolio, account ও ID যাচাই, profile, job বাছাই, Connects, **proposal (bid)**, দাম, interview, প্রতারণা চেনা, hourly ও fixed-price delivery, dispute, JSS, **বৈধ পথে দেশে টাকা আনা** (local bank, Payoneer, ERQ, ২.৫% প্রণোদনা, আয়কর return), আর **agency** শূন্য থেকে expert: একা না দল, দাম ও লাভ, দল গড়া, দল হয়ে bid, delivery system, দেশের কাগজ।
 
 | Level | # | Module |
 |---|---|---|
@@ -349,6 +349,16 @@ Folder: [`upwork/`](upwork/README.md) · ২৮টি module + template ও calc
 | Growth | 26 | [বড় হওয়া: পুরনো Client, Rate, Retainer ও Agency](upwork/26-grow-retain-agency.md) |
 | Growth | 27 | [আটকে গেছেন? সমস্যা ও সমাধান](upwork/27-troubleshooting-faq.md) |
 | Growth | 28 | [Cheatsheet, শব্দকোষ ও শেষ পরীক্ষা](upwork/28-cheatsheet-capstone.md) |
+| Agency | 29 | [Agency না একা: কোনটা কখন](upwork/29-agency-or-solo.md) |
+| Agency | 30 | [অন্যের Agency-তে কাজ করা: নিরাপদে ঢোকা, নিরাপদে বের হওয়া](upwork/30-join-an-agency.md) |
+| Agency | 31 | [Agency-র প্রস্তুতি: Service, দাম ও লাভের হিসাব](upwork/31-agency-ready-numbers.md) |
+| Agency | 32 | [Agency account খোলা ও Profile সাজানো](upwork/32-agency-setup.md) |
+| Agency | 33 | [দল গড়া: লোক বাছাই, চুক্তি ও টাকা ভাগ](upwork/33-agency-team.md) |
+| Agency | 34 | [Agency হয়ে Bid: Proposal, Call ও প্রথম Contract](upwork/34-agency-bidding.md) |
+| Agency | 35 | [দল দিয়ে Delivery: System, Quality ও পুরো উদাহরণ](upwork/35-agency-delivery.md) |
+| Agency | 36 | [বাংলাদেশে Agency-র কাগজ, Bank ও Tax](upwork/36-agency-money-law-bangladesh.md) |
+| Agency | 37 | [Expert Agency: JSS, Badge, System ও ১২ মাসের Plan](upwork/37-agency-scale-expert.md) |
+| Agency | 38 | [Agency-র প্রশ্নোত্তর, Cheatsheet ও শেষ মহড়া](upwork/38-agency-faq-capstone.md) |
 
 ### KVM ও libvirt: শূন্য থেকে Expert
 

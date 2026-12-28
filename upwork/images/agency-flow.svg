@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="Client, agency ও সদস্যদের মধ্যে কাজ ও টাকার পথ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Agency: কাজ এক পথে, টাকা আরেক পথে</text>
+<rect x="30" y="120" width="170" height="100" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="115.0" y="156.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Client</text>
+<text x="115.0" y="178.0" font-size="14" fill="#212529" text-anchor="middle">কাজ দেয়,</text>
+<text x="115.0" y="199.0" font-size="14" fill="#212529" text-anchor="middle">টাকা জমা রাখে</text>
+<rect x="355" y="95" width="210" height="150" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="460.0" y="145.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Agency</text>
+<text x="460.0" y="167.5" font-size="14" fill="#212529" text-anchor="middle">Manager: bid, offer, কথা</text>
+<text x="460.0" y="188.5" font-size="14" fill="#212529" text-anchor="middle">টাকা আগে এখানে আসে</text>
+<text x="460.0" y="209.5" font-size="14" fill="#212529" text-anchor="middle">তারপর ভাগ হয়</text>
+<rect x="720" y="70" width="170" height="64" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="805.0" y="98.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Sumi</text>
+<text x="805.0" y="120.5" font-size="14" fill="#212529" text-anchor="middle">Server</text>
+<line x1="567" y1="170" x2="717" y2="102" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="720" y="148" width="170" height="64" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="805.0" y="176.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Rifat</text>
+<text x="805.0" y="198.5" font-size="14" fill="#212529" text-anchor="middle">QA, monitoring</text>
+<line x1="567" y1="170" x2="717" y2="180" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="720" y="226" width="170" height="64" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="805.0" y="254.5" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>Rahim (আপনি)</text>
+<text x="805.0" y="276.5" font-size="14" fill="#212529" text-anchor="middle">Client, দাম</text>
+<line x1="567" y1="170" x2="717" y2="258" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="202" y1="150" x2="352" y2="150" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<text x="277.0" y="142.0" font-size="13" fill="#495057" text-anchor="middle">কাজ + টাকা</text>
+<line x1="352" y1="195" x2="202" y2="195" stroke="#495057" stroke-width="2" marker-end="url(#a)" stroke-dasharray='6 5'/>
+<text x="277.0" y="215.0" font-size="13" fill="#495057" text-anchor="middle">ফল</text>
+<text x="645" y="75" font-size="13" fill="#495057" text-anchor="middle">কাজ + মজুরি</text>
+<text x="460" y="308" font-size="14" fill="#b3291e" text-anchor="middle" font-weight='700'>Agency থেকে সদস্যের টাকা Upwork দেয় না, সুরক্ষাও দেয় না। এই অংশটা আপনাদের নিজেদের চুক্তিতে।</text>
+</svg>

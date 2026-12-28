@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-label="দলের কাজের পাঁচ ধাপ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="258" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>যে বানায়, সে একা জমা দেয় না</text>
+<rect x="22" y="70" width="150" height="100" rx="10" fill="#efe8fb" stroke="#6236a8" stroke-width="1.6"/>
+<text x="97.0" y="106.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>১. Brief</text>
+<text x="97.0" y="128.0" font-size="14" fill="#212529" text-anchor="middle">Manager</text>
+<text x="97.0" y="149.0" font-size="14" fill="#212529" text-anchor="middle">এক পাতা</text>
+<line x1="174" y1="120" x2="200" y2="120" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="202" y="70" width="150" height="100" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="277.0" y="106.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>২. কাজ</text>
+<text x="277.0" y="128.0" font-size="14" fill="#212529" text-anchor="middle">Developer</text>
+<text x="277.0" y="149.0" font-size="14" fill="#212529" text-anchor="middle">SOP দেখে</text>
+<line x1="354" y1="120" x2="380" y2="120" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="382" y="70" width="150" height="100" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="457.0" y="106.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৩. QA</text>
+<text x="457.0" y="128.0" font-size="14" fill="#212529" text-anchor="middle">অন্য একজন</text>
+<text x="457.0" y="149.0" font-size="14" fill="#212529" text-anchor="middle">পাস / ফেরত</text>
+<line x1="534" y1="120" x2="560" y2="120" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="562" y="70" width="150" height="100" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="637.0" y="106.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৪. Submit</text>
+<text x="637.0" y="128.0" font-size="14" fill="#212529" text-anchor="middle">Manager</text>
+<text x="637.0" y="149.0" font-size="14" fill="#212529" text-anchor="middle">বোতাম দিয়ে</text>
+<line x1="714" y1="120" x2="740" y2="120" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="742" y="70" width="150" height="100" rx="10" fill="#dff5f3" stroke="#0b7269" stroke-width="1.6"/>
+<text x="817.0" y="106.0" font-size="16" fill="#0b7269" text-anchor="middle" font-weight='700'>৫. শেখা</text>
+<text x="817.0" y="128.0" font-size="14" fill="#212529" text-anchor="middle">সবাই</text>
+<text x="817.0" y="149.0" font-size="14" fill="#212529" text-anchor="middle">১০ মিনিট</text>
+<path d="M457 172 C457 215 277 215 277 175" fill="none" stroke="#b3291e" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="367" y="228" font-size="14" fill="#b3291e" text-anchor="middle" font-weight='700'>ভুল পেলে ফেরত</text>
+<text x="700" y="228" font-size="14" fill="#495057" text-anchor="middle">দলের deadline = client-এর এক দিন আগে</text>
+</svg>

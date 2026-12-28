@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="চার পর্যায়" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Agency-র চার পর্যায়</text>
+<rect x="25" y="190" width="200" height="92" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="125.0" y="222.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>১. শুরু (২ জন)</text>
+<text x="125.0" y="244.0" font-size="14" fill="#212529" text-anchor="middle">আপনি সব করেন</text>
+<text x="125.0" y="265.0" font-size="14" fill="#212529" text-anchor="middle">লক্ষ্য: লাভ ২০%+</text>
+<rect x="247" y="152" width="200" height="92" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="347.0" y="184.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>২. ছন্দ (৩-৪)</text>
+<text x="347.0" y="206.0" font-size="14" fill="#212529" text-anchor="middle">SOP ও QA</text>
+<text x="347.0" y="227.0" font-size="14" fill="#212529" text-anchor="middle">২ মাসিক client</text>
+<rect x="469" y="114" width="200" height="92" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="569.0" y="146.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৩. System (৫-৮)</text>
+<text x="569.0" y="168.0" font-size="14" fill="#212529" text-anchor="middle">Manager চালায়</text>
+<text x="569.0" y="189.0" font-size="14" fill="#212529" text-anchor="middle">আপনি দাম ও লোক</text>
+<rect x="691" y="76" width="200" height="92" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="791.0" y="108.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৪. Expert (৮+)</text>
+<text x="791.0" y="130.0" font-size="14" fill="#212529" text-anchor="middle">আপনি ছাড়াও চলে</text>
+<text x="791.0" y="151.0" font-size="14" fill="#212529" text-anchor="middle">Top Rated agency</text>
+<text x="560" y="310" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>পরীক্ষা: ২ সপ্তাহ ফোন বন্ধ রাখলে ব্যবসা চলে?</text>
+</svg>

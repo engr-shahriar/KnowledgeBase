@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" role="img" aria-label="বাংলাদেশে agency র কাগজের ধাপ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="358" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>কাগজের সিঁড়ি: দল যত বড়, কাগজ তত</text>
+<rect x="25" y="190" width="200" height="112" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="125.0" y="221.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>১. দুই জন</text>
+<text x="125.0" y="243.5" font-size="14" fill="#212529" text-anchor="middle">e-TIN</text>
+<text x="125.0" y="264.5" font-size="14" fill="#212529" text-anchor="middle">দলের চুক্তি</text>
+<text x="125.0" y="285.5" font-size="14" fill="#212529" text-anchor="middle">Bank transfer</text>
+<rect x="247" y="148" width="200" height="112" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="347.0" y="179.5" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>২. নিয়মিত কাজ</text>
+<text x="347.0" y="201.5" font-size="14" fill="#212529" text-anchor="middle">Trade licence</text>
+<text x="347.0" y="222.5" font-size="14" fill="#212529" text-anchor="middle">ব্যবসার account</text>
+<text x="347.0" y="243.5" font-size="14" fill="#212529" text-anchor="middle">হিসাবরক্ষক</text>
+<rect x="469" y="106" width="200" height="112" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="569.0" y="137.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>৩. কোম্পানি</text>
+<text x="569.0" y="159.5" font-size="14" fill="#212529" text-anchor="middle">Private Ltd বা OPC</text>
+<text x="569.0" y="180.5" font-size="14" fill="#212529" text-anchor="middle">BIN, TDS</text>
+<text x="569.0" y="201.5" font-size="14" fill="#212529" text-anchor="middle">বার্ষিক audit</text>
+<rect x="691" y="64" width="200" height="112" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="791.0" y="95.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>৪. বড় দল</text>
+<text x="791.0" y="117.5" font-size="14" fill="#212529" text-anchor="middle">BASIS</text>
+<text x="791.0" y="138.5" font-size="14" fill="#212529" text-anchor="middle">HR নিয়ম</text>
+<text x="791.0" y="159.5" font-size="14" fill="#212529" text-anchor="middle">প্রতিষ্ঠানের প্রণোদনা</text>
+<text x="560" y="342" font-size="14" fill="#495057" text-anchor="middle">প্রথম দিনেই কোম্পানি লাগে না। কিন্তু চুক্তি আর bank transfer প্রথম দিন থেকেই।</text>
+</svg>

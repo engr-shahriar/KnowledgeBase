@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" role="img" aria-label="ছয় ধাপের পথ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" role="img" aria-label="সাত ধাপের পথ" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
-<rect x="1" y="1" width="918" height="328" rx="14" fill="#fff" stroke="#ced4da"/>
+<rect x="1" y="1" width="918" height="458" rx="14" fill="#fff" stroke="#ced4da"/>
 <text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>পুরো পথ এক নজরে</text>
 <rect x="30" y="70" width="250" height="90" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
 <text x="155.0" y="101.0" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>১. ভিত</text>
@@ -31,4 +31,9 @@
 <text x="155.0" y="231.0" font-size="16" fill="#6236a8" text-anchor="middle" font-weight='700'>৬. বড় হওয়া</text>
 <text x="155.0" y="253.0" font-size="14" fill="#212529" text-anchor="middle">৯০ দিন, client ধরে রাখা</text>
 <text x="155.0" y="274.0" font-size="14" fill="#212529" text-anchor="middle">Module 25-28</text>
+<line x1="155" y1="292" x2="155" y2="327" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="330" width="850" height="90" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="455.0" y="361.0" font-size="16" fill="#b3291e" text-anchor="middle" font-weight='700'>৭. Agency (ইচ্ছা হলে): একা থেকে দল</text>
+<text x="455.0" y="383.0" font-size="14" fill="#212529" text-anchor="middle">Service ও দাম, দল গড়া, দল হয়ে bid, delivery system, দেশের কাগজ, expert</text>
+<text x="455.0" y="404.0" font-size="14" fill="#212529" text-anchor="middle">Module 29-38</text>
 </svg>

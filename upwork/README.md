@@ -14,7 +14,8 @@
 1. **ক্রমানুসারে পড়ুন**, আর প্রতিটা module-এর শেষের 🧪 কাজটা **সত্যিই করুন**।
 2. প্রথম proposal পাঠানোর **আগে** অন্তত [Module 05](05-papers-first.md), [Module 07](07-profile.md), [Module 09](09-rules-and-bans.md), [Module 12](12-proposal-writing.md), [Module 15](15-scams.md) শেষ করুন।
 3. কাজ বা টাকা আটকে গেছে? সোজা **[Module 27](27-troubleshooting-faq.md)**। শুধু সংখ্যা দরকার? **[Module 28](28-cheatsheet-capstone.md)**।
-4. হাতে তৈরি skill নেই? আগে এই Knowledge Base-এর একটা course শেষ করুন, যেমন [Linux](../linux/README.md) বা [DevOps](../devops/README.md)।
+4. Agency (Module 29 থেকে 38) **ইচ্ছামতো**। একার কাজ জমে ওঠার পর পড়ুন, অথবা কেউ agency-তে ডাকলে আগে [Module 29](29-agency-or-solo.md), [Module 30](30-join-an-agency.md)।
+5. হাতে তৈরি skill নেই? আগে এই Knowledge Base-এর একটা course শেষ করুন, যেমন [Linux](../linux/README.md) বা [DevOps](../devops/README.md)।
 
 | চিহ্ন | মানে |
 |---|---|
@@ -86,6 +87,21 @@
 | 27 | [আটকে গেছেন? সমস্যা ও সমাধান](27-troubleshooting-faq.md) | কাজ, account, টাকা, মন: প্রশ্নোত্তর |
 | 28 | [Cheatsheet, শব্দকোষ ও শেষ পরীক্ষা](28-cheatsheet-capstone.md) | সব সংখ্যা এক পাতায়, শব্দকোষ, মহড়া |
 
+### Level 7: Agency, শূন্য থেকে expert
+
+| # | Module | যা শিখবেন |
+|---|---|---|
+| 29 | [Agency না একা: কোনটা কখন](29-agency-or-solo.md) | Agency-র কাজ নিজের profile-এ দেখায় কি, সুবিধা-অসুবিধা |
+| 30 | [অন্যের Agency-তে কাজ করা: নিরাপদে ঢোকা, নিরাপদে বের হওয়া](30-join-an-agency.md) | Exclusive বা non-exclusive, ৮ প্রশ্ন, টাকার ঝুঁকি |
+| 31 | [Agency-র প্রস্তুতি: Service, দাম ও লাভের হিসাব](31-agency-ready-numbers.md) | ১০ নম্বরের পরীক্ষা, package, লাভ, break-even |
+| 32 | [Agency account খোলা ও Profile সাজানো](32-agency-setup.md) | Basic ও Plus, ধাপে ধাপে, profile, role |
+| 33 | [দল গড়া: লোক বাছাই, চুক্তি ও টাকা ভাগ](33-agency-team.md) | লোক বাছাই, চুক্তি, টাকা ভাগ, প্রথম ৩০ দিন |
+| 34 | [Agency হয়ে Bid: Proposal, Call ও প্রথম Contract](34-agency-bidding.md) | কার নামে bid, ছয় টুকরো, client call |
+| 35 | [দল দিয়ে Delivery: System, Quality ও পুরো উদাহরণ](35-agency-delivery.md) | Brief, SOP, QA, একটা পুরো project |
+| 36 | [বাংলাদেশে Agency-র কাগজ, Bank ও Tax](36-agency-money-law-bangladesh.md) | Trade licence, OPC, Ltd, TDS, BASIS |
+| 37 | [Expert Agency: JSS, Badge, System ও ১২ মাসের Plan](37-agency-scale-expert.md) | JSS, badge, মাসিক client, ১২ মাসের plan |
+| 38 | [Agency-র প্রশ্নোত্তর, Cheatsheet ও শেষ মহড়া](38-agency-faq-capstone.md) | প্রশ্নোত্তর, সংখ্যা, এক সপ্তাহের মহড়া |
+
 ---
 
 ## বিষয় ধরে খুঁজুন
@@ -100,6 +116,9 @@
 | ডলার রাখা, প্রণোদনা | [Module 23](23-bank-erq-incentive.md) |
 | আয়কর | [Module 24](24-tax-bangladesh.md) |
 | ঝামেলা, dispute | [Module 20](20-problems-feedback-jss.md), [Module 27](27-troubleshooting-faq.md) |
+| Agency-তে যোগ দেওয়া বা খোলা | [Module 29](29-agency-or-solo.md), [Module 30](30-join-an-agency.md), [Module 31](31-agency-ready-numbers.md), [Module 32](32-agency-setup.md) |
+| Agency হয়ে bid ও delivery | [Module 34](34-agency-bidding.md), [Module 35](35-agency-delivery.md) |
+| কোম্পানি ও কাগজ | [Module 36](36-agency-money-law-bangladesh.md) |
 
 ---
 
@@ -107,8 +126,9 @@
 
 | জিনিস | কাজ |
 |---|---|
-| [`templates/`](templates/README.md) | ১০টা proposal, ১৫টা message, profile, scope, report, দুইটা খাতা (CSV) |
+| [`templates/`](templates/README.md) | ১০টা proposal, ১৫টা message, profile, scope, report, দুইটা খাতা (CSV)। Agency-র জন্য: profile, ৫টা proposal, দলের চুক্তি, SOP, লাভের খাতা |
 | [`tools/calculator.html`](tools/calculator.html) | হাতে কত আসবে, সর্বনিম্ন rate, Connects-এর বাজেট। GitHub-এ code দেখালে file-টা নামিয়ে browser-এ খুলুন |
+| [`tools/agency-calculator.html`](tools/agency-calculator.html) | Agency-র কাজে লাভ, সঠিক দাম, break-even, সদস্যের ভাগ |
 
 ---
 
@@ -116,11 +136,14 @@
 
 **Upwork:** [service fee](https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee) · [Connects](https://support.upwork.com/hc/en-us/articles/211062898-About-Connects-costs-uses-balances-and-expiration) · [boost](https://support.upwork.com/hc/en-us/articles/4406395531795-Boost-your-proposal) · [ID যাচাই](https://support.upwork.com/hc/en-us/articles/360001176427) · [১০০% profile](https://support.upwork.com/hc/en-us/articles/211063188) · [fixed-price protection](https://support.upwork.com/hc/en-us/articles/211063748) · [hourly protection](https://support.upwork.com/hc/en-us/articles/211068288) · [টাকা পাওয়া](https://support.upwork.com/hc/en-us/articles/211060918-How-to-get-paid-on-Upwork) · [Local Bank](https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments) · [W-8BEN](https://support.upwork.com/hc/en-us/articles/211063938) · [JSS](https://support.upwork.com/hc/en-us/articles/211068358) · [Rising Talent](https://support.upwork.com/hc/en-us/articles/211063228) · [নিয়মকানুন](https://support.upwork.com/hc/en-us/articles/25205969832083) · [automation](https://support.upwork.com/hc/en-us/articles/43342677368467-Use-bots-and-other-automation-properly)
 
-**বাংলাদেশ:** [Bangladesh Bank FEPD-1 Circular 26 (৩০ জুলাই ২০২৬)](https://www.bb.org.bd/mediaroom/circulars/fepd/jul302026fepd-126e.pdf) · [freelancer নিয়ম, Financial Express](https://thefinancialexpress.com.bd/bangladesh/bb-streamlines-foreign-exchange-rules-to-facilitate-freelancers) · [প্রণোদনার হার ২০২৬-২৭](https://thefinancialexpress.com.bd/trade/bb-announces-export-incentives-for-43-sectors-for-fy26-27) · [Freelancer ID](https://www.freelancers.gov.bd/) · [ITES কর ছাড়ের তালিকা (BASIS)](https://basis.org.bd/public/files/gazette/fd7cb610579e8e481f70e2934cb011d6-24092024095808.pdf) · [return-এর তারিখ](https://vatax.bd/income-tax-return-deadline-2026-27-bangladesh/) · [করের হার](https://bdadvocacy.com/guides/income-tax-rates-tax-free-limit-bangladesh/)
+**Agency:** [খোলা](https://support.upwork.com/hc/en-us/articles/211067598-How-to-create-an-agency) · [Agency Plus](https://support.upwork.com/hc/en-us/articles/211062958) · [সদস্যদের নিয়ম](https://support.upwork.com/hc/en-us/articles/211062608) · [ছেড়ে যাওয়া ও কাজের ইতিহাস](https://support.upwork.com/hc/en-us/articles/360009523714-Leave-an-Agency) · [contract ও JSS](https://support.upwork.com/hc/en-us/articles/360009646893-Agency-contracts) · [proposal ও offer](https://support.upwork.com/hc/en-us/articles/360009524274-Agency-proposals-and-offers) · [টাকা](https://support.upwork.com/hc/en-us/articles/360009524554-Agency-Finances) · [প্রশ্নোত্তর](https://support.upwork.com/hc/en-us/articles/35389337775123-Agencies-Frequently-Asked-Questions) · [বন্ধ করা](https://support.upwork.com/hc/en-us/articles/360009524674-Close-an-Agency)
+
+**বাংলাদেশ:** [Bangladesh Bank FEPD-1 Circular 26 (৩০ জুলাই ২০২৬)](https://www.bb.org.bd/mediaroom/circulars/fepd/jul302026fepd-126e.pdf) · [freelancer নিয়ম, Financial Express](https://thefinancialexpress.com.bd/bangladesh/bb-streamlines-foreign-exchange-rules-to-facilitate-freelancers) · [প্রণোদনার হার ২০২৬-২৭](https://thefinancialexpress.com.bd/trade/bb-announces-export-incentives-for-43-sectors-for-fy26-27) · [Freelancer ID](https://www.freelancers.gov.bd/) · [ITES কর ছাড়ের তালিকা (BASIS)](https://basis.org.bd/public/files/gazette/fd7cb610579e8e481f70e2934cb011d6-24092024095808.pdf) · [return-এর তারিখ](https://vatax.bd/income-tax-return-deadline-2026-27-bangladesh/) · [করের হার](https://bdadvocacy.com/guides/income-tax-rates-tax-free-limit-bangladesh/) · [ব্যবসার ধরন ও নিবন্ধন খরচ](https://entrepreneurs.bd/blog/how-to-start-a-business-in-bangladesh) · [Private Ltd](https://bdadvocacy.com/guides/private-limited-company-registration-bangladesh/) · [TDS](https://bdadvocacy.com/guides/withholding-tax-tds-rates-bangladesh/) · [BASIS সদস্যপদ](https://legalzonebd.org/services/basis-membership)
 
 **যা মাথায় রাখবেন:**
 
 - ERQ-র ৫০%/৩০%, প্রণোদনা ও করের কিছু সংখ্যা **সংবাদ ও পেশাদার site** থেকে নেওয়া, মূল আইনের পাতা থেকে নয়। Payoneer-এর fee-ও বাইরের সূত্রের।
+- Agency-র অংশ Upwork-এর help page পড়ে লেখা, আসল agency account চালিয়ে নয়। দলের ভাগ, দাম ও নিশানার সংখ্যাগুলো উদাহরণ। কোম্পানি, TDS ও BASIS-এর তথ্য পেশাদার site-এর।
 - কোনো আসল account খুলে বা টাকা তুলে ধাপগুলো পরীক্ষা করা হয়নি। পর্দার লেখা একটু আলাদা হতে পারে।
 - ছবির profile, job post ও মানুষ সব **কল্পিত** এবং সরল নকশা, আসল screenshot নয়। দাম ও ফলের সংখ্যাগুলো উদাহরণ, প্রতিশ্রুতি নয়।
 - এটা আইনি বা কর পরামর্শ নয়।

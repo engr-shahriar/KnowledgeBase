@@ -14,5 +14,10 @@
 | [handover-report.md](handover-report.md) | কাজ শেষের report | [19](../19-delivery-full-example.md) |
 | [proposal-tracker.csv](proposal-tracker.csv) | Proposal-এর খাতা | [11](../11-connects.md) |
 | [income-tracker.csv](income-tracker.csv) | আয়ের খাতা | [21](../21-fees-and-timeline.md) |
+| [agency-profile.md](agency-profile.md) | Agency profile, ৩ niche | [32](../32-agency-setup.md) |
+| [agency-proposals.md](agency-proposals.md) | ৫টা agency proposal | [34](../34-agency-bidding.md) |
+| [team-agreement.md](team-agreement.md) | সদস্যের সাথে চুক্তি | [30](../30-join-an-agency.md), [33](../33-agency-team.md) |
+| [agency-sop.md](agency-sop.md) | শুরু, brief, QA, handover, জরুরি | [35](../35-agency-delivery.md) |
+| [agency-tracker.csv](agency-tracker.csv) | কাজপ্রতি লাভের খাতা | [31](../31-agency-ready-numbers.md) |
 
 CSV file Excel বা Google Sheets-এ খোলে। উদাহরণের সারিগুলো মুছে নিজেরটা লিখুন।

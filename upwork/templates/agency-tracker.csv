@@ -1,0 +1,3 @@
+﻿month,client,contract_type,hired_member,price_usd,fee_percent,fee_usd,team_cost_usd,own_hours,own_hour_cost_usd,connects_usd,rework_usd,profit_usd,margin_percent,team_paid_on,notes
+2027-03,EXAMPLE: Tom ticket shop,fixed,Sumi,2800,10,280,1420,30,240,30,140,690,24.6,2027-04-05,Became a care client
+2027-03,EXAMPLE: Emma care plan,fixed,Rifat,350,10,35,165,2,16,0,0,134,38.3,2027-04-05,Monthly

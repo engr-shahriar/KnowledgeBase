@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agency-র লাভের calculator</title>
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2420;--mute:#5b665f;--line:#d9dfda;--ac:#1e7d3c;--soft:#e6f4ea}
+@media(prefers-color-scheme:dark){:root{--bg:#141815;--card:#1d231f;--ink:#e9efea;--mute:#a3afa7;--line:#36403a;--ac:#6fcf8d;--soft:#20362a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hind Siliguri","Noto Sans Bengali","Nirmala UI",Vrinda,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px 48px}
+h1{font-size:1.7rem;line-height:1.3;margin:0 0 4px}
+h2{font-size:1.2rem;margin:0 0 12px}
+p{margin:0 0 12px;color:var(--mute)}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:20px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 16px}
+label{display:block;font-size:.95rem}
+input{width:100%;margin-top:4px;padding:10px;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px}
+input:focus-visible{outline:3px solid var(--ac);outline-offset:1px}
+output{display:block;margin-top:16px;padding:14px 16px;background:var(--soft);border-radius:8px}
+output b{color:var(--ac);font-size:1.25rem}
+a{color:var(--ac)}
+</style>
+</head>
+<body>
+<main>
+<h1>Agency-র লাভের calculator</h1>
+<p>সংখ্যা বদলান, ফল সাথে সাথে বদলাবে। কোনো তথ্য কোথাও পাঠানো বা রাখা হয় না। <a href="../31-agency-ready-numbers.md">Module 31</a></p>
+
+<section>
+<h2>১. এই কাজে লাভ কত, কত দাম চাইব?</h2>
+<div class="g">
+<label>Client-এর দাম ($)<input id="p" type="number" min="0" step="any" value="1000"></label>
+<label>Service fee (%)<input id="f" type="number" min="0" max="15" step="any" value="10"></label>
+<label>দলের মজুরি ($)<input id="t" type="number" min="0" step="any" value="500"></label>
+<label>আপনার ঘণ্টা<input id="h" type="number" min="0" step="any" value="10"></label>
+<label>আপনার ঘণ্টার দাম ($)<input id="r" type="number" min="0" step="any" value="8"></label>
+<label>কাজ পেতে Connects-এর খরচ ($)<input id="c" type="number" min="0" step="any" value="30"></label>
+<label>Rework-এর জন্য রাখা ($)<input id="w" type="number" min="0" step="any" value="50"></label>
+<label>চাওয়া লাভ (%)<input id="g" type="number" min="0" max="80" step="any" value="25"></label>
+</div>
+<output id="o1" aria-live="polite"></output>
+</section>
+
+<section>
+<h2>২. মাসে কয়টা কাজ লাগবে টিকে থাকতে?</h2>
+<div class="g">
+<label>মাসের স্থির খরচ ($): Plus, tool, বেতন<input id="x" type="number" min="0" step="any" value="300"></label>
+<label>মাসে bid-এর Connects ($)<input id="y" type="number" min="0" step="any" value="60"></label>
+</div>
+<output id="o2" aria-live="polite"></output>
+</section>
+
+<section>
+<h2>৩. সদস্যের ভাগ</h2>
+<div class="g">
+<label>Client-এর দাম ($)<input id="a" type="number" min="0" step="any" value="200"></label>
+<label>Fee কাটার পরের কত %<input id="b" type="number" min="0" max="100" step="any" value="60"></label>
+<label>১ ডলার = কত টাকা<input id="d" type="number" min="0" step="any" value="120"></label>
+</div>
+<output id="o3" aria-live="polite"></output>
+</section>
+<p style="margin-top:20px">Tax ও bank-এর charge ধরা হয়নি। উদাহরণের সংখ্যাগুলো Module 30 ও 31-এর।</p>
+</main>
+<script>
+const $=i=>document.getElementById(i), v=i=>Math.max(0,parseFloat($(i).value)||0);
+const usd=x=>(x<0?'-$':'$')+Math.abs(x).toFixed(2), bdt=x=>'৳'+Math.round(x).toLocaleString('en-IN');
+function show(id,big,small){const o=$(id);o.textContent='';const b=document.createElement('b');b.textContent=big;o.append(b,document.createElement('br'),small)}
+function go(){
+  const fee=Math.min(v('f'),99)/100, cost=v('t')+v('h')*v('r')+v('c')+v('w'), profit=v('p')*(1-fee)-cost, left=1-fee-v('g')/100;
+  const pct=v('p')?' ('+(profit/v('p')*100).toFixed(1)+'%)':'';
+  show('o1','লাভ '+usd(profit)+pct, left>0?v('g')+'% লাভ চাইলে দাম অন্তত '+usd(cost/left)+'। মোট খরচ '+usd(cost)+' + fee।':'Fee আর লাভ মিলে ১০০%-এর কম হতে হবে।');
+  const each=profit+v('c'), fix=v('x')+v('y');
+  show('o2', each>0?'মাসে '+Math.ceil(fix/each)+'টা এমন কাজ':'এই দামে কখনোই উঠবে না', each>0?'খরচ '+usd(fix)+' ÷ কাজপ্রতি '+usd(each)+' (Connects মাসের খরচে ধরা)।':'উপরের দাম বাড়ান বা খরচ কমান।');
+  const net=v('a')*(1-fee), s=net*Math.min(v('b'),100)/100;
+  show('o3',usd(s)+' = '+bdt(s*v('d')),'Fee-র পর থাকে '+usd(net)+', agency-র কাছে '+usd(net-s)+'।');
+}
+document.querySelectorAll('input').forEach(i=>i.addEventListener('input',go)); go();
+</script>
+</body>
+</html>

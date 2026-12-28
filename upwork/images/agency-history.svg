@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" role="img" aria-label="Contract কার নামে তার উপর ইতিহাস" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="388" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>কাজটা কার profile-এ যাবে?</text>
+<rect x="300" y="60" width="320" height="60" rx="10" fill="#e5effb" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="460.0" y="97.0" font-size="16" fill="#1f5fae" text-anchor="middle" font-weight='700'>Contract কার নামে?</text>
+<rect x="30" y="160" width="270" height="66" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="165.0" y="189.5" font-size="16" fill="#495057" text-anchor="middle" font-weight='700'>আপনার একার নামে</text>
+<text x="165.0" y="211.5" font-size="14" fill="#212529" text-anchor="middle">Agency-র বাইরে</text>
+<line x1="380" y1="122" x2="165" y2="157" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="165" y1="228" x2="165" y2="256" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="325" y="160" width="270" height="66" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="460.0" y="189.5" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Agency-র হয়ে, আপনার নামে</text>
+<text x="460.0" y="211.5" font-size="14" fill="#212529" text-anchor="middle">আপনি hire হয়েছেন</text>
+<line x1="460" y1="122" x2="460" y2="157" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="460" y1="228" x2="460" y2="256" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="620" y="160" width="270" height="66" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="755.0" y="189.5" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Agency-র হয়ে, Sumi-র নামে</text>
+<text x="755.0" y="211.5" font-size="14" fill="#212529" text-anchor="middle">আপনি পেছনে সাহায্য করলেন</text>
+<line x1="540" y1="122" x2="755" y2="157" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<line x1="755" y1="228" x2="755" y2="256" stroke="#495057" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="258" width="270" height="86" rx="10" fill="#f1f3f5" stroke="#495057" stroke-width="1.6"/>
+<text x="165" y="284" font-size="15" fill="#495057" text-anchor="middle" font-weight='700'>আপনার profile: হ্যাঁ</text>
+<text x="165" y="308" font-size="15" fill="#212529" text-anchor="middle">Agency: না</text>
+<text x="165" y="332" font-size="15" fill="#212529" text-anchor="middle">টাকা: আপনার</text>
+<rect x="325" y="258" width="270" height="86" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="460" y="284" font-size="15" fill="#1e7d3c" text-anchor="middle" font-weight='700'>আপনার profile: হ্যাঁ</text>
+<text x="460" y="308" font-size="15" fill="#212529" text-anchor="middle">Agency: হ্যাঁ</text>
+<text x="460" y="332" font-size="15" fill="#212529" text-anchor="middle">টাকা: agency হয়ে আপনার</text>
+<rect x="620" y="258" width="270" height="86" rx="10" fill="#fde8e6" stroke="#b3291e" stroke-width="1.6"/>
+<text x="755" y="284" font-size="15" fill="#b3291e" text-anchor="middle" font-weight='700'>আপনার profile: না</text>
+<text x="755" y="308" font-size="15" fill="#212529" text-anchor="middle">Sumi ও agency: হ্যাঁ</text>
+<text x="755" y="332" font-size="15" fill="#212529" text-anchor="middle">টাকা: agency হয়ে ভাগ</text>
+<text x="460" y="372" font-size="15" fill="#495057" text-anchor="middle">Agency ছেড়ে দিলেও আপনার নামে হওয়া কাজের ইতিহাস আপনার সাথে থাকে।</text>
+</svg>

@@ -1,6 +1,6 @@
 # Module 28: Cheatsheet, শব্দকোষ ও শেষ পরীক্ষা
 
-[⬅ পূর্ববর্তী: আটকে গেছেন? সমস্যা ও সমাধান](27-troubleshooting-faq.md) | [Course home](README.md)
+[⬅ পূর্ববর্তী: আটকে গেছেন? সমস্যা ও সমাধান](27-troubleshooting-faq.md) | [Course home](README.md) | [পরবর্তী: Agency না একা ➡](29-agency-or-solo.md)
 
 **Level:** Growth · **সময়:** ২ ঘণ্টা · **Hands-on:** হ্যাঁ
 
@@ -120,6 +120,8 @@ score me from 1 to 10 on clarity, honesty and process, with reasons.
 
 ৮টার ৭টা ঠিক হলে আপনি আসল proposal পাঠাতে প্রস্তুত। শুভকামনা! 🚀
 
+একার কাজ জমে উঠলে পরের ধাপ: [Module 29: Agency না একা](29-agency-or-solo.md)।
+
 ---
 
-[⬅ পূর্ববর্তী: আটকে গেছেন? সমস্যা ও সমাধান](27-troubleshooting-faq.md) | [Course home](README.md)
+[⬅ পূর্ববর্তী: আটকে গেছেন? সমস্যা ও সমাধান](27-troubleshooting-faq.md) | [Course home](README.md) | [পরবর্তী: Agency না একা ➡](29-agency-or-solo.md)

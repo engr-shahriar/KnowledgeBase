@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 320" width="920" height="320" role="img" aria-label="দুই ধরনের সদস্য" font-family="'Hind Siliguri','Noto Sans Bengali','Nirmala UI','Bangla Sangam MN',Vrinda,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#495057"/></marker></defs>
+<rect x="1" y="1" width="918" height="318" rx="14" fill="#fff" stroke="#ced4da"/>
+<text x="460.0" y="36" font-size="21" fill="#212529" text-anchor="middle" font-weight='700'>Exclusive না non-exclusive?</text>
+<rect x="40" y="65" width="400" height="195" rx="10" fill="#fff4d6" stroke="#a06a00" stroke-width="1.6"/>
+<text x="240.0" y="117.0" font-size="16" fill="#a06a00" text-anchor="middle" font-weight='700'>Exclusive: এক দোকানের কর্মচারী</text>
+<text x="240.0" y="139.0" font-size="14" fill="#212529" text-anchor="middle">শুধু এই agency-র কাজ</text>
+<text x="240.0" y="160.0" font-size="14" fill="#212529" text-anchor="middle">একা bid বা Connects কেনা যায় না</text>
+<text x="240.0" y="181.0" font-size="14" fill="#212529" text-anchor="middle">Rate ও visibility ঠিক করে owner</text>
+<text x="240.0" y="202.0" font-size="14" fill="#212529" text-anchor="middle">Profile-এ agency-র নাম ও JSS</text>
+<text x="240.0" y="223.0" font-size="14" fill="#212529" text-anchor="middle">ভালো: বেতনভুক্ত, স্থির কাজ</text>
+<rect x="480" y="65" width="400" height="195" rx="10" fill="#e6f4ea" stroke="#1e7d3c" stroke-width="1.6"/>
+<text x="680.0" y="117.0" font-size="16" fill="#1e7d3c" text-anchor="middle" font-weight='700'>Non-exclusive: স্বাধীন কারিগর</text>
+<text x="680.0" y="139.0" font-size="14" fill="#212529" text-anchor="middle">Agency-র কাজ + নিজের কাজ</text>
+<text x="680.0" y="160.0" font-size="14" fill="#212529" text-anchor="middle">একা bid, নিজের Connects</text>
+<text x="680.0" y="181.0" font-size="14" fill="#212529" text-anchor="middle">Rate নিজে ঠিক করেন</text>
+<text x="680.0" y="202.0" font-size="14" fill="#212529" text-anchor="middle">প্রতি bid-এ পরিচয় বাছেন</text>
+<text x="680.0" y="223.0" font-size="14" fill="#212529" text-anchor="middle">ভালো: প্রায় সব নতুন freelancer</text>
+<text x="460" y="296" font-size="15" fill="#495057" text-anchor="middle">দুই ক্ষেত্রেই agency contract-এর টাকা আগে agency-র হিসাবে যায়।</text>
+</svg>
